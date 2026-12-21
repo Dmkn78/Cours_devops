@@ -1,0 +1,189 @@
+{
+  "apiVersion": "v1",
+  "kind": "List",
+  "items": [
+    {
+      "apiVersion": "apps/v1",
+      "kind": "Deployment",
+      "metadata": {
+        "name": "stt"
+      },
+      "spec": {
+        "replicas": 1,
+        "selector": {
+          "matchLabels": {
+            "app": "stt"
+          }
+        },
+        "template": {
+          "metadata": {
+            "labels": {
+              "app": "stt"
+            }
+          },
+          "spec": {
+            "containers": [
+              {
+                "name": "stt",
+                "image": "atelier-stt:lab",
+                "imagePullPolicy": "Never",
+                "ports": [
+                  {
+                    "containerPort": 8001
+                  }
+                ],
+                "env": [
+                  {
+                    "name": "STT_BACKEND",
+                    "value": "fixture"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "name": "stt"
+      },
+      "spec": {
+        "selector": {
+          "app": "stt"
+        },
+        "ports": [
+          {
+            "port": 8001,
+            "targetPort": 8001
+          }
+        ]
+      }
+    },
+    {
+      "apiVersion": "apps/v1",
+      "kind": "Deployment",
+      "metadata": {
+        "name": "model"
+      },
+      "spec": {
+        "replicas": 1,
+        "selector": {
+          "matchLabels": {
+            "app": "model"
+          }
+        },
+        "template": {
+          "metadata": {
+            "labels": {
+              "app": "model"
+            }
+          },
+          "spec": {
+            "containers": [
+              {
+                "name": "model",
+                "image": "atelier-processor:lab",
+                "imagePullPolicy": "Never",
+                "ports": [
+                  {
+                    "containerPort": 8000
+                  }
+                ],
+                "env": [],
+                "command": [
+                  "uvicorn",
+                  "services.stub:app",
+                  "--host",
+                  "0.0.0.0",
+                  "--port",
+                  "8000"
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "name": "model"
+      },
+      "spec": {
+        "selector": {
+          "app": "model"
+        },
+        "ports": [
+          {
+            "port": 8000,
+            "targetPort": 8000
+          }
+        ]
+      }
+    },
+    {
+      "apiVersion": "apps/v1",
+      "kind": "Deployment",
+      "metadata": {
+        "name": "processor"
+      },
+      "spec": {
+        "replicas": 1,
+        "selector": {
+          "matchLabels": {
+            "app": "processor"
+          }
+        },
+        "template": {
+          "metadata": {
+            "labels": {
+              "app": "processor"
+            }
+          },
+          "spec": {
+            "containers": [
+              {
+                "name": "processor",
+                "image": "atelier-processor:lab",
+                "imagePullPolicy": "Never",
+                "ports": [
+                  {
+                    "containerPort": 8002
+                  }
+                ],
+                "env": [
+                  {
+                    "name": "LLM_LOCAL_URL",
+                    "value": "http://model:8000/v1"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "name": "processor"
+      },
+      "spec": {
+        "selector": {
+          "app": "processor"
+        },
+        "ports": [
+          {
+            "port": 8002,
+            "targetPort": 8002
+          }
+        ]
+      }
+    }
+  ]
+}

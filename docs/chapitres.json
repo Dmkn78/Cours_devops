@@ -1,0 +1,67 @@
+[
+  {
+    "title": "Git : premier commit et branche",
+    "duration": 63.533333,
+    "file": "videos/01-git.mp4"
+  },
+  {
+    "title": "Swagger : requêtes réelles 200 et 422",
+    "duration": 69.666667,
+    "file": "videos/02-swagger.mp4"
+  },
+  {
+    "title": "Démarrer la chaîne audio",
+    "duration": 32.333333,
+    "file": "videos/03-init.mp4"
+  },
+  {
+    "title": "Construire l’API de transcription",
+    "duration": 153.765986,
+    "file": "videos/04-stt.mp4"
+  },
+  {
+    "title": "Dépanner l’installation Python",
+    "duration": 72.432018,
+    "file": "videos/05-install.mp4"
+  },
+  {
+    "title": "Construire l’API de traitement",
+    "duration": 38.2,
+    "file": "videos/06-llm.mp4"
+  },
+  {
+    "title": "Écrire le client audio",
+    "duration": 37.0,
+    "file": "videos/07-client.mp4"
+  },
+  {
+    "title": "Attendre le démarrage des API",
+    "duration": 41.4,
+    "file": "videos/08-reseau.mp4"
+  },
+  {
+    "title": "Dockerfile : écrit, build non exécuté",
+    "duration": 46.133333,
+    "file": "videos/09-docker.mp4"
+  },
+  {
+    "title": "Compose : écrit, démarrage non exécuté",
+    "duration": 28.933333,
+    "file": "videos/10-compose.mp4"
+  },
+  {
+    "title": "GitHub Actions : workflow écrit, non lancé",
+    "duration": 29.735011,
+    "file": "videos/11-ci.mp4"
+  },
+  {
+    "title": "Kubernetes : manifestes écrits, cluster non lancé",
+    "duration": 34.8,
+    "file": "videos/12-kube.mp4"
+  },
+  {
+    "title": "Diagnostiquer une panne HTTP",
+    "duration": 70.540998,
+    "file": "videos/13-test.mp4"
+  }
+]

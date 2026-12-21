@@ -1,0 +1,6 @@
+.venv/
+*.wav
+*.log
+*.pid
+.env
+.git
