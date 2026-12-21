@@ -10,6 +10,12 @@ k+=(-n "$namespace")
 pids=()
 tmp="$(mktemp -d)"
 cleanup() {
+  local rc=$?
+  if (( rc != 0 )); then
+    "${k[@]}" get pods -o wide || true
+    "${k[@]}" get events --sort-by=.lastTimestamp | tail -n 25 || true
+    "${k[@]}" logs -l app=stt --tail=20 || true
+  fi
   for pid in "${pids[@]}"; do kill "$pid" 2>/dev/null || true; done
   kubectl --context "$context" delete namespace "$namespace" --wait=false || true
   rm -r -- "$tmp"

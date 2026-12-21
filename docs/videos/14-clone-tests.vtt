@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.716 --> 00:00:07.832
+On part d’un dossier vide. Git récupère le code exact ; il n’installe ni Python, ni Docker, ni un modèle.
+
+00:00:19.960 --> 00:00:30.987
+Dans le dossier des deux API, on isole les dépendances dans un environnement virtuel. Pour la vidéo, le dossier wheels contient les mêmes paquets déjà téléchargés depuis Python Package Index.
+
+00:01:05.486 --> 00:01:14.635
+Pytest contrôle le format des requêtes. Par exemple, un client qui envoie un fichier non reconnu doit recevoir une erreur, pas une réponse inventée.
+
+00:01:21.028 --> 00:01:29.328
+Cette fois, on utilise de vrais ports et de vraies requêtes. Les modèles sont remplacés par des doublures : on isole le test du trajet réseau.
+
+00:01:38.189 --> 00:01:48.839
+Le JSON porte la mention fixture. Quand le modèle de test s’arrête, le processeur répond cinq cent deux. Essaie d’expliquer pourquoi redémarrer Whisper ne réglerait pas cette panne.

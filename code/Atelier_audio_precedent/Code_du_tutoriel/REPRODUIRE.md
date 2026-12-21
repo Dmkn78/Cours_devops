@@ -38,7 +38,7 @@ docker compose ps
 bash scripts/smoke.sh
 docker compose down
 ```
-Le CI du dépôt est défini dans `.github/workflows/atelier.yml`. Le cluster de test CI utilise les doublures : il ne déploie pas les modèles réels. Le fichier `k8s/generate.py` produit le manifeste JSON (objet `List`). Dans le cluster kind de l’épisode 8, pour réutiliser le client, ouvre deux terminaux :
+Le CI du dépôt est défini dans `.github/workflows/atelier.yml`. Le cluster de test CI utilise les doublures : il ne déploie pas les modèles réels. Le registre sur `localhost:5000` est éphémère, non destiné à être exposé. Après `docker compose`, le pipeline publie les images déjà testées, enregistre leur digest et installe exactement ces références dans kind. Une mauvaise référence provoque un échec attendu, puis le rollback revient à l’image fonctionnelle. Le fichier `k8s/generate.py` produit le manifeste JSON (objet `List`). Dans le cluster kind de l’épisode 8, pour réutiliser le client, ouvre deux terminaux :
 ```bash
 kubectl --context kind-atelier port-forward service/stt 8001:8001
 kubectl --context kind-atelier port-forward service/processor 8002:8002
@@ -100,3 +100,13 @@ Vérifie trois choses : le modèle affiché est `qwen-audioops`, le backend est 
 ### Test réel en une commande
 
 Après installation et téléchargement, `bash scripts/local-real.sh` prépare les trois services sur les ports 18011 à 18013, vérifie le modèle local, exécute le même trajet et provoque un 502 en coupant uniquement le LLM. Ce script libère ses propres processus. La validation automatique vérifie les mots de référence ; relis aussi le sens du résumé et les éventuels ajouts du modèle.
+
+## Repères pour suivre la formation
+
+| Chapitre | À ouvrir pendant la vidéo | Contrôle indépendant |
+|---|---|---|
+| 14 · Clone vierge | `requirements-test.txt`, `test_services.py` | `python -m pytest -q`, puis `bash scripts/local-fixture.sh`. Le 502 final est attendu, et `fixture` ne parle pas de reconnaissance vocale. |
+| 15 · Moteurs réels | `scripts/local-real.sh`, `services/stt.py`, `services/processor.py` | Regarde le modèle sur 18013, le champ `whisper` et les deux actions. Lance le script avec tes propres fichiers de modèle en local, sans envoyer de voix personnelle à un tiers. |
+| 16 · CI et rollback | Le YAML à la racine du dépôt et l’onglet Actions sur GitHub | Lis le run rouge, puis le vert. Explique ce qui était prêt dans chaque cas : conteneur lancé, endpoint disponible, application vérifiée. Le cluster est éphémère. |
+
+Sur le tournage, le paquet Python est parfois installé depuis des roues déjà téléchargées. Pour le parcours standard, utilise l’installation PyPI de la section 1. Certaines attentes sont raccourcies au montage ; aucune réponse ou sortie d’outil n’est simulée pour ces nouveaux chapitres.

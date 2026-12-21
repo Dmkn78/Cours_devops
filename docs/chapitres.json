@@ -16,13 +16,13 @@
   },
   {
     "title": "Construire l’API de transcription",
-    "duration": 153.765986,
-    "file": "videos/04-stt.mp4"
+    "duration": 59.766,
+    "file": "videos/04-stt-court.mp4"
   },
   {
     "title": "Dépanner l’installation Python",
-    "duration": 72.432018,
-    "file": "videos/05-install.mp4"
+    "duration": 45.432,
+    "file": "videos/05-install-court.mp4"
   },
   {
     "title": "Construire l’API de traitement",
@@ -63,5 +63,23 @@
     "title": "Diagnostiquer une panne HTTP",
     "duration": 70.540998,
     "file": "videos/13-test.mp4"
+  },
+  {
+    "title": "Clone vierge : installation, Pytest et trajet HTTP",
+    "duration": 109.0,
+    "file": "videos/14-clone-tests.mp4",
+    "captions": "videos/14-clone-tests.vtt"
+  },
+  {
+    "title": "Whisper et LLM local : vraie inférence puis panne",
+    "duration": 79.0,
+    "file": "videos/15-moteurs-reels.mp4",
+    "captions": "videos/15-moteurs-reels.vtt"
+  },
+  {
+    "title": "GitHub Actions : du test au rollback dans kind",
+    "duration": 53.5,
+    "file": "videos/16-ci-deploiement.mp4",
+    "captions": "videos/16-ci-deploiement.vtt"
   }
 ]

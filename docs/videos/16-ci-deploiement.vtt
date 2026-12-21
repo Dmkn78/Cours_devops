@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.446 --> 00:00:09.747
+Une commande réussie sur ma machine ne suffit pas. GitHub relance les tests sur une machine neuve. Je compare maintenant les vrais résultats des deux exécutions.
+
+00:00:15.438 --> 00:00:23.909
+Les tests Python passent, mais le premier essai Compose a demandé la page de santé avant que le serveur écoute. L’étape du cluster a été sautée.
+
+00:00:39.021 --> 00:00:53.394
+Après correction, Compose attend que les services répondent. Kubernetes tente ensuite une mise à jour volontairement mauvaise, puis revient à l’image fonctionnelle. Le même test réseau doit repasser. Ce cluster est un laboratoire temporaire.

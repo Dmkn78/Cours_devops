@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:01.469 --> 00:00:11.637
+Cette fois les deux modèles tournent vraiment sur le processeur de la machine. On ne télécharge rien pendant l’inférence. Le fichier est une voix de test sans donnée personnelle.
+
+00:00:20.262 --> 00:00:32.995
+Le premier service reçoit le fichier son. Il rend le texte. Le second service appelle un serveur de langage qui rend un résumé et une liste. Les poids sont chargés au démarrage. Cela peut prendre une minute.
+
+00:01:08.340 --> 00:01:19.104
+Vérifie le mot Whisper dans le résultat et relis les deux actions, pas seulement la forme du JSON. Au dernier test, on coupe uniquement le modèle de langage. Whisper reste disponible.
