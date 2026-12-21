@@ -61,6 +61,21 @@ jobs:
           kubectl_version: v1.31.4
           wait: 180s
           registry: true
+      - name: Relier le nom du registre aux nœuds kind
+        run: |
+          set -euo pipefail
+          # Le runner pousse sur sa boucle locale. Dans le nœud, la même
+          # référence doit désigner le conteneur registre sur le réseau kind.
+          # https://kind.sigs.k8s.io/docs/user/local-registry/
+          nodes=$(kind get nodes --name audioops-ci)
+          test -n "$nodes"
+          while IFS= read -r node; do
+            registry_dir=/etc/containerd/certs.d/localhost:5000
+            docker exec "$node" mkdir -p "$registry_dir"
+            printf '%s\n' '[host."http://kind-registry:5000"]' |
+              docker exec -i "$node" tee "$registry_dir/hosts.toml" >/dev/null
+            docker exec "$node" getent hosts kind-registry
+          done <<< "$nodes"
       - name: Publier les images par digest, déployer et vérifier le rollback
         working-directory: code/Atelier_audio_precedent/Code_du_tutoriel
         run: |
