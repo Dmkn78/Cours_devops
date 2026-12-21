@@ -22,6 +22,7 @@
             }
           },
           "spec": {
+            "automountServiceAccountToken": false,
             "containers": [
               {
                 "name": "stt",
@@ -37,7 +38,27 @@
                     "name": "STT_BACKEND",
                     "value": "fixture"
                   }
-                ]
+                ],
+                "readinessProbe": {
+                  "httpGet": {
+                    "path": "/healthz",
+                    "port": 8001
+                  },
+                  "periodSeconds": 2
+                },
+                "resources": {
+                  "requests": {
+                    "cpu": "50m",
+                    "memory": "64Mi"
+                  },
+                  "limits": {
+                    "cpu": "500m",
+                    "memory": "256Mi"
+                  }
+                },
+                "securityContext": {
+                  "allowPrivilegeEscalation": false
+                }
               }
             ]
           }
@@ -82,6 +103,7 @@
             }
           },
           "spec": {
+            "automountServiceAccountToken": false,
             "containers": [
               {
                 "name": "model",
@@ -93,6 +115,26 @@
                   }
                 ],
                 "env": [],
+                "readinessProbe": {
+                  "httpGet": {
+                    "path": "/healthz",
+                    "port": 8000
+                  },
+                  "periodSeconds": 2
+                },
+                "resources": {
+                  "requests": {
+                    "cpu": "50m",
+                    "memory": "64Mi"
+                  },
+                  "limits": {
+                    "cpu": "500m",
+                    "memory": "256Mi"
+                  }
+                },
+                "securityContext": {
+                  "allowPrivilegeEscalation": false
+                },
                 "command": [
                   "uvicorn",
                   "services.stub:app",
@@ -145,6 +187,7 @@
             }
           },
           "spec": {
+            "automountServiceAccountToken": false,
             "containers": [
               {
                 "name": "processor",
@@ -160,7 +203,27 @@
                     "name": "LLM_LOCAL_URL",
                     "value": "http://model:8000/v1"
                   }
-                ]
+                ],
+                "readinessProbe": {
+                  "httpGet": {
+                    "path": "/healthz",
+                    "port": 8002
+                  },
+                  "periodSeconds": 2
+                },
+                "resources": {
+                  "requests": {
+                    "cpu": "50m",
+                    "memory": "64Mi"
+                  },
+                  "limits": {
+                    "cpu": "500m",
+                    "memory": "256Mi"
+                  }
+                },
+                "securityContext": {
+                  "allowPrivilegeEscalation": false
+                }
               }
             ]
           }

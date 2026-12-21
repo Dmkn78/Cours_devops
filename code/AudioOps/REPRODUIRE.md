@@ -56,4 +56,4 @@ Ouvre http://127.0.0.1:8190/query puis exécute `audioops_http_responses_total`.
 
 ## Parcours audio
 
-Pour les deux services audio et LLM, reprends **Atelier_audio_precedent/REPRODUIRE.md**. Le chemin avec doublures a été exécuté. Les moteurs réels ensemble, Docker, Kubernetes, la passerelle et le déploiement ne sont pas validés par cet atelier.
+Pour les deux services audio et LLM, reprends [le guide des deux services](../Atelier_audio_precedent/Code_du_tutoriel/REPRODUIRE.md). Le chemin avec doublures a été exécuté. Les moteurs réels ensemble, Docker, Kubernetes, la passerelle et le déploiement ne sont pas validés par cet atelier.

@@ -1,0 +1,6 @@
+.venv/
+.pytest_cache/
+__pycache__/
+models/
+essai.wav
+smoke.json

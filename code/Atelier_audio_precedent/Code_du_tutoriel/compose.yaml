@@ -1,6 +1,6 @@
 services:
   stt:
-    build: {context: ".", target: stt}
+    build: {context: ".", target: stt-fixture}
     environment: {STT_BACKEND: fixture}
     ports: ["127.0.0.1:8001:8001"]
   processor:
