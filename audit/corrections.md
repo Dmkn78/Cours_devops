@@ -8,3 +8,7 @@ Référence de départ : [43/100 et les six rapports](README.md). Ce journal sé
 - Moteurs : première inférence CPU intégrale réalisée avec les poids Whisper et Qwen dans la VM. L’audio de référence initial a donné une erreur de transcription (« serment » au lieu de « serveur ») et le LLM a copié un symbole du prompt dans les actions. Réponse JSON valide, fidélité insuffisante. Le prompt et le fichier de référence ont donc été repris avant nouvelle vérification.
 - Le lecteur propose un lien direct si la lecture échoue ; le cours commence maintenant par un clone et trois contrôles. Un cas de mauvais port vérifie le transfert pédagogique.
 - Le workflow de laboratoire doit encore être validé par une exécution GitHub du commit qui l’introduit. Ne pas confondre ce workflow avec le build Pages déjà réussi.
+
+## Premier passage CI : tests verts, mise en conteneur à corriger
+
+[Exécution 50794666119](https://github.com/Dmkn78/Cours_devops/actions/runs/50794666119) : suite de tests réussie, images Docker construites. Le premier curl a été lancé juste après le démarrage du conteneur et a reçu une connexion réinitialisée (curl 56). Kubernetes a été sauté. Le cycle suivant change le critère : attendre des checks HTTP verts dans Compose et attendre explicitement les ports de Kubernetes avant le smoke test.

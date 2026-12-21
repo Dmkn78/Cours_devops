@@ -44,10 +44,8 @@ jobs:
         working-directory: code/Atelier_audio_precedent/Code_du_tutoriel
         run: |
           docker compose config --quiet
-          docker compose up --build -d
-          for port in 8001 8002; do
-            curl -fsS --retry 20 --retry-connrefused --retry-delay 1 "http://127.0.0.1:$port/healthz"
-          done
+          docker compose up --build --wait --wait-timeout 60
+          docker compose ps
           bash scripts/smoke.sh
       - name: Nettoyer Compose
         if: always()

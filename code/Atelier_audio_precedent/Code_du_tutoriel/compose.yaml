@@ -3,12 +3,27 @@ services:
     build: {context: ".", target: stt-fixture}
     environment: {STT_BACKEND: fixture}
     ports: ["127.0.0.1:8001:8001"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8001/healthz', timeout=2).close()"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
   processor:
     build: {context: ".", target: processor}
     environment:
       LLM_LOCAL_URL: http://model:8000/v1
       LLM_LOCAL_MODEL: fixture
     ports: ["127.0.0.1:8002:8002"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8002/healthz', timeout=2).close()"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
   model:
     build: {context: ".", target: processor}
     command: ["uvicorn","services.stub:app","--host","0.0.0.0","--port","8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/healthz', timeout=2).close()"]
+      interval: 2s
+      timeout: 3s
+      retries: 20

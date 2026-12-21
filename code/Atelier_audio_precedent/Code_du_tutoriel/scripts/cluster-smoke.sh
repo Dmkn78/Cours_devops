@@ -19,11 +19,22 @@ trap cleanup EXIT
 for d in stt model processor; do
   "${k[@]}" rollout status "deployment/$d" --timeout=90s
 done
+wait_port() {
+  local port="$1"
+  for ((i=0;i<20;i++)); do
+    if curl -fsS --max-time 2 "http://127.0.0.1:$port/healthz" 2>/dev/null; then
+      printf '\n'; return
+    fi
+    sleep 1
+  done
+  cat "$tmp"/*.log >&2
+  return 1
+}
 for target in stt:8001 processor:8002; do
   name="${target%:*}"; port="${target#*:}"
   "${k[@]}" port-forward --address 127.0.0.1 "svc/$name" "$port:$port" >"$tmp/$name.log" 2>&1 &
   pids+=("$!")
-  curl -fsS --retry 10 --retry-connrefused --retry-delay 1 "http://127.0.0.1:$port/healthz"
+  wait_port "$port"
 done
 bash scripts/smoke.sh
 # Panne contrôlée du déploiement : image inexistante, sans accès registre.
@@ -41,5 +52,5 @@ kill "${pids[1]}" 2>/dev/null || true
 wait "${pids[1]}" 2>/dev/null || true
 "${k[@]}" port-forward --address 127.0.0.1 svc/processor 8002:8002 >"$tmp/processor.log" 2>&1 &
 pids[1]="$!"
-curl -fsS --retry 10 --retry-connrefused --retry-delay 1 http://127.0.0.1:8002/healthz
+wait_port 8002
 bash scripts/smoke.sh

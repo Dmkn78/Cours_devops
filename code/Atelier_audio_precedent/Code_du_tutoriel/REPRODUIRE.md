@@ -33,7 +33,7 @@ Le WAV de test contient du silence. Le champ `backend: fixture` indique que la p
 ## 5 à 8 : variantes à essayer sur ta machine
 Arrête les processus Python avant d’occuper les mêmes ports avec Compose. Docker, Docker Compose, GitHub Actions et le cluster Kubernetes sont expliqués dans les vidéos ; l’exécution des builds/rollouts n’a pas été validée sur la VM.
 ```bash
-docker compose up --build -d
+docker compose up --build --wait
 docker compose ps
 bash scripts/smoke.sh
 docker compose down
@@ -96,3 +96,7 @@ Vérifie trois choses : le modèle affiché est `qwen-audioops`, le backend est 
 2. Arrête le service de transcription. Prédis ce qui se passe si tu appelles directement le processeur avec du texte. Vérifie.
 3. Redémarre la transcription puis arrête le serveur du LLM. Prédis le résultat de la chaîne. Vérifie que le STT reste disponible et que seul le traitement renvoie 502.
 4. Redémarre le LLM et rejoue la même requête. Explique à voix haute, sans jargon, pourquoi on ne corrige pas un 502 par un changement du format WAV.
+
+### Test réel en une commande
+
+Après installation et téléchargement, `bash scripts/local-real.sh` prépare les trois services sur les ports 18011 à 18013, vérifie le modèle local, exécute le même trajet et provoque un 502 en coupant uniquement le LLM. Ce script libère ses propres processus. La validation automatique vérifie les mots de référence ; relis aussi le sens du résumé et les éventuels ajouts du modèle.
