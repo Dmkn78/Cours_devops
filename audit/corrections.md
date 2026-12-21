@@ -12,3 +12,7 @@ Référence de départ : [43/100 et les six rapports](README.md). Ce journal sé
 ## Premier passage CI : tests verts, mise en conteneur à corriger
 
 [Exécution 50794666119](https://github.com/Dmkn78/Cours_devops/actions/runs/50794666119) : suite de tests réussie, images Docker construites. Le premier curl a été lancé juste après le démarrage du conteneur et a reçu une connexion réinitialisée (curl 56). Kubernetes a été sauté. Le cycle suivant change le critère : attendre des checks HTTP verts dans Compose et attendre explicitement les ports de Kubernetes avant le smoke test.
+
+## Second passage : Docker et Kubernetes réellement exécutés
+
+[Exécution 50794945237](https://github.com/Dmkn78/Cours_devops/actions/runs/50794945237) : tests, Compose, déploiement kind en laboratoire isolé, échec provoqué d’une mise à jour et retour à l’image initiale ont passé leurs étapes. Le test porte sur les contrats et les images de démonstration, pas sur un cluster de production ni sur des poids de modèles dans des conteneurs. Une itération supplémentaire ajoute la publication par digest dans un registre éphémère, sans compte de registre.

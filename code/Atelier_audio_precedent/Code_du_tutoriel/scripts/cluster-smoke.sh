@@ -15,7 +15,8 @@ cleanup() {
   rm -r -- "$tmp"
 }
 trap cleanup EXIT
-"${k[@]}" apply -f k8s/atelier.json
+manifest="${2:-k8s/atelier.json}"
+"${k[@]}" apply -f "$manifest"
 for d in stt model processor; do
   "${k[@]}" rollout status "deployment/$d" --timeout=90s
 done
@@ -38,7 +39,15 @@ for target in stt:8001 processor:8002; do
 done
 bash scripts/smoke.sh
 # Panne contrôlée du déploiement : image inexistante, sans accès registre.
-"${k[@]}" set image deployment/processor processor=atelier-processor:introuvable
+deployed="$("${k[@]}" get deployment processor -o jsonpath='{.spec.template.spec.containers[0].image}')"
+if [[ "$deployed" == localhost:5000/*@sha256:* ]]; then
+  missing="${deployed%@*}@sha256:0000000000000000000000000000000000000000000000000000000000000000"
+else
+  missing=atelier-processor:introuvable
+fi
+printf 'Image validée avant incident : %s\n' "$deployed"
+"${k[@]}" get pods -l app=processor -o custom-columns=IMAGE:.spec.containers[0].image,IMAGE_ID:.status.containerStatuses[0].imageID
+"${k[@]}" set image deployment/processor "processor=$missing"
 if "${k[@]}" rollout status deployment/processor --timeout=25s; then
   echo 'Le rollout aurait dû échouer' >&2
   exit 1
@@ -46,7 +55,7 @@ fi
 "${k[@]}" get pods -l app=processor
 "${k[@]}" rollout undo deployment/processor
 "${k[@]}" rollout status deployment/processor --timeout=90s
-test "$("${k[@]}" get deployment processor -o jsonpath='{.spec.template.spec.containers[0].image}')" = atelier-processor:lab
+test "$("${k[@]}" get deployment processor -o jsonpath='{.spec.template.spec.containers[0].image}')" = "$deployed"
 # Un port-forward était lié à un Pod, pas au Deployment : reconnecter après rollback.
 kill "${pids[1]}" 2>/dev/null || true
 wait "${pids[1]}" 2>/dev/null || true
@@ -54,3 +63,4 @@ wait "${pids[1]}" 2>/dev/null || true
 pids[1]="$!"
 wait_port 8002
 bash scripts/smoke.sh
+echo 'Rollback : image initiale restaurée, test HTTP réussi.'

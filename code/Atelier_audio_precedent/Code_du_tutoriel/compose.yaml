@@ -1,5 +1,6 @@
 services:
   stt:
+    image: audioops-stt:build
     build: {context: ".", target: stt-fixture}
     environment: {STT_BACKEND: fixture}
     ports: ["127.0.0.1:8001:8001"]
@@ -9,6 +10,7 @@ services:
       timeout: 3s
       retries: 20
   processor:
+    image: audioops-processor:build
     build: {context: ".", target: processor}
     environment:
       LLM_LOCAL_URL: http://model:8000/v1
@@ -20,6 +22,7 @@ services:
       timeout: 3s
       retries: 20
   model:
+    image: audioops-model:build
     build: {context: ".", target: processor}
     command: ["uvicorn","services.stub:app","--host","0.0.0.0","--port","8000"]
     healthcheck:

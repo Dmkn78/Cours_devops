@@ -53,16 +53,29 @@ jobs:
         run: |
           docker compose logs --no-color --tail 30
           docker compose down
-      - name: Créer un cluster isolé sur le runner
+      - name: Créer un cluster et un registre éphémères sur le runner
         uses: helm/kind-action@v1.12.0
         with:
           cluster_name: audioops-ci
           version: v0.29.0
-      - name: Déployer et vérifier le rollback
+          kubectl_version: v1.33.1
+          wait: 180s
+          registry: true
+      - name: Publier les images par digest, déployer et vérifier le rollback
         working-directory: code/Atelier_audio_precedent/Code_du_tutoriel
         run: |
-          docker build --target stt-fixture -t atelier-stt:lab .
-          docker build --target processor -t atelier-processor:lab .
-          docker image inspect atelier-stt:lab atelier-processor:lab --format '{{.Id}}'
-          kind load docker-image --name audioops-ci atelier-stt:lab atelier-processor:lab
-          bash scripts/cluster-smoke.sh kind-audioops-ci
+          set -euo pipefail
+          # Le registre de test n'est accessible que sur le runner éphémère.
+          # Réutilise les images exactes testées dans Compose, sans nouveau build.
+          stt=localhost:5000/audioops-stt:ci
+          proc=localhost:5000/audioops-processor:ci
+          docker tag audioops-stt:build "$stt"
+          docker tag audioops-processor:build "$proc"
+          docker push "$stt"
+          docker push "$proc"
+          stt_digest=$(docker image inspect "$stt" --format '{{range .RepoDigests}}{{println .}}{{end}}' | grep -m1 '^localhost:5000/audioops-stt@sha256:')
+          proc_digest=$(docker image inspect "$proc" --format '{{range .RepoDigests}}{{println .}}{{end}}' | grep -m1 '^localhost:5000/audioops-processor@sha256:')
+          echo "STT : $stt_digest"
+          echo "Processeur : $proc_digest"
+          python k8s/generate.py --stt-image "$stt_digest" --processor-image "$proc_digest" > "$RUNNER_TEMP/audioops.json"
+          bash scripts/cluster-smoke.sh kind-audioops-ci "$RUNNER_TEMP/audioops.json"
