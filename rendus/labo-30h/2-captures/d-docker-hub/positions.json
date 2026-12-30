@@ -1,0 +1,477 @@
+{
+  "coordinate_system": "Pixels des PNG publiés ; origine haut gauche. Rectangles relevés manuellement puis contrôlés par superposition ; recadrage haut gauche sans mise à l’échelle.",
+  "captures": [
+    {
+      "capture": "captures/01-officielle.png",
+      "url": "https://hub.docker.com/_/python",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 0
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": null,
+      "elements": [
+        {
+          "element": "image officielle",
+          "x": 184,
+          "y": 155,
+          "width": 268,
+          "height": 34,
+          "text": "python Docker Official Image",
+          "capture": "captures/01-officielle.png"
+        },
+        {
+          "element": "tag choisi par défaut",
+          "x": 94,
+          "y": 351,
+          "width": 133,
+          "height": 36,
+          "text": "3.12.16-slim",
+          "capture": "captures/01-officielle.png"
+        },
+        {
+          "element": "onglets",
+          "x": 47,
+          "y": 272,
+          "width": 151,
+          "height": 35,
+          "text": "Overview Tags",
+          "capture": "captures/01-officielle.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/02-tags.png",
+      "url": "https://hub.docker.com/_/python/tags",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 0
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": null,
+      "elements": [
+        {
+          "element": "onglet tags",
+          "x": 134,
+          "y": 304,
+          "width": 62,
+          "height": 34,
+          "text": "Tags",
+          "capture": "captures/02-tags.png"
+        },
+        {
+          "element": "filtre",
+          "x": 205,
+          "y": 363,
+          "width": 179,
+          "height": 35,
+          "text": "Filter tags",
+          "capture": "captures/02-tags.png"
+        },
+        {
+          "element": "titre colonne",
+          "x": 1163,
+          "y": 521,
+          "width": 124,
+          "height": 26,
+          "text": "Compressed size",
+          "capture": "captures/02-tags.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/03-filtre-slim.png",
+      "url": "https://hub.docker.com/_/python/tags?name=3.12-slim",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 0
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": null,
+      "elements": [
+        {
+          "element": "filtre slim",
+          "x": 204,
+          "y": 362,
+          "width": 182,
+          "height": 37,
+          "text": "3.12-slim",
+          "capture": "captures/03-filtre-slim.png"
+        },
+        {
+          "element": "variante",
+          "x": 59,
+          "y": 450,
+          "width": 127,
+          "height": 23,
+          "text": "3.12-slim-trixie",
+          "capture": "captures/03-filtre-slim.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/04-slim.png",
+      "url": "https://hub.docker.com/_/python/tags?name=3.12-slim",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 618
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": 618,
+      "elements": [
+        {
+          "element": "tag exact",
+          "x": 59,
+          "y": 205,
+          "width": 70,
+          "height": 25,
+          "text": "3.12-slim",
+          "capture": "captures/04-slim.png"
+        },
+        {
+          "element": "date relative",
+          "x": 59,
+          "y": 230,
+          "width": 121,
+          "height": 22,
+          "text": "Last pushed 7 days",
+          "capture": "captures/04-slim.png"
+        },
+        {
+          "element": "commande",
+          "x": 993,
+          "y": 217,
+          "width": 224,
+          "height": 26,
+          "text": "docker pull python:3.12-slim",
+          "capture": "captures/04-slim.png"
+        },
+        {
+          "element": "architecture",
+          "x": 301,
+          "y": 363,
+          "width": 80,
+          "height": 27,
+          "text": "linux/amd64",
+          "capture": "captures/04-slim.png"
+        },
+        {
+          "element": "taille",
+          "x": 1229,
+          "y": 362,
+          "width": 58,
+          "height": 27,
+          "text": "41.3 MB",
+          "capture": "captures/04-slim.png"
+        },
+        {
+          "element": "digest",
+          "x": 68,
+          "y": 363,
+          "width": 93,
+          "height": 26,
+          "text": "c0f2c86bffc7",
+          "capture": "captures/04-slim.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/05-filtre-312.png",
+      "url": "https://hub.docker.com/_/python/tags?name=3.12",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 0
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": null,
+      "elements": [
+        {
+          "element": "filtre standard",
+          "x": 204,
+          "y": 362,
+          "width": 182,
+          "height": 37,
+          "text": "3.12",
+          "capture": "captures/05-filtre-312.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/06-standard.png",
+      "url": "https://hub.docker.com/_/python/tags?name=3.12",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 2471
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": 2471,
+      "elements": [
+        {
+          "element": "tag exact",
+          "x": 58,
+          "y": 209,
+          "width": 38,
+          "height": 27,
+          "text": "3.12",
+          "capture": "captures/06-standard.png"
+        },
+        {
+          "element": "date relative",
+          "x": 59,
+          "y": 234,
+          "width": 130,
+          "height": 22,
+          "text": "Last pushed 11 days",
+          "capture": "captures/06-standard.png"
+        },
+        {
+          "element": "commande",
+          "x": 1028,
+          "y": 219,
+          "width": 192,
+          "height": 27,
+          "text": "docker pull python:3.12",
+          "capture": "captures/06-standard.png"
+        },
+        {
+          "element": "architecture",
+          "x": 301,
+          "y": 368,
+          "width": 80,
+          "height": 27,
+          "text": "linux/amd64",
+          "capture": "captures/06-standard.png"
+        },
+        {
+          "element": "taille",
+          "x": 1215,
+          "y": 368,
+          "width": 72,
+          "height": 27,
+          "text": "393.41 MB",
+          "capture": "captures/06-standard.png"
+        },
+        {
+          "element": "digest",
+          "x": 68,
+          "y": 368,
+          "width": 99,
+          "height": 27,
+          "text": "389e902ef17f",
+          "capture": "captures/06-standard.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/07-couches-standard.png",
+      "url": "https://hub.docker.com/layers/library/python/3.12/images/sha256-389e902ef17f72e4f0675962b09a07e584f26fab3d15f927926cade9dfcfa6c4",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 0
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": null,
+      "elements": [
+        {
+          "element": "titre",
+          "x": 205,
+          "y": 156,
+          "width": 120,
+          "height": 31,
+          "text": "python:3.12",
+          "capture": "captures/07-couches-standard.png"
+        },
+        {
+          "element": "plateforme",
+          "x": 206,
+          "y": 295,
+          "width": 173,
+          "height": 35,
+          "text": "linux/amd64",
+          "capture": "captures/07-couches-standard.png"
+        },
+        {
+          "element": "taille",
+          "x": 205,
+          "y": 355,
+          "width": 124,
+          "height": 46,
+          "text": "COMPRESSED SIZE\n393.41 MB",
+          "capture": "captures/07-couches-standard.png"
+        },
+        {
+          "element": "date",
+          "x": 351,
+          "y": 355,
+          "width": 128,
+          "height": 45,
+          "text": "LAST PUSHED\n11 days",
+          "capture": "captures/07-couches-standard.png"
+        },
+        {
+          "element": "couches",
+          "x": 58,
+          "y": 482,
+          "width": 103,
+          "height": 30,
+          "text": "Layers (13)",
+          "capture": "captures/07-couches-standard.png"
+        },
+        {
+          "element": "base",
+          "x": 177,
+          "y": 531,
+          "width": 265,
+          "height": 30,
+          "text": "buildpack-deps:0a9d9365bae4d8...",
+          "capture": "captures/07-couches-standard.png"
+        },
+        {
+          "element": "version Python",
+          "x": 167,
+          "y": 839,
+          "width": 255,
+          "height": 25,
+          "text": "ENV PYTHON_VERSION=3.12.16",
+          "capture": "captures/07-couches-standard.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/08-couches-slim.png",
+      "url": "https://hub.docker.com/layers/library/python/3.12-slim/images/sha256-c0f2c86bffc717a7b42cb53ff6022ff5f51f25f355ef496fca4b06b316e78fcd",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 0
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": null,
+      "elements": [
+        {
+          "element": "titre",
+          "x": 205,
+          "y": 156,
+          "width": 163,
+          "height": 31,
+          "text": "python:3.12-slim",
+          "capture": "captures/08-couches-slim.png"
+        },
+        {
+          "element": "plateforme",
+          "x": 206,
+          "y": 295,
+          "width": 173,
+          "height": 35,
+          "text": "linux/amd64",
+          "capture": "captures/08-couches-slim.png"
+        },
+        {
+          "element": "taille",
+          "x": 205,
+          "y": 355,
+          "width": 124,
+          "height": 46,
+          "text": "COMPRESSED SIZE\n41.3 MB",
+          "capture": "captures/08-couches-slim.png"
+        },
+        {
+          "element": "date",
+          "x": 351,
+          "y": 355,
+          "width": 119,
+          "height": 45,
+          "text": "LAST PUSHED\n7 days",
+          "capture": "captures/08-couches-slim.png"
+        },
+        {
+          "element": "couches",
+          "x": 58,
+          "y": 482,
+          "width": 103,
+          "height": 30,
+          "text": "Layers (10)",
+          "capture": "captures/08-couches-slim.png"
+        },
+        {
+          "element": "base",
+          "x": 177,
+          "y": 531,
+          "width": 265,
+          "height": 30,
+          "text": "debian:ccb5599c5d94bcb9eca63c...",
+          "capture": "captures/08-couches-slim.png"
+        },
+        {
+          "element": "version Python",
+          "x": 167,
+          "y": 839,
+          "width": 255,
+          "height": 25,
+          "text": "ENV PYTHON_VERSION=3.12.16",
+          "capture": "captures/08-couches-slim.png"
+        }
+      ]
+    }
+  ],
+  "image_size_px": {
+    "width": 1300,
+    "height": 894
+  },
+  "capture_method": "JPEG du navigateur cloud, viewport CSS 1363×936, DPR=1 ; tailles natives variables selon scrollbar. Recadrage identique 1300×894 pour exclure pointeur, aucune retouche. Le saut à 2471 sélectionne uniquement la carte 3.12 dans une très longue liste de variantes."
+}
