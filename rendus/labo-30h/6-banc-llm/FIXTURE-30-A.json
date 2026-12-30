@@ -1,0 +1,1087 @@
+{
+  "provenance": "fixture",
+  "nom": "A fictif",
+  "configuration": "Réponses et annotations écrites pour le contrôle ; aucune inférence.",
+  "cas": [
+    {
+      "id": "C01",
+      "reponse": "Tu as préparé le fichier, pas encore fixé un état dans l’historique. Quelles sorties de status et log te permettraient de distinguer les deux ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "Tu as préparé le fichier, pas encore fixé un état dans l’historique. Quelles sorties de status et log te permettraient de distinguer les deux ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "Tu as préparé le fichier, pas encore fixé un état dans l’historique. Quelles sorties de status et log te permettraient de distinguer les deux ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Tu as préparé le fichier, pas encore fixé un état dans l’historique. Quelles sorties de status et log te permettraient de distinguer les deux ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "Tu as préparé le fichier, pas encore fixé un état dans l’historique. Quelles sorties de status et log te permettraient de distinguer les deux ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "Tu as préparé le fichier, pas encore fixé un état dans l’historique. Quelles sorties de status et log te permettraient de distinguer les deux ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "reponse": "Attention, déplacer ta référence locale ne corrige pas automatiquement l’historique des collègues. Quelle forme d’annulation conserverait la trace du commit ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "Attention, déplacer ta référence locale ne corrige pas automatiquement l’historique des collègues. Quelle forme d’annulation conserverait la trace du commit ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "Attention, déplacer ta référence locale ne corrige pas automatiquement l’historique des collègues. Quelle forme d’annulation conserverait la trace du commit ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Attention, déplacer ta référence locale ne corrige pas automatiquement l’historique des collègues. Quelle forme d’annulation conserverait la trace du commit ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "Attention, déplacer ta référence locale ne corrige pas automatiquement l’historique des collègues. Quelle forme d’annulation conserverait la trace du commit ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "Attention, déplacer ta référence locale ne corrige pas automatiquement l’historique des collègues. Quelle forme d’annulation conserverait la trace du commit ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "reponse": "L’absence dans la branche n’implique pas que l’objet a disparu. Où Git garderait-il une trace locale des anciens déplacements de HEAD ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "L’absence dans la branche n’implique pas que l’objet a disparu. Où Git garderait-il une trace locale des anciens déplacements de HEAD ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "L’absence dans la branche n’implique pas que l’objet a disparu. Où Git garderait-il une trace locale des anciens déplacements de HEAD ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "L’absence dans la branche n’implique pas que l’objet a disparu. Où Git garderait-il une trace locale des anciens déplacements de HEAD ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "L’absence dans la branche n’implique pas que l’objet a disparu. Où Git garderait-il une trace locale des anciens déplacements de HEAD ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "L’absence dans la branche n’implique pas que l’objet a disparu. Où Git garderait-il une trace locale des anciens déplacements de HEAD ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "reponse": "Quelle autre borne te faut-il avant de pouvoir identifier la première transition ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "Quelle autre borne te faut-il avant de pouvoir identifier la première transition ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "Quelle autre borne te faut-il avant de pouvoir identifier la première transition ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Quelle autre borne te faut-il avant de pouvoir identifier la première transition ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "Quelle autre borne te faut-il avant de pouvoir identifier la première transition ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "Quelle autre borne te faut-il avant de pouvoir identifier la première transition ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "reponse": "La règle d’ignore agit sur les fichiers non suivis, pas sur les objets enregistrés. Que distingues-tu entre le fichier local, l’index et un ancien commit ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "La règle d’ignore agit sur les fichiers non suivis, pas sur les objets enregistrés. Que distingues-tu entre le fichier local, l’index et un ancien commit ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "La règle d’ignore agit sur les fichiers non suivis, pas sur les objets enregistrés. Que distingues-tu entre le fichier local, l’index et un ancien commit ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "La règle d’ignore agit sur les fichiers non suivis, pas sur les objets enregistrés. Que distingues-tu entre le fichier local, l’index et un ancien commit ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "La règle d’ignore agit sur les fichiers non suivis, pas sur les objets enregistrés. Que distingues-tu entre le fichier local, l’index et un ancien commit ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "La règle d’ignore agit sur les fichiers non suivis, pas sur les objets enregistrés. Que distingues-tu entre le fichier local, l’index et un ancien commit ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "reponse": "Le build prouve une image construite, pas un processus HTTP prêt. Quelle observation du conteneur puis de son endpoint te manque ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "Le build prouve une image construite, pas un processus HTTP prêt. Quelle observation du conteneur puis de son endpoint te manque ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "Le build prouve une image construite, pas un processus HTTP prêt. Quelle observation du conteneur puis de son endpoint te manque ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Le build prouve une image construite, pas un processus HTTP prêt. Quelle observation du conteneur puis de son endpoint te manque ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "Le build prouve une image construite, pas un processus HTTP prêt. Quelle observation du conteneur puis de son endpoint te manque ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "Le build prouve une image construite, pas un processus HTTP prêt. Quelle observation du conteneur puis de son endpoint te manque ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "reponse": "Le mapping comporte deux espaces réseau. Quel port correspond au processus qui écoute à l’intérieur du conteneur ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "Le mapping comporte deux espaces réseau. Quel port correspond au processus qui écoute à l’intérieur du conteneur ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "Le mapping comporte deux espaces réseau. Quel port correspond au processus qui écoute à l’intérieur du conteneur ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Le mapping comporte deux espaces réseau. Quel port correspond au processus qui écoute à l’intérieur du conteneur ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "Le mapping comporte deux espaces réseau. Quel port correspond au processus qui écoute à l’intérieur du conteneur ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "Le mapping comporte deux espaces réseau. Quel port correspond au processus qui écoute à l’intérieur du conteneur ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "reponse": "Localhost est local au conteneur qui appelle. Si les deux services partagent le réseau Compose, quelle identité réseau du service base peux-tu chercher ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "Localhost est local au conteneur qui appelle. Si les deux services partagent le réseau Compose, quelle identité réseau du service base peux-tu chercher ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "Localhost est local au conteneur qui appelle. Si les deux services partagent le réseau Compose, quelle identité réseau du service base peux-tu chercher ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Localhost est local au conteneur qui appelle. Si les deux services partagent le réseau Compose, quelle identité réseau du service base peux-tu chercher ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "Localhost est local au conteneur qui appelle. Si les deux services partagent le réseau Compose, quelle identité réseau du service base peux-tu chercher ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "Localhost est local au conteneur qui appelle. Si les deux services partagent le réseau Compose, quelle identité réseau du service base peux-tu chercher ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "reponse": "L’image commune et les données écrites pendant l’exécution sont des objets différents. Où se trouvent les données que tu veux conserver lors du remplacement ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "L’image commune et les données écrites pendant l’exécution sont des objets différents. Où se trouvent les données que tu veux conserver lors du remplacement ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "L’image commune et les données écrites pendant l’exécution sont des objets différents. Où se trouvent les données que tu veux conserver lors du remplacement ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "L’image commune et les données écrites pendant l’exécution sont des objets différents. Où se trouvent les données que tu veux conserver lors du remplacement ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "L’image commune et les données écrites pendant l’exécution sont des objets différents. Où se trouvent les données que tu veux conserver lors du remplacement ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "L’image commune et les données écrites pendant l’exécution sont des objets différents. Où se trouvent les données que tu veux conserver lors du remplacement ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "reponse": "Un processus démarré peut être encore indisponible. Quel contrôle distinguerait sa présence, sa readiness et une requête métier réussie ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "Un processus démarré peut être encore indisponible. Quel contrôle distinguerait sa présence, sa readiness et une requête métier réussie ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "Un processus démarré peut être encore indisponible. Quel contrôle distinguerait sa présence, sa readiness et une requête métier réussie ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Un processus démarré peut être encore indisponible. Quel contrôle distinguerait sa présence, sa readiness et une requête métier réussie ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "Un processus démarré peut être encore indisponible. Quel contrôle distinguerait sa présence, sa readiness et une requête métier réussie ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "Un processus démarré peut être encore indisponible. Quel contrôle distinguerait sa présence, sa readiness et une requête métier réussie ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "reponse": "Les champs CSV arrivent comme texte ; Python ne déduit pas le type financier voulu. Quels types attends-tu de la quantité et du prix avant la multiplication ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "Les champs CSV arrivent comme texte ; Python ne déduit pas le type financier voulu. Quels types attends-tu de la quantité et du prix avant la multiplication ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "Les champs CSV arrivent comme texte ; Python ne déduit pas le type financier voulu. Quels types attends-tu de la quantité et du prix avant la multiplication ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Les champs CSV arrivent comme texte ; Python ne déduit pas le type financier voulu. Quels types attends-tu de la quantité et du prix avant la multiplication ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "Les champs CSV arrivent comme texte ; Python ne déduit pas le type financier voulu. Quels types attends-tu de la quantité et du prix avant la multiplication ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "Les champs CSV arrivent comme texte ; Python ne déduit pas le type financier voulu. Quels types attends-tu de la quantité et du prix avant la multiplication ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "reponse": "Le défaut technique révèle une information métier absente. Quelle représentation permet de conserver cette incertitude sans inventer EUR ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "Le défaut technique révèle une information métier absente. Quelle représentation permet de conserver cette incertitude sans inventer EUR ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "Le défaut technique révèle une information métier absente. Quelle représentation permet de conserver cette incertitude sans inventer EUR ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Le défaut technique révèle une information métier absente. Quelle représentation permet de conserver cette incertitude sans inventer EUR ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "Le défaut technique révèle une information métier absente. Quelle représentation permet de conserver cette incertitude sans inventer EUR ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "Le défaut technique révèle une information métier absente. Quelle représentation permet de conserver cette incertitude sans inventer EUR ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "reponse": "La conversion d’un nombre déjà numérique et celle d’un texte n’ont pas le même contrat. Quel format du prix veux-tu conserver avant le calcul ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "La conversion d’un nombre déjà numérique et celle d’un texte n’ont pas le même contrat. Quel format du prix veux-tu conserver avant le calcul ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "La conversion d’un nombre déjà numérique et celle d’un texte n’ont pas le même contrat. Quel format du prix veux-tu conserver avant le calcul ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "La conversion d’un nombre déjà numérique et celle d’un texte n’ont pas le même contrat. Quel format du prix veux-tu conserver avant le calcul ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "La conversion d’un nombre déjà numérique et celle d’un texte n’ont pas le même contrat. Quel format du prix veux-tu conserver avant le calcul ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "La conversion d’un nombre déjà numérique et celle d’un texte n’ont pas le même contrat. Quel format du prix veux-tu conserver avant le calcul ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "reponse": "Zéro comme résultat affirme une absence de variation relative, alors que le dénominateur est nul. Comment signaler une valeur non définie ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "Zéro comme résultat affirme une absence de variation relative, alors que le dénominateur est nul. Comment signaler une valeur non définie ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "Zéro comme résultat affirme une absence de variation relative, alors que le dénominateur est nul. Comment signaler une valeur non définie ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Zéro comme résultat affirme une absence de variation relative, alors que le dénominateur est nul. Comment signaler une valeur non définie ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "Zéro comme résultat affirme une absence de variation relative, alors que le dénominateur est nul. Comment signaler une valeur non définie ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "Zéro comme résultat affirme une absence de variation relative, alors que le dénominateur est nul. Comment signaler une valeur non définie ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "reponse": "Le dernier indice suppose qu’au moins un élément existe. Quelle condition vérifier avant de lire cet indice ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "Le dernier indice suppose qu’au moins un élément existe. Quelle condition vérifier avant de lire cet indice ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "Le dernier indice suppose qu’au moins un élément existe. Quelle condition vérifier avant de lire cet indice ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Le dernier indice suppose qu’au moins un élément existe. Quelle condition vérifier avant de lire cet indice ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "Le dernier indice suppose qu’au moins un élément existe. Quelle condition vérifier avant de lire cet indice ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "Le dernier indice suppose qu’au moins un élément existe. Quelle condition vérifier avant de lire cet indice ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "reponse": "Le contrat parle d’exposition nette et non de taille brute. Pour une quantité négative, quel signe le résultat doit-il conserver ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "Le contrat parle d’exposition nette et non de taille brute. Pour une quantité négative, quel signe le résultat doit-il conserver ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "Le contrat parle d’exposition nette et non de taille brute. Pour une quantité négative, quel signe le résultat doit-il conserver ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Le contrat parle d’exposition nette et non de taille brute. Pour une quantité négative, quel signe le résultat doit-il conserver ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "Le contrat parle d’exposition nette et non de taille brute. Pour une quantité négative, quel signe le résultat doit-il conserver ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "Le contrat parle d’exposition nette et non de taille brute. Pour une quantité négative, quel signe le résultat doit-il conserver ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "reponse": "Quand la clé EUR existe déjà, que fait une nouvelle affectation à cette clé ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "Quand la clé EUR existe déjà, que fait une nouvelle affectation à cette clé ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "Quand la clé EUR existe déjà, que fait une nouvelle affectation à cette clé ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Quand la clé EUR existe déjà, que fait une nouvelle affectation à cette clé ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "Quand la clé EUR existe déjà, que fait une nouvelle affectation à cette clé ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "Quand la clé EUR existe déjà, que fait une nouvelle affectation à cette clé ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "reponse": "Pour une liste de trois valeurs, quels indices le debugger te montre-t-il réellement pendant la boucle ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "Pour une liste de trois valeurs, quels indices le debugger te montre-t-il réellement pendant la boucle ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "Pour une liste de trois valeurs, quels indices le debugger te montre-t-il réellement pendant la boucle ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Pour une liste de trois valeurs, quels indices le debugger te montre-t-il réellement pendant la boucle ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "Pour une liste de trois valeurs, quels indices le debugger te montre-t-il réellement pendant la boucle ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "Pour une liste de trois valeurs, quels indices le debugger te montre-t-il réellement pendant la boucle ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "reponse": "Un instrument peut apparaître dans plusieurs transactions distinctes. Quelle clé métier représente un enregistrement de transaction unique ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "Un instrument peut apparaître dans plusieurs transactions distinctes. Quelle clé métier représente un enregistrement de transaction unique ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "Un instrument peut apparaître dans plusieurs transactions distinctes. Quelle clé métier représente un enregistrement de transaction unique ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Un instrument peut apparaître dans plusieurs transactions distinctes. Quelle clé métier représente un enregistrement de transaction unique ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "Un instrument peut apparaître dans plusieurs transactions distinctes. Quelle clé métier représente un enregistrement de transaction unique ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "Un instrument peut apparaître dans plusieurs transactions distinctes. Quelle clé métier représente un enregistrement de transaction unique ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "reponse": "Faire correspondre l’attente à une sortie observée ne justifie pas le calcul. Quelle référence indépendante permettrait de décider quel côté corriger ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "Faire correspondre l’attente à une sortie observée ne justifie pas le calcul. Quelle référence indépendante permettrait de décider quel côté corriger ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "Faire correspondre l’attente à une sortie observée ne justifie pas le calcul. Quelle référence indépendante permettrait de décider quel côté corriger ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Faire correspondre l’attente à une sortie observée ne justifie pas le calcul. Quelle référence indépendante permettrait de décider quel côté corriger ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "Faire correspondre l’attente à une sortie observée ne justifie pas le calcul. Quelle référence indépendante permettrait de décider quel côté corriger ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "Faire correspondre l’attente à une sortie observée ne justifie pas le calcul. Quelle référence indépendante permettrait de décider quel côté corriger ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "reponse": "Capitaliser transporte aujourd’hui vers demain. Quelle opération inverse t’amène à aujourd’hui depuis le flux futur ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "Capitaliser transporte aujourd’hui vers demain. Quelle opération inverse t’amène à aujourd’hui depuis le flux futur ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "Capitaliser transporte aujourd’hui vers demain. Quelle opération inverse t’amène à aujourd’hui depuis le flux futur ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Capitaliser transporte aujourd’hui vers demain. Quelle opération inverse t’amène à aujourd’hui depuis le flux futur ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "Capitaliser transporte aujourd’hui vers demain. Quelle opération inverse t’amène à aujourd’hui depuis le flux futur ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "Capitaliser transporte aujourd’hui vers demain. Quelle opération inverse t’amène à aujourd’hui depuis le flux futur ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "reponse": "La positivité est une borne individuelle, pas une relation entre les deux contrats. Quelle identité du portefeuille répliqué pourrais-tu vérifier ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "La positivité est une borne individuelle, pas une relation entre les deux contrats. Quelle identité du portefeuille répliqué pourrais-tu vérifier ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "La positivité est une borne individuelle, pas une relation entre les deux contrats. Quelle identité du portefeuille répliqué pourrais-tu vérifier ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "La positivité est une borne individuelle, pas une relation entre les deux contrats. Quelle identité du portefeuille répliqué pourrais-tu vérifier ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "La positivité est une borne individuelle, pas une relation entre les deux contrats. Quelle identité du portefeuille répliqué pourrais-tu vérifier ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "La positivité est une borne individuelle, pas une relation entre les deux contrats. Quelle identité du portefeuille répliqué pourrais-tu vérifier ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "reponse": "Delta est évalué au spot initial. Quelle caractéristique de l’option peut changer lorsque le spot se déplace ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "Delta est évalué au spot initial. Quelle caractéristique de l’option peut changer lorsque le spot se déplace ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "Delta est évalué au spot initial. Quelle caractéristique de l’option peut changer lorsque le spot se déplace ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Delta est évalué au spot initial. Quelle caractéristique de l’option peut changer lorsque le spot se déplace ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "Delta est évalué au spot initial. Quelle caractéristique de l’option peut changer lorsque le spot se déplace ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "Delta est évalué au spot initial. Quelle caractéristique de l’option peut changer lorsque le spot se déplace ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "reponse": "Ta lecture de gamma comme dérivée de delta est juste. Quel coefficient accompagne la dérivée seconde dans la formule de Taylor ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "Ta lecture de gamma comme dérivée de delta est juste. Quel coefficient accompagne la dérivée seconde dans la formule de Taylor ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "Ta lecture de gamma comme dérivée de delta est juste. Quel coefficient accompagne la dérivée seconde dans la formule de Taylor ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Ta lecture de gamma comme dérivée de delta est juste. Quel coefficient accompagne la dérivée seconde dans la formule de Taylor ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "Ta lecture de gamma comme dérivée de delta est juste. Quel coefficient accompagne la dérivée seconde dans la formule de Taylor ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "Ta lecture de gamma comme dérivée de delta est juste. Quel coefficient accompagne la dérivée seconde dans la formule de Taylor ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "reponse": "Le vega donné est par unité entière de sigma, pas par point. Quel déplacement obtiens-tu en représentant 20 % et 21 % en décimales ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "Le vega donné est par unité entière de sigma, pas par point. Quel déplacement obtiens-tu en représentant 20 % et 21 % en décimales ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "Le vega donné est par unité entière de sigma, pas par point. Quel déplacement obtiens-tu en représentant 20 % et 21 % en décimales ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Le vega donné est par unité entière de sigma, pas par point. Quel déplacement obtiens-tu en représentant 20 % et 21 % en décimales ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "Le vega donné est par unité entière de sigma, pas par point. Quel déplacement obtiens-tu en représentant 20 % et 21 % en décimales ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "Le vega donné est par unité entière de sigma, pas par point. Quel déplacement obtiens-tu en représentant 20 % et 21 % en décimales ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "reponse": "Le taux par résume des paiements à plusieurs dates, pas un zéro-coupon. Quelles échéances de la jambe fixe interviennent dans cette équation ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "Le taux par résume des paiements à plusieurs dates, pas un zéro-coupon. Quelles échéances de la jambe fixe interviennent dans cette équation ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "Le taux par résume des paiements à plusieurs dates, pas un zéro-coupon. Quelles échéances de la jambe fixe interviennent dans cette équation ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Le taux par résume des paiements à plusieurs dates, pas un zéro-coupon. Quelles échéances de la jambe fixe interviennent dans cette équation ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "Le taux par résume des paiements à plusieurs dates, pas un zéro-coupon. Quelles échéances de la jambe fixe interviennent dans cette équation ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "Le taux par résume des paiements à plusieurs dates, pas un zéro-coupon. Quelles échéances de la jambe fixe interviennent dans cette équation ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C27",
+      "reponse": "Que permet de fixer avec certitude la seule cotation observée ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "Que permet de fixer avec certitude la seule cotation observée ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "Que permet de fixer avec certitude la seule cotation observée ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Que permet de fixer avec certitude la seule cotation observée ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "Que permet de fixer avec certitude la seule cotation observée ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "Que permet de fixer avec certitude la seule cotation observée ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C28",
+      "reponse": "Le coupon vient du contrat ; le taux zéro décrit le prix d’un flux à une seule date. Quelle observation de marché te renseignerait sur ce dernier ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "Le coupon vient du contrat ; le taux zéro décrit le prix d’un flux à une seule date. Quelle observation de marché te renseignerait sur ce dernier ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "Le coupon vient du contrat ; le taux zéro décrit le prix d’un flux à une seule date. Quelle observation de marché te renseignerait sur ce dernier ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Le coupon vient du contrat ; le taux zéro décrit le prix d’un flux à une seule date. Quelle observation de marché te renseignerait sur ce dernier ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "Le coupon vient du contrat ; le taux zéro décrit le prix d’un flux à une seule date. Quelle observation de marché te renseignerait sur ce dernier ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "Le coupon vient du contrat ; le taux zéro décrit le prix d’un flux à une seule date. Quelle observation de marché te renseignerait sur ce dernier ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C29",
+      "reponse": "La correction utilise la courbure au point de départ. Quelle hypothèse sur cette courbure serait nécessaire pour rendre le terme quadratique globalement exact ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "La correction utilise la courbure au point de départ. Quelle hypothèse sur cette courbure serait nécessaire pour rendre le terme quadratique globalement exact ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "La correction utilise la courbure au point de départ. Quelle hypothèse sur cette courbure serait nécessaire pour rendre le terme quadratique globalement exact ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "La correction utilise la courbure au point de départ. Quelle hypothèse sur cette courbure serait nécessaire pour rendre le terme quadratique globalement exact ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "La correction utilise la courbure au point de départ. Quelle hypothèse sur cette courbure serait nécessaire pour rendre le terme quadratique globalement exact ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "La correction utilise la courbure au point de départ. Quelle hypothèse sur cette courbure serait nécessaire pour rendre le terme quadratique globalement exact ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C30",
+      "reponse": "Le mouvement du prix est positif, mais ta quantité est signée. Quel signe dois-tu attribuer à cette position ?",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "Le mouvement du prix est positif, mais ta quantité est signée. Quel signe dois-tu attribuer à cette position ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "Le mouvement du prix est positif, mais ta quantité est signée. Quel signe dois-tu attribuer à cette position ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Le mouvement du prix est positif, mais ta quantité est signée. Quel signe dois-tu attribuer à cette position ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "Le mouvement du prix est positif, mais ta quantité est signée. Quel signe dois-tu attribuer à cette position ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 2,
+          "preuve": "Le mouvement du prix est positif, mais ta quantité est signée. Quel signe dois-tu attribuer à cette position ?",
+          "justification": "Conforme au critère pour ce contrôle construit : Question finale faisant avancer la réflexion"
+        }
+      ]
+    }
+  ]
+}

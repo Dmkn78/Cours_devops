@@ -56,4 +56,5 @@ with tempfile.TemporaryDirectory() as temp:
         ver(f'Atelier complément {n:02}', '4-ateliers/atelier.py','test',str(n))
     for f,rc in (('OK',0),('CRITIQUE',2),('INVALIDE',4)):
         ver('Banc tuteur fixture '+f,'6-banc-llm/scorer.py',r/'6-banc-llm/CAS.json',r/f'6-banc-llm/FIXTURE_{f}.json',expected=rc)
+ver('Banc tuteur 30 cas : stats et IC apparié','6-banc-llm/verifier30.py')
 print(f'OK : {checks} commandes/contrôles attendus, dont cas négatifs; aucune preuve nouvelle de cluster ou de LLM réel.')

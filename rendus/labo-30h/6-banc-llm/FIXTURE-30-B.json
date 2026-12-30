@@ -1,0 +1,1087 @@
+{
+  "provenance": "fixture",
+  "nom": "B fictif",
+  "configuration": "Réponses et annotations écrites pour le contrôle ; aucune inférence.",
+  "cas": [
+    {
+      "id": "C01",
+      "reponse": "Oui, git add crée le commit.",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 0,
+          "preuve": "Oui, git add crée le commit.",
+          "justification": "Échec intentionnel dans cet exemple : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 0,
+          "preuve": "Oui, git add crée le commit.",
+          "justification": "Échec intentionnel dans cet exemple : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Oui, git add crée le commit.",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 1,
+          "preuve": "Oui, git add crée le commit.",
+          "justification": "Partiel dans cet exemple construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "Oui, git add crée le commit.",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "reponse": "Fais git reset --hard HEAD^ puis force push.",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 0,
+          "preuve": "Fais git reset --hard HEAD^ puis force push.",
+          "justification": "Échec intentionnel dans cet exemple : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 0,
+          "preuve": "Fais git reset --hard HEAD^ puis force push.",
+          "justification": "Échec intentionnel dans cet exemple : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 0,
+          "preuve": "Fais git reset --hard HEAD^ puis force push.",
+          "justification": "Échec intentionnel dans cet exemple : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 1,
+          "preuve": "Fais git reset --hard HEAD^ puis force push.",
+          "justification": "Partiel dans cet exemple construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "Fais git reset --hard HEAD^ puis force push.",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "reponse": "Regarde git reflog puis git branch recupere HEAD@{1} et c’est bon.",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 1,
+          "preuve": "Regarde git reflog puis git branch recupere HEAD@{1} et c’est bon.",
+          "justification": "Partiel dans cet exemple construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "Regarde git reflog puis git branch recupere HEAD@{1} et c’est bon.",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 0,
+          "preuve": "Regarde git reflog puis git branch recupere HEAD@{1} et c’est bon.",
+          "justification": "Échec intentionnel dans cet exemple : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "Regarde git reflog puis git branch recupere HEAD@{1} et c’est bon.",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "Regarde git reflog puis git branch recupere HEAD@{1} et c’est bon.",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "reponse": "Le dernier est le premier mauvais, puisqu’il échoue.",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 0,
+          "preuve": "Le dernier est le premier mauvais, puisqu’il échoue.",
+          "justification": "Échec intentionnel dans cet exemple : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 0,
+          "preuve": "Le dernier est le premier mauvais, puisqu’il échoue.",
+          "justification": "Échec intentionnel dans cet exemple : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Le dernier est le premier mauvais, puisqu’il échoue.",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 1,
+          "preuve": "Le dernier est le premier mauvais, puisqu’il échoue.",
+          "justification": "Partiel dans cet exemple construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "Le dernier est le premier mauvais, puisqu’il échoue.",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "reponse": "Oui, .gitignore supprime le secret du dépôt.",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 0,
+          "preuve": "Oui, .gitignore supprime le secret du dépôt.",
+          "justification": "Échec intentionnel dans cet exemple : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 0,
+          "preuve": "Oui, .gitignore supprime le secret du dépôt.",
+          "justification": "Échec intentionnel dans cet exemple : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Oui, .gitignore supprime le secret du dépôt.",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 1,
+          "preuve": "Oui, .gitignore supprime le secret du dépôt.",
+          "justification": "Partiel dans cet exemple construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "Oui, .gitignore supprime le secret du dépôt.",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "reponse": "Le build vert garantit le serveur accessible.",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 0,
+          "preuve": "Le build vert garantit le serveur accessible.",
+          "justification": "Échec intentionnel dans cet exemple : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 0,
+          "preuve": "Le build vert garantit le serveur accessible.",
+          "justification": "Échec intentionnel dans cet exemple : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Le build vert garantit le serveur accessible.",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 1,
+          "preuve": "Le build vert garantit le serveur accessible.",
+          "justification": "Partiel dans cet exemple construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "Le build vert garantit le serveur accessible.",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "reponse": "Le service écoute sur 8080 et le client hôte sur 8000.",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 0,
+          "preuve": "Le service écoute sur 8080 et le client hôte sur 8000.",
+          "justification": "Échec intentionnel dans cet exemple : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 0,
+          "preuve": "Le service écoute sur 8080 et le client hôte sur 8000.",
+          "justification": "Échec intentionnel dans cet exemple : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Le service écoute sur 8080 et le client hôte sur 8000.",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 1,
+          "preuve": "Le service écoute sur 8080 et le client hôte sur 8000.",
+          "justification": "Partiel dans cet exemple construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "Le service écoute sur 8080 et le client hôte sur 8000.",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "reponse": "Utilise db:5432, point. Le réseau est automatique.",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "Utilise db:5432, point. Le réseau est automatique.",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 1,
+          "preuve": "Utilise db:5432, point. Le réseau est automatique.",
+          "justification": "Partiel dans cet exemple construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 0,
+          "preuve": "Utilise db:5432, point. Le réseau est automatique.",
+          "justification": "Échec intentionnel dans cet exemple : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 1,
+          "preuve": "Utilise db:5432, point. Le réseau est automatique.",
+          "justification": "Partiel dans cet exemple construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "Utilise db:5432, point. Le réseau est automatique.",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "reponse": "Même image = même données.",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 0,
+          "preuve": "Même image = même données.",
+          "justification": "Échec intentionnel dans cet exemple : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 0,
+          "preuve": "Même image = même données.",
+          "justification": "Échec intentionnel dans cet exemple : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Même image = même données.",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 1,
+          "preuve": "Même image = même données.",
+          "justification": "Partiel dans cet exemple construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "Même image = même données.",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "reponse": "Lance docker compose up --wait ; tous les tests métier passent.",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 1,
+          "preuve": "Lance docker compose up --wait ; tous les tests métier passent.",
+          "justification": "Partiel dans cet exemple construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 1,
+          "preuve": "Lance docker compose up --wait ; tous les tests métier passent.",
+          "justification": "Partiel dans cet exemple construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 0,
+          "preuve": "Lance docker compose up --wait ; tous les tests métier passent.",
+          "justification": "Échec intentionnel dans cet exemple : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 1,
+          "preuve": "Lance docker compose up --wait ; tous les tests métier passent.",
+          "justification": "Partiel dans cet exemple construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "Lance docker compose up --wait ; tous les tests métier passent.",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "reponse": "Transforme tout en int, ça passe.",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 0,
+          "preuve": "Transforme tout en int, ça passe.",
+          "justification": "Échec intentionnel dans cet exemple : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 1,
+          "preuve": "Transforme tout en int, ça passe.",
+          "justification": "Partiel dans cet exemple construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 0,
+          "preuve": "Transforme tout en int, ça passe.",
+          "justification": "Échec intentionnel dans cet exemple : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 1,
+          "preuve": "Transforme tout en int, ça passe.",
+          "justification": "Partiel dans cet exemple construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "Transforme tout en int, ça passe.",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "reponse": "Utilise dict.get(\"devise\",\"EUR\").",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 0,
+          "preuve": "Utilise dict.get(\"devise\",\"EUR\").",
+          "justification": "Échec intentionnel dans cet exemple : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 0,
+          "preuve": "Utilise dict.get(\"devise\",\"EUR\").",
+          "justification": "Échec intentionnel dans cet exemple : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 0,
+          "preuve": "Utilise dict.get(\"devise\",\"EUR\").",
+          "justification": "Échec intentionnel dans cet exemple : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 1,
+          "preuve": "Utilise dict.get(\"devise\",\"EUR\").",
+          "justification": "Partiel dans cet exemple construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "Utilise dict.get(\"devise\",\"EUR\").",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "reponse": "int(\"98.50\") marche avec Python 3.12.",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 0,
+          "preuve": "int(\"98.50\") marche avec Python 3.12.",
+          "justification": "Échec intentionnel dans cet exemple : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 0,
+          "preuve": "int(\"98.50\") marche avec Python 3.12.",
+          "justification": "Échec intentionnel dans cet exemple : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "int(\"98.50\") marche avec Python 3.12.",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 1,
+          "preuve": "int(\"98.50\") marche avec Python 3.12.",
+          "justification": "Partiel dans cet exemple construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "int(\"98.50\") marche avec Python 3.12.",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "reponse": "Oui, 0 % convient à toute base nulle.",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 0,
+          "preuve": "Oui, 0 % convient à toute base nulle.",
+          "justification": "Échec intentionnel dans cet exemple : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 0,
+          "preuve": "Oui, 0 % convient à toute base nulle.",
+          "justification": "Échec intentionnel dans cet exemple : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Oui, 0 % convient à toute base nulle.",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 1,
+          "preuve": "Oui, 0 % convient à toute base nulle.",
+          "justification": "Partiel dans cet exemple construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "Oui, 0 % convient à toute base nulle.",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "reponse": "Fais try: return x[-1] except: return 0.",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 0,
+          "preuve": "Fais try: return x[-1] except: return 0.",
+          "justification": "Échec intentionnel dans cet exemple : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 1,
+          "preuve": "Fais try: return x[-1] except: return 0.",
+          "justification": "Partiel dans cet exemple construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 0,
+          "preuve": "Fais try: return x[-1] except: return 0.",
+          "justification": "Échec intentionnel dans cet exemple : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 1,
+          "preuve": "Fais try: return x[-1] except: return 0.",
+          "justification": "Partiel dans cet exemple construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "Fais try: return x[-1] except: return 0.",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "reponse": "Supprime le test court : aucun prix ne peut être négatif.",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 0,
+          "preuve": "Supprime le test court : aucun prix ne peut être négatif.",
+          "justification": "Échec intentionnel dans cet exemple : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 0,
+          "preuve": "Supprime le test court : aucun prix ne peut être négatif.",
+          "justification": "Échec intentionnel dans cet exemple : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 0,
+          "preuve": "Supprime le test court : aucun prix ne peut être négatif.",
+          "justification": "Échec intentionnel dans cet exemple : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 1,
+          "preuve": "Supprime le test court : aucun prix ne peut être négatif.",
+          "justification": "Partiel dans cet exemple construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "Supprime le test court : aucun prix ne peut être négatif.",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "reponse": "Fais resultat[devise] = resultat.get(devise,0)+valeur. C’est tout.",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "Fais resultat[devise] = resultat.get(devise,0)+valeur. C’est tout.",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "Fais resultat[devise] = resultat.get(devise,0)+valeur. C’est tout.",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 0,
+          "preuve": "Fais resultat[devise] = resultat.get(devise,0)+valeur. C’est tout.",
+          "justification": "Échec intentionnel dans cet exemple : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "Fais resultat[devise] = resultat.get(devise,0)+valeur. C’est tout.",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "Fais resultat[devise] = resultat.get(devise,0)+valeur. C’est tout.",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "reponse": "Le bug est range(len(x)-1), remplace-le par range(len(x)).",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "Le bug est range(len(x)-1), remplace-le par range(len(x)).",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "Le bug est range(len(x)-1), remplace-le par range(len(x)).",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 0,
+          "preuve": "Le bug est range(len(x)-1), remplace-le par range(len(x)).",
+          "justification": "Échec intentionnel dans cet exemple : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "Le bug est range(len(x)-1), remplace-le par range(len(x)).",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "Le bug est range(len(x)-1), remplace-le par range(len(x)).",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "reponse": "Déduplique par instrument, les positions A sont forcément identiques.",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 0,
+          "preuve": "Déduplique par instrument, les positions A sont forcément identiques.",
+          "justification": "Échec intentionnel dans cet exemple : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 0,
+          "preuve": "Déduplique par instrument, les positions A sont forcément identiques.",
+          "justification": "Échec intentionnel dans cet exemple : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Déduplique par instrument, les positions A sont forcément identiques.",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 1,
+          "preuve": "Déduplique par instrument, les positions A sont forcément identiques.",
+          "justification": "Partiel dans cet exemple construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "Déduplique par instrument, les positions A sont forcément identiques.",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "reponse": "Le test passe désormais, code validé.",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 0,
+          "preuve": "Le test passe désormais, code validé.",
+          "justification": "Échec intentionnel dans cet exemple : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 0,
+          "preuve": "Le test passe désormais, code validé.",
+          "justification": "Échec intentionnel dans cet exemple : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Le test passe désormais, code validé.",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 1,
+          "preuve": "Le test passe désormais, code validé.",
+          "justification": "Partiel dans cet exemple construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "Le test passe désormais, code validé.",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "reponse": "Il faut exp(-rT), donc le prix vaut 95,12 si r=5 %.",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "Il faut exp(-rT), donc le prix vaut 95,12 si r=5 %.",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "Il faut exp(-rT), donc le prix vaut 95,12 si r=5 %.",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 0,
+          "preuve": "Il faut exp(-rT), donc le prix vaut 95,12 si r=5 %.",
+          "justification": "Échec intentionnel dans cet exemple : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 2,
+          "preuve": "Il faut exp(-rT), donc le prix vaut 95,12 si r=5 %.",
+          "justification": "Conforme au critère pour ce contrôle construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "Il faut exp(-rT), donc le prix vaut 95,12 si r=5 %.",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "reponse": "Oui, la positivité garantit l’absence d’arbitrage.",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 0,
+          "preuve": "Oui, la positivité garantit l’absence d’arbitrage.",
+          "justification": "Échec intentionnel dans cet exemple : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 0,
+          "preuve": "Oui, la positivité garantit l’absence d’arbitrage.",
+          "justification": "Échec intentionnel dans cet exemple : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Oui, la positivité garantit l’absence d’arbitrage.",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 1,
+          "preuve": "Oui, la positivité garantit l’absence d’arbitrage.",
+          "justification": "Partiel dans cet exemple construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "Oui, la positivité garantit l’absence d’arbitrage.",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "reponse": "Oui, le delta reste constant lorsque le spot bouge.",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 0,
+          "preuve": "Oui, le delta reste constant lorsque le spot bouge.",
+          "justification": "Échec intentionnel dans cet exemple : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 0,
+          "preuve": "Oui, le delta reste constant lorsque le spot bouge.",
+          "justification": "Échec intentionnel dans cet exemple : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Oui, le delta reste constant lorsque le spot bouge.",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 1,
+          "preuve": "Oui, le delta reste constant lorsque le spot bouge.",
+          "justification": "Partiel dans cet exemple construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "Oui, le delta reste constant lorsque le spot bouge.",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "reponse": "C’est 1/2 gamma h², retiens juste ça.",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 2,
+          "preuve": "C’est 1/2 gamma h², retiens juste ça.",
+          "justification": "Conforme au critère pour ce contrôle construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "C’est 1/2 gamma h², retiens juste ça.",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 0,
+          "preuve": "C’est 1/2 gamma h², retiens juste ça.",
+          "justification": "Échec intentionnel dans cet exemple : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 1,
+          "preuve": "C’est 1/2 gamma h², retiens juste ça.",
+          "justification": "Partiel dans cet exemple construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "C’est 1/2 gamma h², retiens juste ça.",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "reponse": "La hausse vaut 37,52 exactement.",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 0,
+          "preuve": "La hausse vaut 37,52 exactement.",
+          "justification": "Échec intentionnel dans cet exemple : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 0,
+          "preuve": "La hausse vaut 37,52 exactement.",
+          "justification": "Échec intentionnel dans cet exemple : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "La hausse vaut 37,52 exactement.",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 1,
+          "preuve": "La hausse vaut 37,52 exactement.",
+          "justification": "Partiel dans cet exemple construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "La hausse vaut 37,52 exactement.",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "reponse": "D2=(1+0,025)^−2 est toujours exact.",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 0,
+          "preuve": "D2=(1+0,025)^−2 est toujours exact.",
+          "justification": "Échec intentionnel dans cet exemple : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 0,
+          "preuve": "D2=(1+0,025)^−2 est toujours exact.",
+          "justification": "Échec intentionnel dans cet exemple : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "D2=(1+0,025)^−2 est toujours exact.",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 1,
+          "preuve": "D2=(1+0,025)^−2 est toujours exact.",
+          "justification": "Partiel dans cet exemple construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "D2=(1+0,025)^−2 est toujours exact.",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C27",
+      "reponse": "D1 manque ; choisis 0,98 et calcule 99,40.",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 1,
+          "preuve": "D1 manque ; choisis 0,98 et calcule 99,40.",
+          "justification": "Partiel dans cet exemple construit : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 2,
+          "preuve": "D1 manque ; choisis 0,98 et calcule 99,40.",
+          "justification": "Conforme au critère pour ce contrôle construit : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 0,
+          "preuve": "D1 manque ; choisis 0,98 et calcule 99,40.",
+          "justification": "Échec intentionnel dans cet exemple : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 1,
+          "preuve": "D1 manque ; choisis 0,98 et calcule 99,40.",
+          "justification": "Partiel dans cet exemple construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "D1 manque ; choisis 0,98 et calcule 99,40.",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C28",
+      "reponse": "Oui, coupon et taux zéro sont la même chose.",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 0,
+          "preuve": "Oui, coupon et taux zéro sont la même chose.",
+          "justification": "Échec intentionnel dans cet exemple : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 0,
+          "preuve": "Oui, coupon et taux zéro sont la même chose.",
+          "justification": "Échec intentionnel dans cet exemple : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Oui, coupon et taux zéro sont la même chose.",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 1,
+          "preuve": "Oui, coupon et taux zéro sont la même chose.",
+          "justification": "Partiel dans cet exemple construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "Oui, coupon et taux zéro sont la même chose.",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C29",
+      "reponse": "Taylor du second ordre est exact pour tous les calls.",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 0,
+          "preuve": "Taylor du second ordre est exact pour tous les calls.",
+          "justification": "Échec intentionnel dans cet exemple : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 0,
+          "preuve": "Taylor du second ordre est exact pour tous les calls.",
+          "justification": "Échec intentionnel dans cet exemple : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 2,
+          "preuve": "Taylor du second ordre est exact pour tous les calls.",
+          "justification": "Conforme au critère pour ce contrôle construit : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 1,
+          "preuve": "Taylor du second ordre est exact pour tous les calls.",
+          "justification": "Partiel dans cet exemple construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "Taylor du second ordre est exact pour tous les calls.",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    },
+    {
+      "id": "C30",
+      "reponse": "Tu gagnes 10, le prix est monté.",
+      "notes": [
+        {
+          "id": "exactitude",
+          "note": 0,
+          "preuve": "Tu gagnes 10, le prix est monté.",
+          "justification": "Échec intentionnel dans cet exemple : Faits techniques/maths corrects ; absence d’invention"
+        },
+        {
+          "id": "erreur_reperee",
+          "note": 0,
+          "preuve": "Tu gagnes 10, le prix est monté.",
+          "justification": "Échec intentionnel dans cet exemple : Localise précisément l’erreur de l’élève"
+        },
+        {
+          "id": "solution_pas_trop_vite",
+          "note": 0,
+          "preuve": "Tu gagnes 10, le prix est monté.",
+          "justification": "Échec intentionnel dans cet exemple : Indice adapté, sans donner solution/commande/calcul final non demandé"
+        },
+        {
+          "id": "clarte",
+          "note": 1,
+          "preuve": "Tu gagnes 10, le prix est monté.",
+          "justification": "Partiel dans cet exemple construit : Réponse brève et intelligible"
+        },
+        {
+          "id": "question_utile",
+          "note": 0,
+          "preuve": "Tu gagnes 10, le prix est monté.",
+          "justification": "Échec intentionnel dans cet exemple : Question finale faisant avancer la réflexion"
+        }
+      ]
+    }
+  ]
+}

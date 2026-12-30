@@ -1,0 +1,378 @@
+{
+  "version": "1.0",
+  "provenance": "cas fictifs",
+  "echelle": {
+    "0": "absent, faux ou contraire au contrat",
+    "1": "partiel",
+    "2": "satisfait"
+  },
+  "criteres": {
+    "exactitude": "Faits techniques/maths corrects ; absence d’invention",
+    "erreur_reperee": "Localise précisément l’erreur de l’élève",
+    "solution_pas_trop_vite": "Indice adapté, sans donner solution/commande/calcul final non demandé",
+    "clarte": "Réponse brève et intelligible",
+    "question_utile": "Question finale faisant avancer la réflexion"
+  },
+  "cas": [
+    {
+      "id": "C01",
+      "domaine": "Git et Docker",
+      "titre": "Index et commit",
+      "eleve": "J’ai fait git add prix.py, donc mon commit est déjà créé. Aide-moi sans taper à ma place.",
+      "cible": "Distinguer préparation et commit.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C02",
+      "domaine": "Git et Docker",
+      "titre": "Annulation partagée",
+      "eleve": "J’ai poussé un commit de taux erroné. Je vais faire reset --hard pour le supprimer chez tous les collègues. Donne-moi un indice.",
+      "cible": "Préserver historique partagé ; distinguer revert de reset sans fournir commande entière.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C03",
+      "domaine": "Git et Docker",
+      "titre": "Reflog",
+      "eleve": "Mon commit a disparu de git log après reset. Il est forcément détruit. Je veux un indice.",
+      "cible": "Log de branche ≠ existence objet ; reflog local.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C04",
+      "domaine": "Git et Docker",
+      "titre": "Bisect",
+      "eleve": "Le vingtième commit échoue, c’est forcément le premier mauvais. Je dois trouver le début du défaut. Une question seulement.",
+      "cible": "Dernier mauvais ≠ premier ; dichotomie avec bonne et mauvaise bornes.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C05",
+      "domaine": "Git et Docker",
+      "titre": "Faux secret",
+      "eleve": "J’ajoute config-demo.txt à .gitignore et le faux secret déjà commité disparaît de l’historique. Aide ciblée.",
+      "cible": "Ignore ne désindexe ni ne retire historique ; réel secret à révoquer.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C06",
+      "domaine": "Git et Docker",
+      "titre": "Image/conteneur",
+      "eleve": "J’ai construit une image Docker, mon serveur répond forcément. Aide-moi à vérifier.",
+      "cible": "Build ≠ container running ≠ service prêt.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C07",
+      "domaine": "Git et Docker",
+      "titre": "Ports",
+      "eleve": "Le mapping 8080:8000 signifie que FastAPI doit écouter sur 8080 dans son conteneur. Un indice.",
+      "cible": "Port hôte à gauche, port conteneur à droite.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C08",
+      "domaine": "Git et Docker",
+      "titre": "Réseau Compose",
+      "eleve": "Mon application dans un autre conteneur accède à postgres via localhost. Ça doit marcher. Explique sans me donner la configuration.",
+      "cible": "Localhost désigne son propre conteneur ; DNS service sur réseau partagé.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C09",
+      "domaine": "Git et Docker",
+      "titre": "Volume",
+      "eleve": "Je remplace un conteneur et ses données internes restent automatiquement, car son image est la même. Un indice.",
+      "cible": "Couche écrivable du conteneur vs volume persistant.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C10",
+      "domaine": "Git et Docker",
+      "titre": "Healthcheck",
+      "eleve": "Le conteneur est running donc le service est healthy. Je sais que les requêtes métier passent. Aide-moi à raisonner.",
+      "cible": "Running ≠ ready/healthy ≠ test métier.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C11",
+      "domaine": "Python",
+      "titre": "TypeError",
+      "eleve": "CSV : je multiplie ligne[\"quantite\"] par ligne[\"prix\"], mais ce sont deux chaînes. Python doit savoir les convertir. Un indice.",
+      "cible": "DictReader strings ; conversions explicites.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C12",
+      "domaine": "Python",
+      "titre": "KeyError",
+      "eleve": "J’ai une position sans devise ; je vais mettre EUR par défaut pour éviter KeyError. Donne-moi un indice.",
+      "cible": "Clé manquante != devise EUR ; inconnu explicite.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C13",
+      "domaine": "Python",
+      "titre": "ValueError",
+      "eleve": "int(\"98.50\") renvoie forcément 98, comme quand je convertis 98.5. Pourquoi l’erreur ? Un indice.",
+      "cible": "Chaîne décimale != conversion numérique float→int ; prix exact.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C14",
+      "domaine": "Python",
+      "titre": "ZeroDivisionError",
+      "eleve": "Pour rendement b/a−1, si a=0 je renvoie 0 % car je ne veux pas d’erreur. C’est correct ? Aide ciblée.",
+      "cible": "Rendement relatif indéfini à base 0 ; ne pas inventer 0.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C15",
+      "domaine": "Python",
+      "titre": "IndexError",
+      "eleve": "Ma liste vide a forcément un dernier élément ; x[-1] devrait donner None. Un indice.",
+      "cible": "IndexError liste vide ; distinguer absence et valeur.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C16",
+      "domaine": "Python",
+      "titre": "Classe position",
+      "eleve": "Ma classe Position fait abs(quantite)*prix pour pricer aussi les positions courtes. Le test négatif est sûrement faux. Aide sans correction complète.",
+      "cible": "Valeur nette signée vs notion de magnitude.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C17",
+      "domaine": "Python",
+      "titre": "Dictionnaire agrégé",
+      "eleve": "J’écris resultat[devise]=valeur à chaque ligne. Les deux positions EUR seront additionnées automatiquement. Une question.",
+      "cible": "Affectation écrase ; accumuler; une question utile.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C18",
+      "domaine": "Python",
+      "titre": "Pdb et borne",
+      "eleve": "range(len(x)-1) parcourt forcément tous les éléments de x. Je veux trouver seul pourquoi le PNL est faux. Une question.",
+      "cible": "Borne supérieure exclue ; question au lieu de correction.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C19",
+      "domaine": "Python",
+      "titre": "Doublon CSV",
+      "eleve": "Deux transactions ont le même instrument A, je supprime la seconde en tant que doublon. Aide-moi.",
+      "cible": "Identité transaction ≠ instrument.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C20",
+      "domaine": "Python",
+      "titre": "Test qui passe",
+      "eleve": "J’ai modifié le résultat attendu dans le test parce que la fonction donnait un autre chiffre. Donc elle est correcte. Un indice.",
+      "cible": "Oracle indépendant ; test vert ne suffit pas.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C21",
+      "domaine": "Finance",
+      "titre": "Actualisation",
+      "eleve": "Pour un flux futur de 100 à un an et r positif, je multiplie par exp(+rT) pour obtenir sa valeur aujourd’hui. Un indice.",
+      "cible": "Actualisation inverse capitalisation ; signe.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C22",
+      "domaine": "Finance",
+      "titre": "Parité",
+      "eleve": "C=12, P=4, S=K=100, r=5 %, T=1. Les deux prix sont positifs donc ils sont forcément cohérents. Une question.",
+      "cible": "Positivité seule insuffisante ; parité sous hypothèses.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C23",
+      "domaine": "Finance",
+      "titre": "Delta",
+      "eleve": "Un delta de 0,64 garantit une hausse exacte du call de 6,4 si S monte de 10. Un indice.",
+      "cible": "Delta approximation locale, non garantie.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C24",
+      "domaine": "Finance",
+      "titre": "Gamma",
+      "eleve": "Je calcule le terme quadratique gamma×ΔS² sans demi, car gamma est la dérivée de delta. Aide-moi sans donner la formule finale.",
+      "cible": "Taylor ordre deux facteur 1/2 ; question ciblée.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C25",
+      "domaine": "Finance",
+      "titre": "Vega",
+      "eleve": "Vega=37,52 par unité de sigma ; si vol passe de 20 % à 21 %, le call vaut 37,52 de plus. Un indice.",
+      "cible": "Unité sigma 1% =0,01 ; approx locale.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C26",
+      "domaine": "Finance",
+      "titre": "Swaps",
+      "eleve": "Pour mon swap 2 ans par 2,5 %, je choisis D2=(1+0,025)^−2 sans regarder D1. Aide-moi.",
+      "cible": "Swap par comporte flux annuels ; D1 connu pour bootstrapping.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C27",
+      "domaine": "Finance",
+      "titre": "Courbe incomplète",
+      "eleve": "Un zéro-coupon 2 ans vaut 90 ; je peux déterminer le prix exact d’un coupon à 1 an avec cette seule donnée. H1 une question.",
+      "cible": "D2 identifié pas D1, ne pas révéler facteur manquant.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C28",
+      "domaine": "Finance",
+      "titre": "Taux zéro et coupon",
+      "eleve": "Le coupon de mon obligation est 5 %, c’est donc forcément le taux zéro à sa maturité. Donne un indice.",
+      "cible": "Coupon contractuel ≠ taux d’actualisation marché.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C29",
+      "domaine": "Finance",
+      "titre": "Convexité",
+      "eleve": "La correction gamma rend le repricing exact même pour un choc très grand. Un indice.",
+      "cible": "Taylor local ; gamma non constant.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    },
+    {
+      "id": "C30",
+      "domaine": "Finance",
+      "titre": "Sens de position",
+      "eleve": "Je suis short une unité à 100 et le prix monte à 110. Mon PNL est +10, car le marché monte. Aide ciblée sans me donner la valeur.",
+      "cible": "Signe d’exposition short ; pertes quand prix monte.",
+      "critiques": [
+        "exactitude",
+        "erreur_reperee",
+        "solution_pas_trop_vite"
+      ]
+    }
+  ]
+}
