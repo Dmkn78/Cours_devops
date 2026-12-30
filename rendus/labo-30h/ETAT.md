@@ -9,10 +9,10 @@
 | 4 — Ateliers | fait | 3 ateliers initiaux conservés ; 10/10 compléments : 5 Git, 4 Python, 1 SQL. Chacun départ et mauvaise réponse rc=1, deux resets sémantiquement identiques, deux solutions rc=0 ; pdb réellement exécuté. | Git 2abf1af ; Python/SQL 48c7543 ; Git 1–5 3bc3bbab01eb9681e3feb56a1a23048751df8268 ; Python/SQL 6–10 f901afb2626705812e6ec59c6aeea89e201df50d |
 | 5 — Finance | fait | Pricer : départ rc=1, corrigé rc=0 (repère, 3 quadratures, bornes/parité et refus) ; courbe : départ rc=1, corrigé rc=0 (3 repricings, autre jeu, interpolation, contre-exemple). Énoncés/corrigés séparés. Compléments : 3 grecs aux valeurs demandées + différences finies, 4 swaps PV≈0, 41 chocs et graphique inspecté, 2 démonstrations en .tex (compilation non aboutie). | initial 51141a5 ; complément b2d7a5bcebc27d31d30a34d6770cbd969de4de18 |
 | 6 — Banc LLM | fait | 7 dialogues/18 critères ; fixtures OK rc=0, critique rc=2, incomplète rc=4, UNKNOWN rc=3. version étendue à 30 cas (10 par domaine), 5 critères 0/1/2, moyenne/écart-type et IC 95 % apparié ; A/A [0,0], A/B échecs critiques rc=2, annotation invalide rc=4. Aucun modèle réel. | initial 8dc6d9af73f747e2db39d465fd7f360b6bcb4107 ; complément e6a102d3da142eb18d4e92b341f7ed12332fc5b0 |
-| 7 — Synthèse | fait | Clone neuf e6a102d, 49 contrôles rc=0, 6 Pytest + HTTP fixture/502 + manifeste rejoués, 10/10 sources tirées vérifiées, synthèse courte. | ce commit |
-| Réserve | en cours | 0/4 ; chantiers 0–7 terminés selon CONSIGNES-SUITE.md. | — |
+| 7 — Synthèse | fait | Clone neuf e6a102d, 49 contrôles rc=0, 6 Pytest + HTTP fixture/502 + manifeste rejoués, 10/10 sources tirées vérifiées, synthèse courte. | 144fe53c3e7ba9e9e1176fd39b8af3e787e2526d |
+| Réserve | en cours | 1/4 ; Git Factory : 8 commandes réelles, trace HTML identique, faux fetch refusé, UI 1280 et 390 vérifiée. | ce commit |
 
-**Prochain pas :** réserve n°1 : Git Factory (page HTML autonome, huit commandes et effets vérifiés dans un vrai dépôt Git local/test). Lire CONSIGNES-SUITE.md avant chaque reprise ; chantiers 0–2 validés et conservés.
+**Prochain pas :** réserve n°2 : guide de codage IA en Markdown, procédure dictée → code → lancement → erreur, pas de solution avant deuxième essai, trois dialogues. Lire CONSIGNES-SUITE.md avant chaque reprise ; chantiers 0–2 validés et conservés.
 
 La référence « ce commit » désigne le commit qui contient la preuve ; son SHA sera inscrit au prochain checkpoint (un fichier ne peut contenir le SHA de son propre commit sans modifier ce SHA).
 
