@@ -1,0 +1,57 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.3cm]{geometry}
+\begin{document}
+\section*{1. Facteur d'actualisation et swap par}
+On suppose une capitalisation continue à taux constant $r$.
+Le compte sans risque $B$ vérifie $B(0)=1$. Chaque transformation est explicite :
+\begin{align*}
+dB_t &= r B_t\,dt\\
+\frac{dB_t}{B_t} &= r\,dt\\
+\int_{1}^{B_T}\frac{dx}{x} &= \int_0^T r\,dt\\
+\log B_T-\log 1 &= rT\\
+\log B_T &= rT\\
+B_T &= e^{rT}\\
+D(0,T)&=\frac{1}{B_T}\\
+D(0,T)&=e^{-rT}.
+\end{align*}
+La valeur aujourd'hui d'un flux certain $X$ à $T$ est $XD(0,T)$, et
+non $Xe^{rT}$. Pour un swap par annuel mono-courbe en dates $1,\ldots,n$,
+le taux par est $s_n$ et $D_i=D(0,i)$. La jambe flottante à parité de reset
+vaut $1-D_n$ en nominal 1.
+\begin{align*}
+1-D_n&=s_n\sum_{i=1}^{n}D_i\\
+1-D_n&=s_n\sum_{i=1}^{n-1}D_i+s_nD_n\\
+1-s_n\sum_{i=1}^{n-1}D_i&=D_n+s_nD_n\\
+1-s_n\sum_{i=1}^{n-1}D_i&=(1+s_n)D_n\\
+D_n&=\frac{1-s_n\sum_{i=1}^{n-1}D_i}{1+s_n}.
+\end{align*}
+\section*{2. Gamma et terme quadratique du risque spot}
+Call européen Black--Scholes sans dividendes, $S,K,T,\sigma>0$.
+À $T,r,\sigma$ fixés, $N$ est la fonction de répartition normale
+standard et $\varphi$ sa densité. En partant du delta du call
+$\Delta=N(d_1)$ :
+\begin{align*}
+d_1(S)&=\frac{\log(S/K)+(r+\sigma^2/2)T}{\sigma\sqrt T}\\
+\frac{\partial d_1}{\partial S}
+&=\frac{1}{\sigma\sqrt T}\frac{\partial}{\partial S}\log(S/K)\\
+&=\frac{1}{\sigma\sqrt T}\frac{1}{S}\\
+\Gamma&=\frac{\partial\Delta}{\partial S}\\
+&=\frac{\partial N(d_1)}{\partial S}\\
+&=N'(d_1)\frac{\partial d_1}{\partial S}\\
+&=\varphi(d_1)\frac{\partial d_1}{\partial S}\\
+&=\frac{\varphi(d_1)}{S\sigma\sqrt T}.
+\end{align*}
+Pourquoi le facteur $1/2$ dans l'approximation de risque ? Par Taylor à
+l'ordre deux autour de $S$ :
+\begin{align*}
+C(S+h)&=C(S)+C'(S)h+\frac{C''(S)}{2!}h^2+O(h^3)\\
+C(S+h)-C(S)&=C'(S)h+\frac{C''(S)}{2}h^2+O(h^3)\\
+C(S+h)-C(S)&=\Delta h+\frac{1}{2}\Gamma h^2+O(h^3).
+\end{align*}
+Le reste est local : gamma varie avec $S$ ; aucun ordre de Taylor ne garantit
+une erreur faible pour un choc arbitrairement large. Le temps et la
+volatilité sont tenus constants dans cette dérivation.
+\end{document}

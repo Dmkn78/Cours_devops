@@ -44,6 +44,14 @@ with tempfile.TemporaryDirectory() as temp:
     for folder,file in (('4-ateliers/02-python','py'),('4-ateliers/03-sql','sql'),('5-finance/01-pricer','py'),('5-finance/02-courbe','py')):
         ver(folder+' départ',folder+'/verifier.py',r/folder/('depart.'+file),expected=1)
         ver(folder+' solution',folder+'/verifier.py',r/folder/('solution.'+file))
+    for folder in ('5-finance/03-grecs','5-finance/04-swaps'):
+        ver(folder+' départ',folder+'/verifier.py',r/folder/'depart.py',expected=1)
+        ver(folder+' solution',folder+'/verifier.py',r/folder/'solution.py')
+    ver('Risque non linéaire tableau et graphique','5-finance/05-risque/verifier.py')
+    d=t/'risque-faux';d.mkdir()
+    for nom in ('chocs.csv','chocs.png'):shutil.copy(r/'5-finance/05-risque'/nom,d/nom)
+    f=d/'chocs.csv';ls=f.read_text().splitlines();items=ls[1].split(',');items[1]='0';ls[1]=','.join(items);f.write_text('\n'.join(ls)+'\n')
+    ver('Risque non linéaire tableau faux','5-finance/05-risque/verifier.py',d,expected=1)
     for n in range(1,11):
         ver(f'Atelier complément {n:02}', '4-ateliers/atelier.py','test',str(n))
     for f,rc in (('OK',0),('CRITIQUE',2),('INVALIDE',4)):
