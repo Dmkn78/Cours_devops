@@ -1,0 +1,55 @@
+diff --git a/code/Atelier_audio_precedent/Code_du_tutoriel/REPRODUIRE.md b/code/Atelier_audio_precedent/Code_du_tutoriel/REPRODUIRE.md
+--- a/code/Atelier_audio_precedent/Code_du_tutoriel/REPRODUIRE.md
++++ b/code/Atelier_audio_precedent/Code_du_tutoriel/REPRODUIRE.md
+@@ -1,17 +1,23 @@
+ # Refaire les manipulations des vidéos
+ 
+-Regarde les MP4 dans l’ordre numérique. Les clips « bis » montrent les vraies corrections. Cette fiche accompagne les images ; elle ne remplace rien de ce qui a été filmé.
++Deux projets distincts apparaissent dans le sommaire de 16 clips :
++- 01–02 : `code/AudioOps` (contrat Swagger sur 8129). Voir son propre REPRODUIRE.md.
++- 03–13 : ce tutoriel audio (ports 8001–8003 dans les vidéos ; la numérotation interne redémarre à 01).
++- 14–16 : reprise sur un clone, inférence locale et lecture de résultats CI. L'installation de référence commence au README racine ; les scripts isolés utilisent 18001–18003 (fixture) et 18011–18013 (moteurs réels).
+ 
+-## 1 à 3 : environnement Python
++Les clips « bis » montrent les corrections. Suis les commandes actuelles ci-dessous : les captures historiques ne sont pas un verrou de versions.
++
++## Clips du sommaire 03–05 : environnement Python
+ Sur macOS ou Linux (ou Bash sous WSL) :
+ ```bash
+ python3 -m venv .venv
+ source .venv/bin/activate
+-python -m pip install -r requirements.txt
++python -m pip install -r requirements-test.txt
++python -m pytest -q
+ ```
+ Ne recopie pas le chemin de cache affiché dans la vidéo : ce dossier n’existe que dans la VM du tournage. L’installation lourde de Whisper est séparée ; elle n’est pas utile pour démarrer la première démonstration.
+ 
+-## 4 : un service par terminal
++## Clips du sommaire 06–08 : un service par terminal
+ Depuis la racine du projet, en activant `.venv` dans chaque terminal :
+ ```bash
+ # Terminal 1 : doublure du modèle, pas un vrai LLM
+@@ -25,12 +31,13 @@
+ ```bash
+ curl -fsS http://127.0.0.1:8001/healthz
+ curl -fsS http://127.0.0.1:8002/healthz
++curl -fsS http://127.0.0.1:8003/healthz
+ python3 scripts/make_wav.py
+ python3 scripts/chain.py essai.wav
+ ```
+ Le WAV de test contient du silence. Le champ `backend: fixture` indique que la phrase vient de la doublure.
+ 
+-## 5 à 8 : variantes à essayer sur ta machine
++## Clips du sommaire 09–12 : variantes à essayer sur ta machine
+ Arrête les processus Python avant d’occuper les mêmes ports avec Compose. Docker, Docker Compose, GitHub Actions et le cluster Kubernetes sont expliqués dans les vidéos ; l’exécution des builds/rollouts n’a pas été validée sur la VM.
+ ```bash
+ docker compose up --build --wait
+@@ -45,7 +52,7 @@
+ ```
+ Les API sont conçues pour un laboratoire privé : ni autorisation d’accès ni déploiement public.
+ 
+-## 9 : reproduis la panne
++## Clip du sommaire 13 : reproduis la panne
+ Arrête le terminal 2 (Ctrl+C), laisse les autres ouverts et essaie en envoyant une clé erronée, puis la clé correcte :
+ ```bash
+ curl -i -H 'Content-Type: application/json' --data '{"transcript":"Bonjour"}' http://127.0.0.1:8002/v1/process

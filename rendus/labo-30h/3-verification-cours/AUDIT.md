@@ -49,3 +49,7 @@ Commencer par 14 avec le README actuel, puis 02 (contrat), 07–08 (réseau), 13
 Sources versionnées : README.md, docs/index.html, docs/chapitres.json, les deux REPRODUIRE.md, tests et workflow de la révision ci-dessus. Voir aussi audit/re-audit-cycle-1.md pour le contexte historique, et REPRODUCTION.md pour les observations exécutées ici.
 
 **Complément de contrôle :** les 16 chapitres ont ensuite été sélectionnés à 1280 et 390 px sur serveur localhost ; métadonnées accessibles, nombre d'éléments et pistes conformes, pas de débordement horizontal ni d'erreur JS observée. Le cas négatif (sommaire à 15 chapitres) est refusé. Ne pas généraliser aux réseaux mobiles ou à une lecture de chaque seconde sur GitHub Pages.
+
+## 5. Patch proposé, non appliqué
+
+`proposition.patch` corrige uniquement la page REPRODUIRE.md du tutoriel : rend les numéros de clips cohérents avec le sommaire public, distingue les deux projets et leurs ports, reprend les dépendances de test du README et ajoute le troisième contrôle healthz oublié. Aucun changement de code ni de main. Le patch est à examiner ; test `git apply --check` sur clone de la révision auditée.

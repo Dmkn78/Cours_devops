@@ -42,3 +42,19 @@ Chromium système : rc=1, `exec: /usr/lib/chromium/chromium: not found` (limite 
 - Copie locale du sommaire amputée de son dernier chapitre : AssertionError, `buttons.count()==16`, rc=1. Original intact.
 
 Durée cumulée des 16 médias : 838,974 s (13 min 59). Les trois fichiers VTT référencés existent. Les contrôles de sélection et métadonnées ne sont pas un test de lecture complète du son.
+
+## Versions observées
+
+| Outil/dépendance | Version |
+|---|---|
+| Git | 2.56.1 |
+| Python | 3.12.16 |
+| curl | 8.14.1 |
+| FFmpeg/FFprobe | 7.1.6 |
+| Chromium headless-shell extrait | 156.0.8078.159 (mesuré au chantier 0) |
+| FastAPI / Uvicorn | 0.115.12 / 0.34.3 |
+| Pytest / httpx | 8.4.0 / 0.28.1 |
+| Starlette / anyio / Pydantic | 0.46.2 / 4.17.0 / 2.14.4 |
+| pip | 26.3 |
+
+Les quatre premières dépendances Python de l'application et des tests sont épinglées ; les transitives peuvent évoluer. Les versions Docker/Compose/kind/kubectl/LLM de la VM ne sont pas renseignées faute de binaire disponible sur PATH ; le workflow impose kind 0.26.0 et kubectl 1.31.4 sur le runner.

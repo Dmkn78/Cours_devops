@@ -15,7 +15,7 @@ try:
         assert abs(r['duration_ffprobe']-r['duration_json'])<.1, 'durée discordante'
         assert r['width']>0 and r['height']>0 and r['audio'] is True, 'média incomplet'
     assert sum(r['images'] for r in rows)==174, '174 images attendues à cette révision'
-    for file in ('AUDIT.md','REPRODUCTION.md','auditer_videos.py'):
+    for file in ('AUDIT.md','REPRODUCTION.md','auditer_videos.py','proposition.patch'):
         assert (d/file).stat().st_size>100, f'{file} absent ou vide'
     print('OK : 16 chapitres, 174 horodatages, durées et pièces de contrôle')
 except (AssertionError,OSError,ValueError,KeyError,TypeError) as e:
