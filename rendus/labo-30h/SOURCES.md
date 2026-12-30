@@ -12,3 +12,4 @@
 - PyYAML 6.0.3 (MIT), https://pypi.org/project/PyYAML/6.0.3/ — version présente sur la machine, métadonnées locales ; lecture YAML, pas moteur Bases.
 - 30/12/2026, PR Requests #6994 et ses onglets publics : https://github.com/psf/requests/pull/6994 ; événements, diff, état checks réellement observés. https://docs.github.com/en/pull-requests/reference/pull-request-merges — méthodes de fusion, documentation officielle ouverte.
 - 30/12/2026 — https://github.com/psf/requests/issues/6949 et https://github.com/psf/requests/pull/6960 (événement clôture, commit et diff vus) ; https://github.com/github/docs/blob/main/content/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue.md (documentation officielle, lien et clôture).
+- 30/12/2026 — https://github.com/jqlang/jq/tags ; https://github.com/jqlang/jq/releases ; https://github.com/jqlang/jq/releases/tag/jq-1.8.1 — tags, Latest, notes et fichiers réellement observés.

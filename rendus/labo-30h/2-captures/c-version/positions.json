@@ -1,0 +1,349 @@
+{
+  "coordinate_system": "Pixels des PNG publiés ; origine haut gauche. Rectangles relevés manuellement puis contrôlés par superposition ; recadrage haut gauche sans mise à l’échelle.",
+  "captures": [
+    {
+      "capture": "captures/01-tags.png",
+      "url": "https://github.com/jqlang/jq/tags",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 0
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": null,
+      "elements": [
+        {
+          "element": "tag récent",
+          "x": 330,
+          "y": 300,
+          "width": 88,
+          "height": 24,
+          "text": "jq-1.8.2",
+          "capture": "captures/01-tags.png"
+        },
+        {
+          "element": "tag choisi",
+          "x": 330,
+          "y": 478,
+          "width": 89,
+          "height": 29,
+          "text": "jq-1.8.1",
+          "capture": "captures/01-tags.png"
+        },
+        {
+          "element": "commit et date",
+          "x": 330,
+          "y": 516,
+          "width": 188,
+          "height": 30,
+          "text": "on Jul 1, 2025 4467af7",
+          "capture": "captures/01-tags.png"
+        },
+        {
+          "element": "notes et téléchargements",
+          "x": 623,
+          "y": 515,
+          "width": 155,
+          "height": 27,
+          "text": "Notes Downloads",
+          "capture": "captures/01-tags.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/02-releases.png",
+      "url": "https://github.com/jqlang/jq/releases",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 0
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": null,
+      "elements": [
+        {
+          "element": "release récente",
+          "x": 331,
+          "y": 253,
+          "width": 188,
+          "height": 40,
+          "text": "jq 1.8.2 Latest",
+          "capture": "captures/02-releases.png"
+        },
+        {
+          "element": "sommaire",
+          "x": 18,
+          "y": 273,
+          "width": 145,
+          "height": 112,
+          "text": "On this page\njq 1.8.2\njq 1.8.1\njq 1.8.0",
+          "capture": "captures/02-releases.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/03-version.png",
+      "url": "https://github.com/jqlang/jq/releases/tag/jq-1.8.1",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 0
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": null,
+      "elements": [
+        {
+          "element": "version",
+          "x": 79,
+          "y": 267,
+          "width": 125,
+          "height": 39,
+          "text": "jq 1.8.1",
+          "capture": "captures/03-version.png"
+        },
+        {
+          "element": "date",
+          "x": 208,
+          "y": 322,
+          "width": 164,
+          "height": 26,
+          "text": "released this Jul 1, 2025",
+          "capture": "captures/03-version.png"
+        },
+        {
+          "element": "tag et commit",
+          "x": 678,
+          "y": 320,
+          "width": 206,
+          "height": 29,
+          "text": "jq-1.8.1 4467af7",
+          "capture": "captures/03-version.png"
+        },
+        {
+          "element": "résumé",
+          "x": 81,
+          "y": 391,
+          "width": 619,
+          "height": 27,
+          "text": "This is a patch release to fix security, performance, and build issues found in 1.8.0.",
+          "capture": "captures/03-version.png"
+        },
+        {
+          "element": "sections",
+          "x": 80,
+          "y": 468,
+          "width": 159,
+          "height": 30,
+          "text": "Security fixes",
+          "capture": "captures/03-version.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/04-notes.png",
+      "url": "https://github.com/jqlang/jq/releases/tag/jq-1.8.1",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 618
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": 618,
+      "elements": [
+        {
+          "element": "types de changements",
+          "x": 81,
+          "y": 240,
+          "width": 240,
+          "height": 35,
+          "text": "Language changes",
+          "capture": "captures/04-notes.png"
+        },
+        {
+          "element": "documentation",
+          "x": 81,
+          "y": 367,
+          "width": 290,
+          "height": 36,
+          "text": "Documentation changes",
+          "capture": "captures/04-notes.png"
+        },
+        {
+          "element": "build",
+          "x": 81,
+          "y": 470,
+          "width": 244,
+          "height": 34,
+          "text": "Build improvements",
+          "capture": "captures/04-notes.png"
+        },
+        {
+          "element": "assets",
+          "x": 80,
+          "y": 708,
+          "width": 124,
+          "height": 27,
+          "text": "Assets 29",
+          "capture": "captures/04-notes.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/05-linux.png",
+      "url": "https://github.com/jqlang/jq/releases/tag/jq-1.8.1",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 1236
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": 618,
+      "elements": [
+        {
+          "element": "archive",
+          "x": 120,
+          "y": 155,
+          "width": 111,
+          "height": 24,
+          "text": "jq-1.8.1.tar.gz",
+          "capture": "captures/05-linux.png"
+        },
+        {
+          "element": "linux amd64",
+          "x": 120,
+          "y": 242,
+          "width": 160,
+          "height": 29,
+          "text": "jq-linux-amd64",
+          "capture": "captures/05-linux.png"
+        },
+        {
+          "element": "linux arm64",
+          "x": 120,
+          "y": 287,
+          "width": 145,
+          "height": 27,
+          "text": "jq-linux-arm64",
+          "capture": "captures/05-linux.png"
+        },
+        {
+          "element": "digest",
+          "x": 795,
+          "y": 241,
+          "width": 253,
+          "height": 25,
+          "text": "sha256:020468de7539ce70ef1bceaf7c…",
+          "capture": "captures/05-linux.png"
+        },
+        {
+          "element": "taille et date",
+          "x": 1093,
+          "y": 241,
+          "width": 147,
+          "height": 26,
+          "text": "2.15 MB Jul 1, 2025",
+          "capture": "captures/05-linux.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/06-macos-windows.png",
+      "url": "https://github.com/jqlang/jq/releases/tag/jq-1.8.1",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 1853
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": 617,
+      "elements": [
+        {
+          "element": "mac intel",
+          "x": 120,
+          "y": 414,
+          "width": 134,
+          "height": 25,
+          "text": "jq-macos-amd64",
+          "capture": "captures/06-macos-windows.png"
+        },
+        {
+          "element": "mac arm",
+          "x": 120,
+          "y": 460,
+          "width": 134,
+          "height": 26,
+          "text": "jq-macos-arm64",
+          "capture": "captures/06-macos-windows.png"
+        },
+        {
+          "element": "windows",
+          "x": 120,
+          "y": 588,
+          "width": 172,
+          "height": 26,
+          "text": "jq-windows-amd64.exe",
+          "capture": "captures/06-macos-windows.png"
+        },
+        {
+          "element": "contrôle d’intégrité",
+          "x": 120,
+          "y": 673,
+          "width": 130,
+          "height": 27,
+          "text": "sha256sum.txt",
+          "capture": "captures/06-macos-windows.png"
+        },
+        {
+          "element": "sources",
+          "x": 119,
+          "y": 713,
+          "width": 153,
+          "height": 60,
+          "text": "Source code (zip)\nSource code (tar.gz)",
+          "capture": "captures/06-macos-windows.png"
+        }
+      ]
+    }
+  ],
+  "image_size_px": {
+    "width": 1300,
+    "height": 894
+  },
+  "capture_method": "JPEG du navigateur cloud, viewport CSS 1363×936, DPR=1 ; tailles natives variables selon scrollbar. Recadrage identique 1300×894 pour exclure pointeur, aucune retouche."
+}
