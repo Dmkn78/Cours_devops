@@ -1,0 +1,649 @@
+{
+  "coordinate_system": "Pixels des PNG publiés ; origine haut gauche. Rectangles DOM convertis de 1363×936 à 1348×926 puis arrondis vers l’extérieur ; aucun redimensionnement supplémentaire.",
+  "captures": [
+    {
+      "capture": "captures/01-liste.png",
+      "url": "https://github.com/Dmkn78/Cours_devops/actions/workflows/atelier.yml",
+      "viewport": {
+        "doc": 998,
+        "dpr": 1,
+        "h": 936,
+        "lang": "en",
+        "ready": "complete",
+        "w": 1363,
+        "y": 0
+      },
+      "scroll_delta_px": null,
+      "elements": [
+        {
+          "element": "ligne rouge",
+          "aria": "failed: Run 1 of AudioOps - tests et déploiement de laboratoire. Rendre AudioOps reproductible et ajouter le pipeline de laboratoire",
+          "height": 110,
+          "text": "Rendre AudioOps reproductible et ajouter le pipeline de laboratoire\nfailed:\nAudioOps - tests et déploiement de laboratoire\n#1:\nCommit\n8e57549\npushed\nby\nDmkn78\nmain\n36s",
+          "width": 968,
+          "x": 341,
+          "y": 694,
+          "capture": "captures/01-liste.png"
+        },
+        {
+          "element": "ligne verte",
+          "aria": "completed successfully: Run 2 of AudioOps - tests et déploiement de laboratoire. Attendre la disponibilité des conteneurs et ajouter le test des moteu…",
+          "height": 110,
+          "text": "Attendre la disponibilité des conteneurs et ajouter le test des moteu…\ncompleted successfully:\nAudioOps - tests et déploiement de laboratoire\n#2:\nCommit\n60b8b95\npushed\nby\nDmkn78\nmain\n2m 11s",
+          "width": 968,
+          "x": 341,
+          "y": 585,
+          "capture": "captures/01-liste.png"
+        },
+        {
+          "element": "commit rouge",
+          "aria": null,
+          "height": 19,
+          "text": "8e57549",
+          "width": 48,
+          "x": 731,
+          "y": 754,
+          "capture": "captures/01-liste.png"
+        },
+        {
+          "element": "commit vert",
+          "aria": null,
+          "height": 19,
+          "text": "60b8b95",
+          "width": 50,
+          "x": 731,
+          "y": 644,
+          "capture": "captures/01-liste.png"
+        }
+      ],
+      "note": "Liste réelle : Run 1 rouge 8e57549, Run 2 vert 60b8b95, pushed by Dmkn78, main. Interface anglaise, thème clair, 1363×936, DPR 1 ; zoom inchangé.",
+      "image_width": 1348,
+      "image_height": 894
+    },
+    {
+      "capture": "captures/02-rouge-resume.png",
+      "url": "https://github.com/Dmkn78/Cours_devops/actions/runs/50794666119",
+      "viewport": {
+        "doc": 1008,
+        "dpr": 1,
+        "h": 936,
+        "lang": "en",
+        "ready": "complete",
+        "w": 1363,
+        "y": 0
+      },
+      "scroll_delta_px": null,
+      "elements": [
+        {
+          "element": "statut",
+          "aria": null,
+          "height": 23,
+          "text": "Failure",
+          "width": 56,
+          "x": 677,
+          "y": 314,
+          "capture": "captures/02-rouge-resume.png"
+        },
+        {
+          "element": "commit",
+          "aria": null,
+          "height": 19,
+          "text": " 8e57549",
+          "width": 68,
+          "x": 511,
+          "y": 318,
+          "capture": "captures/02-rouge-resume.png"
+        },
+        {
+          "element": "tests",
+          "aria": null,
+          "height": 21,
+          "text": "tests\n16s",
+          "width": 233,
+          "x": 389,
+          "y": 506,
+          "capture": "captures/02-rouge-resume.png"
+        },
+        {
+          "element": "deploy-lab",
+          "aria": null,
+          "height": 21,
+          "text": "deploy-lab\n14s",
+          "width": 232,
+          "x": 702,
+          "y": 506,
+          "capture": "captures/02-rouge-resume.png"
+        },
+        {
+          "element": "connexion logs",
+          "aria": null,
+          "height": 33,
+          "text": "Sign in to view logs",
+          "width": 159,
+          "x": 1151,
+          "y": 207,
+          "capture": "captures/02-rouge-resume.png"
+        },
+        {
+          "element": "erreur",
+          "aria": null,
+          "height": 21,
+          "text": "Process completed with exit code 56.",
+          "width": 257,
+          "x": 404,
+          "y": 732,
+          "capture": "captures/02-rouge-resume.png"
+        }
+      ],
+      "note": "Failure ; 8e57549 ; tests vert 16s ; deploy-lab rouge 14s ; exit code 56. GitHub affiche Sign in to view logs.",
+      "image_width": 1348,
+      "image_height": 894
+    },
+    {
+      "capture": "captures/03-rouge-etapes.png",
+      "url": "https://github.com/Dmkn78/Cours_devops/actions/runs/50794666119/job/156753538360",
+      "viewport": {
+        "doc": 1067,
+        "dpr": 1,
+        "h": 936,
+        "lang": "en",
+        "ready": "complete",
+        "w": 1363,
+        "y": 0
+      },
+      "scroll_delta_px": null,
+      "elements": [
+        {
+          "element": "échec Compose",
+          "aria": null,
+          "height": 21,
+          "text": "Construire puis vérifier sous Compose",
+          "width": 249,
+          "x": 412,
+          "y": 544,
+          "capture": "captures/03-rouge-etapes.png"
+        },
+        {
+          "element": "nettoyage exécuté",
+          "aria": null,
+          "height": 21,
+          "text": "Nettoyer Compose",
+          "width": 123,
+          "x": 412,
+          "y": 584,
+          "capture": "captures/03-rouge-etapes.png"
+        },
+        {
+          "element": "cluster sauté",
+          "aria": null,
+          "height": 20,
+          "text": "Créer un cluster isolé sur le runner",
+          "width": 226,
+          "x": 412,
+          "y": 624,
+          "capture": "captures/03-rouge-etapes.png"
+        },
+        {
+          "element": "rollback sauté",
+          "aria": null,
+          "height": 21,
+          "text": "Déployer et vérifier le rollback",
+          "width": 195,
+          "x": 412,
+          "y": 663,
+          "capture": "captures/03-rouge-etapes.png"
+        },
+        {
+          "element": "connexion logs",
+          "aria": null,
+          "height": 33,
+          "text": "Sign in to view logs",
+          "width": 159,
+          "x": 1151,
+          "y": 207,
+          "capture": "captures/03-rouge-etapes.png"
+        }
+      ],
+      "note": "Job deploy-lab failed, Compose croix rouge ; Nettoyer Compose avec coche ; cluster et rollback sautés (cercle barré). Logs détaillés bloqués par Sign in to view logs ; aucune connexion.",
+      "step_icons": [
+        {
+          "icon": {
+            "height": 17,
+            "svg_class": "octicon octicon-check-circle-fill tmp-mr-3 flex-shrink-0 ml-1",
+            "width": 17,
+            "x": 384,
+            "y": 467
+          },
+          "label": "Set up job"
+        },
+        {
+          "icon": {
+            "height": 17,
+            "svg_class": "octicon octicon-check-circle-fill tmp-mr-3 flex-shrink-0 ml-1",
+            "width": 17,
+            "x": 384,
+            "y": 507
+          },
+          "label": "Run actions/checkout@v4"
+        },
+        {
+          "icon": {
+            "height": 17,
+            "svg_class": "octicon octicon-x-circle-fill color-fg-danger tmp-mr-3 flex-shrink-0 ml-1",
+            "width": 17,
+            "x": 384,
+            "y": 546
+          },
+          "label": "Construire puis vérifier sous Compose"
+        },
+        {
+          "icon": {
+            "height": 17,
+            "svg_class": "octicon octicon-check-circle-fill tmp-mr-3 flex-shrink-0 ml-1",
+            "width": 17,
+            "x": 384,
+            "y": 586
+          },
+          "label": "Nettoyer Compose"
+        },
+        {
+          "icon": {
+            "height": 17,
+            "svg_class": "octicon octicon-skip neutral-check tmp-mr-3 flex-shrink-0 ml-1",
+            "width": 17,
+            "x": 384,
+            "y": 625
+          },
+          "label": "Créer un cluster isolé sur le runner"
+        },
+        {
+          "icon": {
+            "height": 17,
+            "svg_class": "octicon octicon-skip neutral-check tmp-mr-3 flex-shrink-0 ml-1",
+            "width": 17,
+            "x": 384,
+            "y": 665
+          },
+          "label": "Déployer et vérifier le rollback"
+        },
+        {
+          "icon": {
+            "height": 16,
+            "svg_class": "octicon octicon-check-circle-fill tmp-mr-3 flex-shrink-0 ml-1",
+            "width": 17,
+            "x": 384,
+            "y": 705
+          },
+          "label": "Post Run actions/checkout@v4"
+        },
+        {
+          "icon": {
+            "height": 17,
+            "svg_class": "octicon octicon-check-circle-fill tmp-mr-3 flex-shrink-0 ml-1",
+            "width": 17,
+            "x": 384,
+            "y": 744
+          },
+          "label": "Complete job"
+        }
+      ],
+      "image_width": 1348,
+      "image_height": 894
+    },
+    {
+      "capture": "captures/04-correction-pipeline.png",
+      "url": "https://github.com/Dmkn78/Cours_devops/commit/60b8b9566c8b0a03cb2ce877ee29fefc100ae99b",
+      "viewport": {
+        "doc": 5904,
+        "dpr": 1,
+        "h": 936,
+        "lang": "en",
+        "ready": "complete",
+        "w": 1363,
+        "y": 0
+      },
+      "scroll_delta_px": null,
+      "elements": [
+        {
+          "element": "titre commit",
+          "aria": null,
+          "height": 40,
+          "text": "Commit 60b8b95",
+          "width": 203,
+          "x": 23,
+          "y": 189,
+          "capture": "captures/04-correction-pipeline.png"
+        },
+        {
+          "element": "ancienne commande",
+          "aria": null,
+          "height": 25,
+          "text": "47\t\t\n-\n          docker compose up --build -d",
+          "width": 991,
+          "x": 318,
+          "y": 630,
+          "capture": "captures/04-correction-pipeline.png"
+        },
+        {
+          "element": "ancienne boucle",
+          "aria": null,
+          "height": 25,
+          "text": "48\t\t\n-\n          for port in 8001 8002; do",
+          "width": 991,
+          "x": 318,
+          "y": 654,
+          "capture": "captures/04-correction-pipeline.png"
+        },
+        {
+          "element": "curl supprimé",
+          "aria": null,
+          "height": 25,
+          "text": "49\t\t\n-\n            curl -fsS --retry 20 --retry-connrefused --retry-delay 1 \"http://127.0.0.1:$port/healthz\"",
+          "width": 991,
+          "x": 318,
+          "y": 678,
+          "capture": "captures/04-correction-pipeline.png"
+        },
+        {
+          "element": "fin boucle",
+          "aria": null,
+          "height": 24,
+          "text": "50\t\t\n-\n          done",
+          "width": 991,
+          "x": 318,
+          "y": 702,
+          "capture": "captures/04-correction-pipeline.png"
+        },
+        {
+          "element": "wait ajouté",
+          "aria": null,
+          "height": 25,
+          "text": "\t47\t\n+\n          docker compose up --build --wait --wait-timeout 60",
+          "width": 991,
+          "x": 318,
+          "y": 725,
+          "capture": "captures/04-correction-pipeline.png"
+        },
+        {
+          "element": "ps ajouté",
+          "aria": null,
+          "height": 25,
+          "text": "\t48\t\n+\n          docker compose ps",
+          "width": 991,
+          "x": 318,
+          "y": 749,
+          "capture": "captures/04-correction-pipeline.png"
+        }
+      ],
+      "note": "Diff public du commit 60b8b95, parent 8e57549 : suppression du démarrage détaché et de la boucle curl, ajout de --wait --wait-timeout 60 et docker compose ps.",
+      "image_width": 1348,
+      "image_height": 894
+    },
+    {
+      "capture": "captures/05-correction-compose.png",
+      "url": "https://github.com/Dmkn78/Cours_devops/commit/60b8b9566c8b0a03cb2ce877ee29fefc100ae99b#diff-c36757083610eec42bf9fc5a1ef6455a687bbdf780785e36a19204350853a3b1",
+      "viewport": {
+        "doc": 5904,
+        "dpr": 1,
+        "h": 936,
+        "lang": "en",
+        "ready": "complete",
+        "w": 1363,
+        "y": 1934
+      },
+      "scroll_delta_px": 1934,
+      "elements": [
+        {
+          "element": "fichier",
+          "aria": null,
+          "height": 23,
+          "text": "‎code/Atelier_audio_precedent/Code_du_tutoriel/compose.yaml‎",
+          "width": 406,
+          "x": 358,
+          "y": 81,
+          "capture": "captures/05-correction-compose.png"
+        },
+        {
+          "element": "healthcheck",
+          "aria": null,
+          "height": 25,
+          "text": "\t6\t\n+\n    healthcheck:",
+          "width": 991,
+          "x": 318,
+          "y": 210,
+          "capture": "captures/05-correction-compose.png"
+        },
+        {
+          "element": "test HTTP",
+          "aria": null,
+          "height": 48,
+          "text": "\t7\t\n+\n      test: [\"CMD\", \"python\", \"-c\", \"from urllib.request import urlopen; urlopen('http://127.0.0.1:8001/healthz', timeout=2).close()\"]",
+          "width": 991,
+          "x": 318,
+          "y": 234,
+          "capture": "captures/05-correction-compose.png"
+        },
+        {
+          "element": "interval",
+          "aria": null,
+          "height": 25,
+          "text": "\t8\t\n+\n      interval: 2s",
+          "width": 991,
+          "x": 318,
+          "y": 281,
+          "capture": "captures/05-correction-compose.png"
+        },
+        {
+          "element": "timeout",
+          "aria": null,
+          "height": 25,
+          "text": "\t9\t\n+\n      timeout: 3s",
+          "width": 991,
+          "x": 318,
+          "y": 305,
+          "capture": "captures/05-correction-compose.png"
+        },
+        {
+          "element": "retries",
+          "aria": null,
+          "height": 24,
+          "text": "\t10\t\n+\n      retries: 20",
+          "width": 991,
+          "x": 318,
+          "y": 329,
+          "capture": "captures/05-correction-compose.png"
+        }
+      ],
+      "note": "Même commit, navigation via ancre du fichier compose.yaml : premier bloc vert complet lignes 6–10, URL locale healthz sur port 8001. Les trois blocs verts sont visibles. Saut d’ancre vers fichier différent, pas un scroll continu.",
+      "scroll_type": "saut d’ancre vers compose.yaml depuis 04",
+      "image_width": 1348,
+      "image_height": 894,
+      "scroll_delta_image_px": 1913
+    },
+    {
+      "capture": "captures/06-vert-resume.png",
+      "url": "https://github.com/Dmkn78/Cours_devops/actions/runs/50794945237",
+      "viewport": {
+        "doc": 943,
+        "dpr": 1,
+        "h": 936,
+        "lang": "en",
+        "ready": "complete",
+        "w": 1363,
+        "y": 0
+      },
+      "scroll_delta_px": null,
+      "elements": [
+        {
+          "element": "statut",
+          "aria": null,
+          "height": 23,
+          "text": "Success",
+          "width": 61,
+          "x": 679,
+          "y": 314,
+          "capture": "captures/06-vert-resume.png"
+        },
+        {
+          "element": "commit",
+          "aria": null,
+          "height": 19,
+          "text": " 60b8b95",
+          "width": 69,
+          "x": 511,
+          "y": 318,
+          "capture": "captures/06-vert-resume.png"
+        },
+        {
+          "element": "tests",
+          "aria": null,
+          "height": 21,
+          "text": "tests\n25s",
+          "width": 233,
+          "x": 389,
+          "y": 506,
+          "capture": "captures/06-vert-resume.png"
+        },
+        {
+          "element": "deploy-lab",
+          "aria": null,
+          "height": 21,
+          "text": "deploy-lab\n1m 40s",
+          "width": 232,
+          "x": 702,
+          "y": 506,
+          "capture": "captures/06-vert-resume.png"
+        },
+        {
+          "element": "connexion logs",
+          "aria": null,
+          "height": 33,
+          "text": "Sign in to view logs",
+          "width": 159,
+          "x": 1151,
+          "y": 207,
+          "capture": "captures/06-vert-resume.png"
+        }
+      ],
+      "note": "Success, 60b8b95, tests vert 25s, deploy-lab vert 1m 40s ; 2m 11s total.",
+      "image_width": 1348,
+      "image_height": 894
+    },
+    {
+      "capture": "captures/07-vert-etapes.png",
+      "url": "https://github.com/Dmkn78/Cours_devops/actions/runs/50794945237/job/156754557722",
+      "viewport": {
+        "doc": 1067,
+        "dpr": 1,
+        "h": 936,
+        "lang": "en",
+        "ready": "complete",
+        "w": 1363,
+        "y": 0
+      },
+      "scroll_delta_px": null,
+      "elements": [
+        {
+          "element": "Compose réussi",
+          "aria": null,
+          "height": 21,
+          "text": "Construire puis vérifier sous Compose",
+          "width": 249,
+          "x": 412,
+          "y": 544,
+          "capture": "captures/07-vert-etapes.png"
+        },
+        {
+          "element": "nettoyage réussi",
+          "aria": null,
+          "height": 21,
+          "text": "Nettoyer Compose",
+          "width": 123,
+          "x": 412,
+          "y": 584,
+          "capture": "captures/07-vert-etapes.png"
+        },
+        {
+          "element": "cluster réussi",
+          "aria": null,
+          "height": 20,
+          "text": "Créer un cluster isolé sur le runner",
+          "width": 226,
+          "x": 412,
+          "y": 624,
+          "capture": "captures/07-vert-etapes.png"
+        },
+        {
+          "element": "rollback réussi",
+          "aria": null,
+          "height": 21,
+          "text": "Déployer et vérifier le rollback",
+          "width": 195,
+          "x": 412,
+          "y": 663,
+          "capture": "captures/07-vert-etapes.png"
+        },
+        {
+          "element": "connexion logs",
+          "aria": null,
+          "height": 33,
+          "text": "Sign in to view logs",
+          "width": 159,
+          "x": 1151,
+          "y": 207,
+          "capture": "captures/07-vert-etapes.png"
+        }
+      ],
+      "note": "Job deploy-lab succeeded last week in 1m 40s ; coches visibles à Compose, cluster et rollback, aucun saut dans ces étapes ; logs détaillés derrière connexion.",
+      "image_width": 1348,
+      "image_height": 894,
+      "step_icons": [
+        {
+          "label": "Construire puis vérifier sous Compose",
+          "icon": {
+            "x": 385,
+            "y": 547,
+            "width": 16,
+            "height": 16,
+            "visual_status": "coche (visible sur capture)"
+          }
+        },
+        {
+          "label": "Nettoyer Compose",
+          "icon": {
+            "x": 385,
+            "y": 586,
+            "width": 16,
+            "height": 16,
+            "visual_status": "coche (visible sur capture)"
+          }
+        },
+        {
+          "label": "Créer un cluster isolé sur le runner",
+          "icon": {
+            "x": 385,
+            "y": 626,
+            "width": 16,
+            "height": 16,
+            "visual_status": "coche (visible sur capture)"
+          }
+        },
+        {
+          "label": "Déployer et vérifier le rollback",
+          "icon": {
+            "x": 385,
+            "y": 666,
+            "width": 16,
+            "height": 16,
+            "visual_status": "coche (visible sur capture)"
+          }
+        }
+      ]
+    }
+  ],
+  "image_size_px": {
+    "width": 1348,
+    "height": 894
+  },
+  "capture_method": "Captures authentiques du navigateur cloud (JPEG natif 1348×926, viewport CSS 1363×936), converties en PNG et recadrées uniformément de 32 px en bas pour exclure le pointeur. Aucune retouche dans le contenu conservé."
+}
