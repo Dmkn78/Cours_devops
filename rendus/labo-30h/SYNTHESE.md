@@ -35,5 +35,5 @@ Durées murales observées (Paris, 30/12), arrondies ; pauses entre reprises exc
 | 6 Banc LLM | 20:08–20:10 ; 22:09–22:12 | 5 min |
 | 7 Relecture | 20:10–20:12 ; 22:12–22:15 | 5 min |
 
-Réserve terminée : [Git Factory](reserve/01-git-factory/GIT-FACTORY.html), [guide IA](reserve/02-guide-ia/GUIDE-CODAGE-IA.md), [étude sandbox](reserve/03-sandbox/ETUDE.md) et [six ateliers système](reserve/04-systeme/README.md).
+Relecture finale sur clone neuf : 51 contrôles au vert, main inchangée. Réserve terminée : [Git Factory](reserve/01-git-factory/GIT-FACTORY.html), [guide IA](reserve/02-guide-ia/GUIDE-CODAGE-IA.md), [étude sandbox](reserve/03-sandbox/ETUDE.md) et [six ateliers système](reserve/04-systeme/README.md).
 **Trois prochaines missions d'apprentissage** : (1) refaire une API de valorisation fictive sans corrigé ; (2) dérouler Docker → CI sur une machine de laboratoire autorisée et mesurer les preuves ; (3) faire passer le banc tuteur à un modèle que l'utilisateur choisit, sans paiement ni inférence de maîtrise.
