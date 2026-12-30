@@ -21,3 +21,4 @@ Aucune erreur du nouveau programme encore testée. Les traces seront ajoutées a
 - Chantier 3 : `local-real.sh` sans poids : rc=2, prérequis manquants. L'inférence réelle de ce nouveau clone reste non validée.
 - Chromium système : rc=1 (binaire /usr/lib/chromium/chromium absent). Reprise avec headless-shell déjà extrait, succès sur localhost. Test négatif de sommaire à 15 chapitres refusé.
 - 30/12 : le message original complet du programme, pourtant retrouvé par son titre et sommaire, ne se lit pas (outil : « Message context is temporarily unavailable »). Ne pas confondre contenu attesté et sous-exigences non récupérées. Travail partiel publié ; nouvelle lecture à la reprise.
+- Supplément Git bisect : sortie différente avec guillemets autour de bad ; hypothèse de texte trop rigide, malgré rc=0 et HEAD correct. Accepter les deux formes observées, vérifier aussi le SHA contre l'historique, puis rejouer deux resets et solutions.
