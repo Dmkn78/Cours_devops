@@ -44,6 +44,8 @@ with tempfile.TemporaryDirectory() as temp:
     for folder,file in (('4-ateliers/02-python','py'),('4-ateliers/03-sql','sql'),('5-finance/01-pricer','py'),('5-finance/02-courbe','py')):
         ver(folder+' départ',folder+'/verifier.py',r/folder/('depart.'+file),expected=1)
         ver(folder+' solution',folder+'/verifier.py',r/folder/('solution.'+file))
+    for n in range(1,11):
+        ver(f'Atelier complément {n:02}', '4-ateliers/atelier.py','test',str(n))
     for f,rc in (('OK',0),('CRITIQUE',2),('INVALIDE',4)):
         ver('Banc tuteur fixture '+f,'6-banc-llm/scorer.py',r/'6-banc-llm/CAS.json',r/f'6-banc-llm/FIXTURE_{f}.json',expected=rc)
 print(f'OK : {checks} commandes/contrôles attendus, dont cas négatifs; aucune preuve nouvelle de cluster ou de LLM réel.')
