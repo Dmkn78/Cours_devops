@@ -1,0 +1,29 @@
+{
+ "titre": "Le vrai GitHub",
+ "etapes": [
+  {"cle": "1-depot", "url": "https://github.com/actions/checkout", "attendu": ["actions", "checkout", "Pull requests"],
+   "texte": "On sort de l'atelier. Voici GitHub, le vrai. Et ce dépôt, tu t'en es déjà servi : c'est la ligne actions/checkout, qui récupère ton code dans le pipeline.",
+   "gestes": [["pause", 4], ["montre", ["a[href$='/actions/checkout']:has-text('checkout')", "strong:has-text('checkout')", "text=checkout"]], ["pause", 1]]},
+  {"cle": "2-onglets", "url": null, "attendu": ["Pull requests", "Actions"],
+   "texte": "Tu retrouves les mêmes repères. Le code, les pull requests, et Actions, pour les robots.",
+   "gestes": [["montre", ["nav a[href='/actions/checkout']:has-text('Code')", "a:has-text('Code')"]], ["pause", 0.8], ["montre", ["nav a:has-text('Pull requests')", "a:has-text('Pull requests')"]], ["pause", 0.6], ["montre", ["nav a[href='/actions/checkout/actions']", "a:has-text('Actions')"]]]},
+  {"cle": "3-robot", "url": "https://github.com/actions/checkout/blob/main/.github/workflows/test.yml", "attendu": ["pull_request", "runs-on"],
+   "texte": "Voici leur fichier de robot. Il part à chaque pull request, et à chaque push sur main. C'est la même structure que le tien.",
+   "gestes": [["pause", 1.8], ["montre", [".react-file-line:has-text('pull_request:') span.pl-ent:text-is('pull_request')", "td.blob-code:has-text('pull_request:')", "text=pull_request:"]], ["pause", 1.2], ["montre", [".react-file-line:has-text('push:') span.pl-ent:text-is('push')", "td.blob-code:has-text('push:')", "text=push:"]]]},
+  {"cle": "4-pr", "url": "https://github.com/actions/checkout/pull/2488", "attendu": ["Bump actions/checkout from 6 to 7", "Merged"],
+   "texte": "Voici une vraie pull request. Elle propose de passer de la version six à la version sept. Un robot l'a écrite, un humain l'a fusionnée.",
+   "gestes": [["pause", 1.5], ["montre", ["h1:has-text('Bump actions/checkout')", "text=Bump actions/checkout from 6 to 7"]], ["pause", 3], ["montre", ["span:text-is('Merged')", "span:text-is('Merged')", "text=Merged"]]]},
+  {"cle": "5-controles", "url": null, "attendu": ["12 checks passed"], "facultatif": true,
+   "texte": "Avant la fusion, douze contrôles sont passés au vert.",
+   "gestes": [["montre", ["text=12 checks passed"]]]},
+  {"cle": "6-lignes", "url": "https://github.com/actions/checkout/pull/2488/files", "attendu": ["actions/checkout@v6", "actions/checkout@v7"],
+   "texte": "Dans l'onglet des fichiers, on voit la ligne changée. En rouge, l'ancienne. En vert, la nouvelle. C'est ce que tu as fait dans la leçon deux.",
+   "gestes": [["pause", 2.6], ["montre", ["td:has-text('actions/checkout@v6')", "text=actions/checkout@v6"]], ["pause", 1], ["montre", ["td:has-text('actions/checkout@v7')", "text=actions/checkout@v7"]]]},
+  {"cle": "7-passages", "url": "https://github.com/actions/checkout/actions", "attendu": ["workflow runs"],
+   "texte": "Et dans Actions, chaque ligne est un passage du robot. Tu vois ce qui l'a déclenché, et s'il a réussi.",
+   "gestes": [["pause", 1.5], ["montre", ["#partial-actions-workflow-runs .Box-row a", "a[href*='/actions/runs/']"]], ["pause", 1], ["defile", 260]]},
+  {"cle": "8-fin", "url": "https://github.com/actions/checkout/pull/2488", "attendu": ["Merged"],
+   "texte": "On résume. Un vrai projet, et les mêmes gestes que les tiens : une pull request, puis des tests, puis une fusion. À toi. Ouvre cette page, et retrouve la ligne qui a changé.",
+   "gestes": [["pause", 5], ["montre", ["a:has-text('Files changed')", "text=Files changed"]]]}
+ ]
+}
