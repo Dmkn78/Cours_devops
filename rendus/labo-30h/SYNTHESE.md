@@ -1,6 +1,6 @@
 # Labo 30h — Synthèse des chantiers 0–7 (30/12/2026)
 
-**Utilisable demain.** Les chantiers 0–2 ont été validés par Claude et par l'utilisateur. Les compléments 3–7 sont publiés. Le clone neuf de la branche a réussi les 49 contrôles (dont départs faux et resets) ; les 6 Pytest du cours, le trajet HTTP fixture/502 et le diff du manifeste ont été rejoués. Dix sources tirées au hasard ont été retrouvées ([relecture](RELECTURE-SOURCES.md)). Aucun nouveau moteur réel ni cluster n'a été exécuté.
+**Utilisable demain.** Chantiers 0–2 validés par Claude et l’utilisateur. Compléments 3–7 publiés : 49 contrôles sur clone neuf, 6 Pytest, HTTP fixture/502, manifeste et [10 sources tirées au hasard](RELECTURE-SOURCES.md) revérifiés.
 
 ### Séance de 45 minutes
 
@@ -10,7 +10,7 @@
 
 ### Ce qui marche, ne marche pas, reste non vérifié
 
-Git, Python, SQLite, fichiers persistants entre certaines sessions, captures publiques et localhost : preuves disponibles. Audit technique : 10 affirmations sourcées (5 justes, 4 imprécises, 1 périmée pour la CI actuelle). Bureau natif intégral, moteur Docker et Obsidian natif non démontrés ; Quartz 10 000 notes n'a pas terminé dans les délais essayés. Transcription/LLM locaux et cluster non rejoués ; TeX source livré, compilation bloquée. Banc tuteur : 30 cas, cinq critères, moyennes et intervalle apparié testés sur réponses fabriquées uniquement. Aucun score de modèle réel, aucune maîtrise d'apprenant mesurée.
+Git, Python, SQLite, captures publiques, localhost prouvés ; persistance fichiers entre certaines sessions. Audit : 5 affirmations justes, 4 imprécises, 1 périmée. Bureau natif, moteur Docker et Obsidian natif non démontrés ; Quartz 10 000 notes hors délai. Moteurs réels et cluster non rejoués ; TeX livré, compilation bloquée. Banc tuteur : 30 cas, cinq critères, statistiques sur réponses fabriquées uniquement.
 
 ### Cinq erreurs utiles
 
@@ -22,7 +22,7 @@ Git, Python, SQLite, fichiers persistants entre certaines sessions, captures pub
 
 ### Temps observés et prochaines missions
 
-Durées murales approximatives, relevées des horodatages de démarrage, checkpoints et fins (Paris, 30/12), pas un chronométrage CPU ou d'apprentissage. Les pauses longues entre reprises sont exclues ; les interruptions à l'intérieur d'une fenêtre peuvent rester incluses.
+Durées murales observées (Paris, 30/12), arrondies ; pauses entre reprises exclues, interruptions internes possibles. Ni temps CPU ni temps d’apprentissage.
 
 | Chantier | Fenêtres observées | Durée indicative |
 |---|---|---:|
@@ -35,4 +35,5 @@ Durées murales approximatives, relevées des horodatages de démarrage, checkpo
 | 6 Banc LLM | 20:08–20:10 ; 22:09–22:12 | 5 min |
 | 7 Relecture | 20:10–20:12 ; 22:12–22:15 | 5 min |
 
-Prochaines missions, dans l'ordre : **Git Factory** avec vérification d'effets réels ; **guide de codage IA** (dictée, exécution, erreur, deuxième essai) ; **étude de trois bacs à sable**. Les six ateliers système viennent ensuite. Aucun achat ni compte requis.
+Réserve terminée : [Git Factory](reserve/01-git-factory/GIT-FACTORY.html), [guide IA](reserve/02-guide-ia/GUIDE-CODAGE-IA.md), [étude sandbox](reserve/03-sandbox/ETUDE.md) et [six ateliers système](reserve/04-systeme/README.md).
+**Trois prochaines missions d'apprentissage** : (1) refaire une API de valorisation fictive sans corrigé ; (2) dérouler Docker → CI sur une machine de laboratoire autorisée et mesurer les preuves ; (3) faire passer le banc tuteur à un modèle que l'utilisateur choisit, sans paiement ni inférence de maîtrise.
