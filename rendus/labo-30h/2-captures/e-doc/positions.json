@@ -1,0 +1,460 @@
+{
+  "coordinate_system": "Pixels des PNG publiés ; origine haut gauche. Rectangles relevés manuellement puis contrôlés par superposition ; recadrage haut gauche sans mise à l’échelle.",
+  "captures": [
+    {
+      "capture": "captures/01-docker-chemin.png",
+      "url": "https://docs.docker.com/engine/network/port-publishing/",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 0
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": null,
+      "elements": [
+        {
+          "element": "chemin",
+          "x": 71,
+          "y": 158,
+          "width": 684,
+          "height": 29,
+          "text": "Docs / Application development / Docker Engine / Networking / Port publishing and mapping",
+          "capture": "captures/01-docker-chemin.png"
+        },
+        {
+          "element": "titre",
+          "x": 73,
+          "y": 208,
+          "width": 622,
+          "height": 54,
+          "text": "Port publishing and mapping",
+          "capture": "captures/01-docker-chemin.png"
+        },
+        {
+          "element": "exemple",
+          "x": 450,
+          "y": 559,
+          "width": 235,
+          "height": 30,
+          "text": "docker run -p 8080:80 [...]",
+          "capture": "captures/01-docker-chemin.png"
+        },
+        {
+          "element": "menu",
+          "x": 92,
+          "y": 721,
+          "width": 191,
+          "height": 62,
+          "text": "Port publishing and mapping",
+          "capture": "captures/01-docker-chemin.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/02-docker-mapping.png",
+      "url": "https://docs.docker.com/engine/network/port-publishing/",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 618
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": 618,
+      "elements": [
+        {
+          "element": "titre",
+          "x": 355,
+          "y": 111,
+          "width": 197,
+          "height": 35,
+          "text": "Publishing ports",
+          "capture": "captures/02-docker-mapping.png"
+        },
+        {
+          "element": "option",
+          "x": 414,
+          "y": 303,
+          "width": 137,
+          "height": 28,
+          "text": "--publish or -p",
+          "capture": "captures/02-docker-mapping.png"
+        },
+        {
+          "element": "mapping",
+          "x": 371,
+          "y": 548,
+          "width": 86,
+          "height": 26,
+          "text": "-p 8080:80",
+          "capture": "captures/02-docker-mapping.png"
+        },
+        {
+          "element": "sens",
+          "x": 578,
+          "y": 546,
+          "width": 380,
+          "height": 54,
+          "text": "Map port 8080 on the Docker host to TCP port 80 in the container.",
+          "capture": "captures/02-docker-mapping.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/03-docker-localhost.png",
+      "url": "https://docs.docker.com/engine/network/port-publishing/",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 1133
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": 515,
+      "elements": [
+        {
+          "element": "avertissement",
+          "x": 373,
+          "y": 412,
+          "width": 120,
+          "height": 33,
+          "text": "Important",
+          "capture": "captures/03-docker-localhost.png"
+        },
+        {
+          "element": "adresse loopback",
+          "x": 662,
+          "y": 547,
+          "width": 148,
+          "height": 26,
+          "text": "127.0.0.1, or ::1",
+          "capture": "captures/03-docker-localhost.png"
+        },
+        {
+          "element": "commande locale",
+          "x": 390,
+          "y": 616,
+          "width": 438,
+          "height": 32,
+          "text": "$ docker run -p 127.0.0.1:8080:80 -p '[::1]:8080:80' nginx",
+          "capture": "captures/03-docker-localhost.png"
+        },
+        {
+          "element": "versions anciennes",
+          "x": 375,
+          "y": 674,
+          "width": 581,
+          "height": 150,
+          "text": "Warning\nIn releases older than 28.0.0, hosts within the same L2 segment (for example, hosts connected to the same network switch) can reach ports published to localhost.",
+          "capture": "captures/03-docker-localhost.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/04-k8-chemin.png",
+      "url": "https://kubernetes.io/docs/tasks/access-application-cluster/",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 0
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": null,
+      "elements": [
+        {
+          "element": "chemin",
+          "x": 276,
+          "y": 229,
+          "width": 535,
+          "height": 29,
+          "text": "Kubernetes Documentation / Tasks / Access Applications in a Cluster",
+          "capture": "captures/04-k8-chemin.png"
+        },
+        {
+          "element": "titre",
+          "x": 275,
+          "y": 271,
+          "width": 638,
+          "height": 48,
+          "text": "Access Applications in a Cluster",
+          "capture": "captures/04-k8-chemin.png"
+        },
+        {
+          "element": "lien",
+          "x": 287,
+          "y": 735,
+          "width": 515,
+          "height": 32,
+          "text": "Use Port Forwarding to Access Applications in a Cluster",
+          "capture": "captures/04-k8-chemin.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/05-k8-prerequis.png",
+      "url": "https://kubernetes.io/docs/tasks/access-application-cluster/port-forward-access-application-cluster/",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 0
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": null,
+      "elements": [
+        {
+          "element": "titre",
+          "x": 275,
+          "y": 297,
+          "width": 667,
+          "height": 90,
+          "text": "Use Port Forwarding to Access Applications in a Cluster",
+          "capture": "captures/05-k8-prerequis.png"
+        },
+        {
+          "element": "avant",
+          "x": 276,
+          "y": 533,
+          "width": 268,
+          "height": 42,
+          "text": "Before you begin",
+          "capture": "captures/05-k8-prerequis.png"
+        },
+        {
+          "element": "pré-requis",
+          "x": 287,
+          "y": 589,
+          "width": 635,
+          "height": 119,
+          "text": "You need to have a Kubernetes cluster, and the kubectl command-line tool must be configured to communicate with your cluster.",
+          "capture": "captures/05-k8-prerequis.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/06-k8-commandes.png",
+      "url": "https://kubernetes.io/docs/tasks/access-application-cluster/port-forward-access-application-cluster/#forward-a-local-port-to-a-port-on-the-pod",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 2987
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": null,
+      "elements": [
+        {
+          "element": "section",
+          "x": 276,
+          "y": 78,
+          "width": 608,
+          "height": 41,
+          "text": "Forward a local port to a port on the Pod",
+          "capture": "captures/06-k8-commandes.png"
+        },
+        {
+          "element": "commande deployment",
+          "x": 320,
+          "y": 531,
+          "width": 440,
+          "height": 29,
+          "text": "kubectl port-forward deployment/mongo 28015:27017",
+          "capture": "captures/06-k8-commandes.png"
+        },
+        {
+          "element": "commande service",
+          "x": 320,
+          "y": 813,
+          "width": 442,
+          "height": 28,
+          "text": "kubectl port-forward service/mongo 28015:27017",
+          "capture": "captures/06-k8-commandes.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/07-k8-sortie.png",
+      "url": "https://kubernetes.io/docs/tasks/access-application-cluster/port-forward-access-application-cluster/#forward-a-local-port-to-a-port-on-the-pod",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 3605
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": 618,
+      "elements": [
+        {
+          "element": "sortie attendue",
+          "x": 323,
+          "y": 325,
+          "width": 355,
+          "height": 50,
+          "text": "Forwarding from 127.0.0.1:28015 -> 27017\nForwarding from [::1]:28015 -> 27017",
+          "capture": "captures/07-k8-sortie.png"
+        },
+        {
+          "element": "terminal",
+          "x": 322,
+          "y": 439,
+          "width": 600,
+          "height": 71,
+          "text": "Note:\nkubectl port-forward does not return. To continue with the exercises, you will need to open another terminal.",
+          "capture": "captures/07-k8-sortie.png"
+        },
+        {
+          "element": "test",
+          "x": 323,
+          "y": 626,
+          "width": 189,
+          "height": 25,
+          "text": "mongosh --port 28015",
+          "capture": "captures/07-k8-sortie.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/08-k8-port-auto.png",
+      "url": "https://kubernetes.io/docs/tasks/access-application-cluster/port-forward-access-application-cluster/#forward-a-local-port-to-a-port-on-the-pod",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 4223
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": 618,
+      "elements": [
+        {
+          "element": "option port auto",
+          "x": 276,
+          "y": 322,
+          "width": 518,
+          "height": 36,
+          "text": "Optionally let kubectl choose the local port",
+          "capture": "captures/08-k8-port-auto.png"
+        },
+        {
+          "element": "commande",
+          "x": 293,
+          "y": 485,
+          "width": 376,
+          "height": 28,
+          "text": "kubectl port-forward deployment/mongo :27017",
+          "capture": "captures/08-k8-port-auto.png"
+        },
+        {
+          "element": "sortie exemple",
+          "x": 293,
+          "y": 635,
+          "width": 375,
+          "height": 49,
+          "text": "Forwarding from 127.0.0.1:63753 -> 27017\nForwarding from [::1]:63753 -> 27017",
+          "capture": "captures/08-k8-port-auto.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/09-k8-droits.png",
+      "url": "https://kubernetes.io/docs/tasks/access-application-cluster/port-forward-access-application-cluster/#forward-a-local-port-to-a-port-on-the-pod",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 4840
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": 617,
+      "elements": [
+        {
+          "element": "discussion",
+          "x": 275,
+          "y": 137,
+          "width": 166,
+          "height": 35,
+          "text": "Discussion",
+          "capture": "captures/09-k8-droits.png"
+        },
+        {
+          "element": "TCP seulement",
+          "x": 294,
+          "y": 331,
+          "width": 619,
+          "height": 47,
+          "text": "kubectl port-forward is implemented for TCP ports only. The support for UDP protocol is tracked in issue 47862.",
+          "capture": "captures/09-k8-droits.png"
+        },
+        {
+          "element": "autorisation",
+          "x": 275,
+          "y": 438,
+          "width": 629,
+          "height": 44,
+          "text": "Authorization and security considerations",
+          "capture": "captures/09-k8-droits.png"
+        },
+        {
+          "element": "RBAC",
+          "x": 275,
+          "y": 499,
+          "width": 654,
+          "height": 71,
+          "text": "Access to kubectl port-forward is controlled by Kubernetes authorization mechanisms like Role-Based Access Control (RBAC). Authorization is enforced by the Kubernetes API server, not by the kubectl client.",
+          "capture": "captures/09-k8-droits.png"
+        }
+      ]
+    }
+  ],
+  "image_size_px": {
+    "width": 1300,
+    "height": 850
+  },
+  "capture_method": "JPEG du navigateur cloud, viewport CSS 1363×936, DPR=1 ; recadrage identique 1300×850 pour exclure pointeur et bandeau cookies masquant le bas Docker ; aucune retouche. Le lien du sommaire K8s saute la préparation du cluster, qui n’est pas effectuée."
+}
