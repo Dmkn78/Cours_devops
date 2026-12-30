@@ -10,3 +10,4 @@
 - Obsidian Bases, https://obsidian.md/help/bases/syntax — 30/12/2026, syntaxe YAML, filtres et vues. Pas de preuve d'exécution de requête dans Obsidian.
 - Quartz 5.6.0 (MIT), https://quartz.jzhao.xyz/ et https://github.com/jackyzha0/quartz/tree/260c208ebbb402fa1a70fb4122f9cc87ed943498 — 30/12/2026, clone officiel, npm ci et build local vérifiés.
 - PyYAML 6.0.3 (MIT), https://pypi.org/project/PyYAML/6.0.3/ — version présente sur la machine, métadonnées locales ; lecture YAML, pas moteur Bases.
+- 30/12/2026, PR Requests #6994 et ses onglets publics : https://github.com/psf/requests/pull/6994 ; événements, diff, état checks réellement observés. https://docs.github.com/en/pull-requests/reference/pull-request-merges — méthodes de fusion, documentation officielle ouverte.
