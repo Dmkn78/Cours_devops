@@ -12,3 +12,5 @@
 
 - 30 décembre : conserver Chrome cloud pour les sites réels ; les artefacts locaux passent par Chromium headless. Pas de Xvfb ni tentative de forcer les sockets. Aucun résultat de rendu Obsidian natif ne sera revendiqué.
 - Les fichiers du 29 décembre et le binaire headless ont survécu à la reconnexion ; les processus ne sont pas persistants de façon prouvée. Le journal et l'arbre Git restent la référence.
+- Quartz 5.6.0 est une option de consultation locale, pas une obligation de révision. Aucun dépôt du site généré. Les vues Obsidian ne pilotent pas l'état JSON : un seul état de révision, local, évite deux sources de vérité.
+- Les 5 erreurs Docker/Kubernetes non provoquées sont explicitement non vérifiées ; aucun message simulé présenté comme réel.

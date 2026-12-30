@@ -1,0 +1,12 @@
+# Non vérifié dans l’application Obsidian.
+filters: type == "erreur"
+views:
+- type: table
+  name: Erreurs
+  groupBy:
+    property: note.verifie_le
+    direction: DESC
+  order:
+  - file.name
+  - note.verifie_le
+  - note.domaine

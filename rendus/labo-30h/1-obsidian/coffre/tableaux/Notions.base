@@ -1,0 +1,12 @@
+# Non vérifié dans l’application Obsidian.
+filters: type == "notion"
+views:
+- type: table
+  name: Notions
+  groupBy:
+    property: note.domaine
+    direction: ASC
+  order:
+  - file.name
+  - note.domaine
+  - note.statut

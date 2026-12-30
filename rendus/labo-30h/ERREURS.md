@@ -7,3 +7,10 @@ Aucune erreur du nouveau programme encore testée. Les traces seront ajoutées a
 - `chromium --version` : « exec: /usr/lib/chromium/chromium: not found ». Le lanceur n'est pas le navigateur. Réutilisation du Chromium headless extrait d'un paquet Debian officiel, test local et localhost réussi.
 - Xvfb : « Cannot establish any listening sockets - Make sure an X server isn't already running ». Binaire sans dépendance manquante, mais création du listener local/unix échouée. Cause probable : restriction de l'environnement. Aucun contournement ni nouvelle installation. Obsidian desktop non vérifié.
 - Le processus de heartbeat lancé via nohup n'existe plus après le shell ; ne pas supposer qu'un serveur reste en cours entre les reprises. Persister les preuves et relancer.
+
+## 30 décembre — Obsidian
+- /usr/bin/time absent : rc=127. Relance avec le builtin bash `time -p`, Quartz build rc=0.
+- Markdown renommé hors application : sept liens vers conteneur cassés, une note orpheline ; contrôle rc=1. Restaurer le nom ou réécrire tous les liens, recommencer le contrôle.
+- État JSON boîte 0 : ValueError, rc=1. Ne pas traiter des dates invalides comme une révision réussie.
+- Titre comportant # ou chemin : ambiguïté avec les fragments de lien. Refus explicite ou renommer sans caractère réservé.
+- Conflits Git dans Markdown et Canvas : « CONFLICT (content): Merge conflict », merge rc=1. Lire les deux versions, écrire un état cohérent, valider le JSON pour Canvas, add puis commit. Le conflit n'est pas résolu par suppression arbitraire d'une branche.

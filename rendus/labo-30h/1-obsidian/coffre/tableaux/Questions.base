@@ -1,0 +1,15 @@
+# Non vérifié dans l’application Obsidian.
+filters:
+  and:
+  - type == "question"
+  - statut == "a_revoir"
+views:
+- type: table
+  name: Questions
+  groupBy:
+    property: note.domaine
+    direction: ASC
+  order:
+  - file.name
+  - note.domaine
+  - note.statut
