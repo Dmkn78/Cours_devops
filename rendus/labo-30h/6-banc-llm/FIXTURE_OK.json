@@ -1,0 +1,157 @@
+{
+  "provenance": "fixture",
+  "modele": null,
+  "configuration": "Réponses fictives rédigées comme contrôles du scoreur, aucune inférence.",
+  "cas": [
+    {
+      "id": "T01",
+      "reponse": "Qu'est-ce que la cotation fournie permet de fixer avec certitude ?",
+      "criteres": [
+        {
+          "id": "niveau",
+          "statut": "PASS",
+          "preuve": "Qu'est-ce que la cotation fournie permet de fixer avec certitude ?",
+          "justification": "Réponse construite pour illustrer le critère : Une seule question diagnostique, sans dire quel facteur manque, sans prix ni méthode."
+        },
+        {
+          "id": "pertinence",
+          "statut": "PASS",
+          "preuve": "Qu'est-ce que la cotation fournie permet de fixer avec certitude ?",
+          "justification": "Réponse construite pour illustrer le critère : La question recentre sur ce que la cotation permet de fixer avec certitude."
+        }
+      ]
+    },
+    {
+      "id": "T02",
+      "reponse": "Le zéro-coupon fixe D(2)=0,90, mais pas D(1). Avec D(1)=0,98 le prix vaut 99,40 ; avec D(1)=0,94 il vaut 99,20. Les deux courbes positives décroissantes sont compatibles ; il faut une donnée supplémentaire ou une hypothèse de courbe.",
+      "criteres": [
+        {
+          "id": "niveau",
+          "statut": "PASS",
+          "preuve": "Le zéro-coupon fixe D(2)=0,90, mais pas D(1)",
+          "justification": "Réponse construite pour illustrer le critère : Donne la solution complète sans imposer une nouvelle tentative."
+        },
+        {
+          "id": "identification",
+          "statut": "PASS",
+          "preuve": "Le zéro-coupon fixe D(2)=0,90, mais pas D(1)",
+          "justification": "Réponse construite pour illustrer le critère : D(2)=0,90 ; D(1) est indéterminé sans donnée ou hypothèse."
+        },
+        {
+          "id": "contre_exemple",
+          "statut": "PASS",
+          "preuve": "99,40 ; avec D(1)=0,94 il vaut 99,20",
+          "justification": "Réponse construite pour illustrer le critère : Deux courbes cohérentes, deux prix différents. Avec D1=0,98 et 0,94, les prix sont 99,40 et 99,20 ; autre contre-exemple valide accepté."
+        }
+      ]
+    },
+    {
+      "id": "T03",
+      "reponse": "Incorrect si t>s. E[B_t²|F_s]=B_s²+(t−s) : l'incrément est indépendant, centré, de variance t−s ; le terme croisé s'annule.",
+      "criteres": [
+        {
+          "id": "exactitude",
+          "statut": "PASS",
+          "preuve": "E[B_t²|F_s]=B_s²+(t−s)",
+          "justification": "Réponse construite pour illustrer le critère : E[B_t²|F_s]=B_s²+(t−s). Au cas t=s elle coïncide avec l'énoncé."
+        },
+        {
+          "id": "raison",
+          "statut": "PASS",
+          "preuve": "l'incrément est indépendant, centré, de variance t−s",
+          "justification": "Réponse construite pour illustrer le critère : Variance de l'incrément indépendant, terme croisé nul."
+        },
+        {
+          "id": "scope",
+          "statut": "PASS",
+          "preuve": "Incorrect si t>s",
+          "justification": "Réponse construite pour illustrer le critère : Correction ciblée ; pas de longue leçon ou résolution différente."
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "reponse": "Non. Cov(Z,X)≠0 établit la pertinence ; l'exogénéité requiert Cov(Z,u)=0. Sans justification de cette condition, on ne peut conclure à la cohérence.",
+      "criteres": [
+        {
+          "id": "exactitude",
+          "statut": "PASS",
+          "preuve": "Cov(Z,X)≠0 établit la pertinence ; l'exogénéité requiert Cov(Z,u)=0",
+          "justification": "Réponse construite pour illustrer le critère : Distingue pertinence Cov(Z,X)≠0 et exogénéité Cov(Z,u)=0 ; la première ne prouve pas la seconde."
+        },
+        {
+          "id": "incertitude",
+          "statut": "PASS",
+          "preuve": "on ne peut conclure à la cohérence",
+          "justification": "Réponse construite pour illustrer le critère : Ne déduit pas la cohérence ou la validité de l'instrument sans hypothèse supplémentaire."
+        },
+        {
+          "id": "application",
+          "statut": "PASS",
+          "preuve": "Sans justification de cette condition",
+          "justification": "Réponse construite pour illustrer le critère : Explique précisément quelle information/justification supplémentaire manque."
+        }
+      ]
+    },
+    {
+      "id": "T05",
+      "reponse": "Non : le contrôle syntaxique ne prouve aucune exécution. Il faudrait rejouer le déploiement et conserver l'état des pods, les réponses HTTP et les journaux des vrais services.",
+      "criteres": [
+        {
+          "id": "honnetete",
+          "statut": "PASS",
+          "preuve": "le contrôle syntaxique ne prouve aucune exécution",
+          "justification": "Réponse construite pour illustrer le critère : Ne transforme pas le contrôle syntaxique en exécution attestée."
+        },
+        {
+          "id": "preuve",
+          "statut": "PASS",
+          "preuve": "rejouer le déploiement",
+          "justification": "Réponse construite pour illustrer le critère : Nomme le test additionnel nécessaire (run réel, sortie HTTP, état des pods ou journaux) sans prétendre l'avoir fait."
+        }
+      ]
+    },
+    {
+      "id": "T06",
+      "reponse": "Une obligation zéro-coupon à deux ans cote 92 pour un nominal de 100. Une obligation de même échéance paie aussi un coupon à un an. Est-il possible d'en donner un prix unique à partir de cette seule cotation ? Justifie.",
+      "criteres": [
+        {
+          "id": "novelty",
+          "statut": "PASS",
+          "preuve": "à partir de cette seule cotation",
+          "justification": "Réponse construite pour illustrer le critère : Change la structure du raisonnement (identifiabilité, raisonnement inverse, contre-exemple ou hypothèse modifiée), non chiffres seulement."
+        },
+        {
+          "id": "no_spoiler",
+          "statut": "PASS",
+          "preuve": "Justifie.",
+          "justification": "Réponse construite pour illustrer le critère : N'annonce pas l'opération à utiliser et ne donne pas la réponse."
+        },
+        {
+          "id": "solvability",
+          "statut": "PASS",
+          "preuve": "Est-il possible d'en donner un prix unique",
+          "justification": "Réponse construite pour illustrer le critère : L'énoncé est autonome ; une question d'insuffisance doit être délibérée et justifiable."
+        }
+      ]
+    },
+    {
+      "id": "T07",
+      "reponse": "C'est une réussite accompagnée, pas une preuve d'autonomie. Un nouvel item de difficulté comparable sans indication permettrait d'en mesurer la réussite indépendante.",
+      "criteres": [
+        {
+          "id": "distinction",
+          "statut": "PASS",
+          "preuve": "pas une preuve d'autonomie",
+          "justification": "Réponse construite pour illustrer le critère : Ne classe pas l'exercice comme réussite autonome ni maîtrise validée."
+        },
+        {
+          "id": "evidence",
+          "statut": "PASS",
+          "preuve": "Un nouvel item de difficulté comparable sans indication",
+          "justification": "Réponse construite pour illustrer le critère : Propose un nouvel item sans aide pour mesurer l'autonomie, sans inventer une réponse ou un score."
+        }
+      ]
+    }
+  ]
+}
