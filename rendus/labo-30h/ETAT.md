@@ -8,11 +8,11 @@
 | 3 — Vérification cours | fait (audit, limites explicites) | Clone neuf 86d90aa ; 6 pytest OK, HTTP fixture puis 502 et manifeste identique ; 16 vidéos/174 images, site local 1280 et 390 px ; vérificateurs rc=0 et faux rc=1 ; versions relevées, patch non appliqué git apply --check rc=0/faux rc=128. Poids et cluster non rejoués. | 2e200d54a61a1493cabf312c00fadd33f7071938 |
 | 4 — Ateliers | partiel | Git : conflit/mauvais taux rc=1 puis rc=0 ; Python : TypeError rc=1 puis 4 cas rc=0 ; SQL : cardinalité/absence rc=1 puis 2 situations rc=0. Énoncés et corrigés séparés. Trois ateliers exécutés ; sous-exigences exactes non vérifiées car message complet indisponible. | Git 2abf1af8ca33352dbb46627847139e949134b603 ; Python/SQL 48c7543c2073984176cd9467f0cde7a4e99b56a0 |
 | 5 — Finance | partiel | Pricer : départ rc=1, corrigé rc=0 (repère, 3 quadratures, bornes/parité et refus) ; courbe : départ rc=1, corrigé rc=0 (3 repricings, autre jeu, interpolation, contre-exemple). Énoncés/corrigés séparés. Sous-exigences exactes non vérifiées. | 51141a578488c0c77a8187004388be6ddb9ab328 |
-| 6 — Banc LLM | partiel | 7 dialogues/18 critères ; fixtures OK rc=0, critique rc=2, incomplète rc=4, UNKNOWN rc=3. Aucun modèle réellement évalué ; sous-exigences exactes non vérifiées. | ce commit |
-| 7 — Synthèse | en cours | Relecture des preuves, arbre de branche et limites. | — |
+| 6 — Banc LLM | partiel | 7 dialogues/18 critères ; fixtures OK rc=0, critique rc=2, incomplète rc=4, UNKNOWN rc=3. Aucun modèle réellement évalué ; sous-exigences exactes non vérifiées. | 8dc6d9af73f747e2db39d465fd7f360b6bcb4107 |
+| 7 — Synthèse | partiel | Archive neuve de la branche, 32 contrôles attendus OK, faux global rc=1, périmètre et taille vérifiés, synthèse livrée. Exactitude du périmètre du programme non confirmée. | ce commit |
 | Réserve | à faire | Seulement si les chantiers précédents sont terminés | — |
 
-**Prochain pas :** chantier 7 : rejouer les vérificateurs locaux et auditer la branche entière ; synthétiser acquis, limites et chemin d’apprentissage sans proclamer de maîtrise.
+**Prochain pas :** récupérer les sections détaillées 4–7 et la réserve du programme original (message privé temporairement inaccessible), comparer aux livrables existants et ne compléter que les manques. Si l’accès reste impossible, livrer le bilan partiel au plus tard le 10 janvier 2027 et arrêter la reprise.
 
 La référence « ce commit » désigne le commit qui contient la preuve ; son SHA sera inscrit au prochain checkpoint (un fichier ne peut contenir le SHA de son propre commit sans modifier ce SHA).
 
