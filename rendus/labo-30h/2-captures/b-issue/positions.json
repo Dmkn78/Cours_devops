@@ -1,0 +1,258 @@
+{
+  "coordinate_system": "Pixels des PNG publiés ; origine haut gauche. Rectangles relevés manuellement puis contrôlés par superposition ; recadrage haut gauche sans mise à l’échelle.",
+  "captures": [
+    {
+      "capture": "captures/01-issue.png",
+      "url": "https://github.com/psf/requests/issues/6949",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 0
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": null,
+      "elements": [
+        {
+          "element": "titre",
+          "x": 57,
+          "y": 191,
+          "width": 585,
+          "height": 40,
+          "text": "QuickStart documentation error #6949",
+          "capture": "captures/01-issue.png"
+        },
+        {
+          "element": "état",
+          "x": 57,
+          "y": 240,
+          "width": 92,
+          "height": 34,
+          "text": "Closed",
+          "capture": "captures/01-issue.png"
+        },
+        {
+          "element": "problème",
+          "x": 73,
+          "y": 347,
+          "width": 829,
+          "height": 29,
+          "text": "httpbin post has a header item '\"X-Amzn-Trace-Id\" which causes an result which is contrary to the documentation.",
+          "capture": "captures/01-issue.png"
+        },
+        {
+          "element": "ancien exemple",
+          "x": 89,
+          "y": 760,
+          "width": 140,
+          "height": 38,
+          "text": "r1.text == r2.text\nTrue",
+          "capture": "captures/01-issue.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/02-reproduction.png",
+      "url": "https://github.com/psf/requests/issues/6949",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 384
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": 384,
+      "elements": [
+        {
+          "element": "résultat réel",
+          "x": 72,
+          "y": 471,
+          "width": 145,
+          "height": 30,
+          "text": "Actual Result",
+          "capture": "captures/02-reproduction.png"
+        },
+        {
+          "element": "reproduction",
+          "x": 72,
+          "y": 527,
+          "width": 214,
+          "height": 32,
+          "text": "Reproduction Steps",
+          "capture": "captures/02-reproduction.png"
+        },
+        {
+          "element": "comparaison complète",
+          "x": 88,
+          "y": 675,
+          "width": 146,
+          "height": 36,
+          "text": "r1.text == r2.text\nFalse",
+          "capture": "captures/02-reproduction.png"
+        },
+        {
+          "element": "comparaison form",
+          "x": 88,
+          "y": 711,
+          "width": 278,
+          "height": 34,
+          "text": "r1.json()['form'] == r2.json()['form']\nTrue",
+          "capture": "captures/02-reproduction.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/03-cloture.png",
+      "url": "https://github.com/psf/requests/issues/6949",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 2636
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": 2252,
+      "elements": [
+        {
+          "element": "clôture",
+          "x": 206,
+          "y": 610,
+          "width": 300,
+          "height": 28,
+          "text": "closed this as completed in d568f47 on Mar 3",
+          "capture": "captures/03-cloture.png"
+        },
+        {
+          "element": "PR liée",
+          "x": 125,
+          "y": 691,
+          "width": 346,
+          "height": 26,
+          "text": "docs: clarify Quickstart POST example (psf#6960)",
+          "capture": "captures/03-cloture.png"
+        },
+        {
+          "element": "commit final",
+          "x": 872,
+          "y": 688,
+          "width": 62,
+          "height": 24,
+          "text": "d568f47",
+          "capture": "captures/03-cloture.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/04-pr.png",
+      "url": "https://github.com/psf/requests/pull/6960",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 0
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": null,
+      "elements": [
+        {
+          "element": "titre PR",
+          "x": 64,
+          "y": 191,
+          "width": 870,
+          "height": 40,
+          "text": "docs: clarify Quickstart POST example (fixes #6949) #6960",
+          "capture": "captures/04-pr.png"
+        },
+        {
+          "element": "état",
+          "x": 64,
+          "y": 238,
+          "width": 101,
+          "height": 36,
+          "text": "Merged",
+          "capture": "captures/04-pr.png"
+        },
+        {
+          "element": "raison",
+          "x": 136,
+          "y": 390,
+          "width": 776,
+          "height": 43,
+          "text": "Remove the line that says r1.text == r2.text == True and add a note about X-Amzn-Trace-Id, showing how to compare r1.json()['form'] instead.",
+          "capture": "captures/04-pr.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/05-diff.png",
+      "url": "https://github.com/psf/requests/pull/6960/files",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 0
+      },
+      "native_image_size_px": {
+        "width": 1363,
+        "height": 936
+      },
+      "scroll_delta_px": null,
+      "elements": [
+        {
+          "element": "fichier",
+          "x": 160,
+          "y": 399,
+          "width": 188,
+          "height": 28,
+          "text": "docs/user/quickstart.rst",
+          "capture": "captures/05-diff.png"
+        },
+        {
+          "element": "avant",
+          "x": 169,
+          "y": 522,
+          "width": 176,
+          "height": 22,
+          "text": ">>> r1.text == r2.text",
+          "capture": "captures/05-diff.png"
+        },
+        {
+          "element": "après",
+          "x": 168,
+          "y": 582,
+          "width": 320,
+          "height": 23,
+          "text": ">>> r1.json()['form'] == r2.json()['form']",
+          "capture": "captures/05-diff.png"
+        }
+      ]
+    }
+  ],
+  "image_size_px": {
+    "width": 1300,
+    "height": 894
+  },
+  "capture_method": "JPEG du navigateur cloud, viewport CSS 1363×936, DPR=1 ; tailles natives 1348×926 (avec scrollbar) ou 1363×936 (sans). Recadrage identique 1300×894 pour exclure pointeur. Défilement mesuré ; saut volontaire de la zone de diagnostic pour ne pas publier les identifiants de trace."
+}
