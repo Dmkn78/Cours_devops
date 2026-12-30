@@ -14,3 +14,5 @@ Aucune erreur du nouveau programme encore testée. Les traces seront ajoutées a
 - État JSON boîte 0 : ValueError, rc=1. Ne pas traiter des dates invalides comme une révision réussie.
 - Titre comportant # ou chemin : ambiguïté avec les fragments de lien. Refus explicite ou renommer sans caractère réservé.
 - Conflits Git dans Markdown et Canvas : « CONFLICT (content): Merge conflict », merge rc=1. Lire les deux versions, écrire un état cohérent, valider le JSON pour Canvas, add puis commit. Le conflit n'est pas résolu par suppression arbitraire d'une branche.
+- Quartz standard, coffre artificiel 10000 : timeout 180, rc=124, temps réel 181,80 s. Les fichiers émis ne prouvent pas un build terminé. Hypothèse suivante : désactiver les images sociales, mesurer à nouveau, puis restaurer la configuration. Résultat séparé du temps standard.
+- Second essai Quartz 10000 : images sociales désactivées, délai 240 s, rc=124 malgré message « Emitted 20153 files ». Aucun « Done processing » : ne pas considérer la génération comme terminée. Configuration restaurée.
