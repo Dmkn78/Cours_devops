@@ -18,3 +18,6 @@
 - 30/12/2026 — https://github.com/Dmkn78/Cours_devops/tree/main/docs et https://dmkn78.github.io/Cours_devops/docs/ — contenu source et rendu réellement ouverts. Déploiement source/configuration non déduit du seul affichage.
 - Pillow 13.0.0 (version préinstallée, licence MIT-CMU selon les métadonnées locales), https://pypi.org/project/Pillow/13.0.0/ — décodage PNG effectif ajouté au vérificateur de captures. Aucun nouveau paquet installé.
 - Chantier 3 : dépôt public Dmkn78/Cours_devops, révision main 86d90aa5eee295caba6eb4b73307a819c8d4bd34, README.md, docs/chapitres.json, vidéos référencées, code/AudioOps, code/Atelier_audio_precedent/Code_du_tutoriel, .github/workflows/atelier.yml, audit/re-audit-cycle-1.md. Test indépendant sur clone neuf ; aucune source externe privée.
+
+## Complément audit — 30/12/2026
+Les 10 documentations officielles ouvertes et associées à des affirmations du cours sont référencées dans 3-verification-cours/AUDIT.md, section 6 : Pro Git, FastAPI, Python 3.12, Docker Learn, Compose, GitHub Actions, Kubernetes probes, Helm, Prometheus, kind. Révision du cours 86d90aa5eee295caba6eb4b73307a819c8d4bd34.
