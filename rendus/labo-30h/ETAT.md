@@ -10,9 +10,9 @@
 | 5 — Finance | fait | Pricer : départ rc=1, corrigé rc=0 (repère, 3 quadratures, bornes/parité et refus) ; courbe : départ rc=1, corrigé rc=0 (3 repricings, autre jeu, interpolation, contre-exemple). Énoncés/corrigés séparés. Compléments : 3 grecs aux valeurs demandées + différences finies, 4 swaps PV≈0, 41 chocs et graphique inspecté, 2 démonstrations en .tex (compilation non aboutie). | initial 51141a5 ; complément b2d7a5bcebc27d31d30a34d6770cbd969de4de18 |
 | 6 — Banc LLM | fait | 7 dialogues/18 critères ; fixtures OK rc=0, critique rc=2, incomplète rc=4, UNKNOWN rc=3. version étendue à 30 cas (10 par domaine), 5 critères 0/1/2, moyenne/écart-type et IC 95 % apparié ; A/A [0,0], A/B échecs critiques rc=2, annotation invalide rc=4. Aucun modèle réel. | initial 8dc6d9af73f747e2db39d465fd7f360b6bcb4107 ; complément e6a102d3da142eb18d4e92b341f7ed12332fc5b0 |
 | 7 — Synthèse | fait | Clone neuf e6a102d, 49 contrôles rc=0, 6 Pytest + HTTP fixture/502 + manifeste rejoués, 10/10 sources tirées vérifiées, synthèse courte. | 144fe53c3e7ba9e9e1176fd39b8af3e787e2526d |
-| Réserve | en cours | 2/4 ; Git Factory : 8 commandes réelles, trace HTML identique, faux fetch refusé, UI 1280 et 390 vérifiée. Guide IA : 3 dialogues et 2 essais ordonnés. | Git Factory 7957cfa17ac2beb321683cdc083840306599b485 ; guide ce commit |
+| Réserve | en cours | 3/4 ; Git Factory : 8 commandes réelles, trace HTML identique, faux fetch refusé, UI 1280 et 390 vérifiée. Guide IA : 3 dialogues et 2 essais ordonnés. Étude Docker rootless/gVisor/Firecracker et limites constatées. | Git Factory 7957cfa17ac2beb321683cdc083840306599b485 ; guide b7ec78cf34380d803502b7c1fb70c8785425570d ; étude sandbox ce commit |
 
-**Prochain pas :** réserve n°3 : étude de deux pages, trois bacs à sable pour une IA manipulant un ordinateur, sources officielles. Lire CONSIGNES-SUITE.md avant chaque reprise ; chantiers 0–2 validés et conservés.
+**Prochain pas :** réserve n°4 : six ateliers Linux, droits, processus, réseau, HTTP avec curl, API Python ; démontrer les erreurs et réparations en environnement isolé. Lire CONSIGNES-SUITE.md avant chaque reprise ; chantiers 0–2 validés et conservés.
 
 La référence « ce commit » désigne le commit qui contient la preuve ; son SHA sera inscrit au prochain checkpoint (un fichier ne peut contenir le SHA de son propre commit sans modifier ce SHA).
 

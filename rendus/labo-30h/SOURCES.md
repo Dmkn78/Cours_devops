@@ -22,3 +22,4 @@
 ## Complément audit — 30/12/2026
 Les 10 documentations officielles ouvertes et associées à des affirmations du cours sont référencées dans 3-verification-cours/AUDIT.md, section 6 : Pro Git, FastAPI, Python 3.12, Docker Learn, Compose, GitHub Actions, Kubernetes probes, Helm, Prometheus, kind. Révision du cours 86d90aa5eee295caba6eb4b73307a819c8d4bd34.
 - Réserve Git Factory : https://packages.debian.org/trixie/amd64/chromium-headless-shell/download et https://packages.debian.org/trixie/amd64/chromium-common/download — 30/12/2026, empreintes SHA-256 affichées et vérifiées avant extraction locale.
+- Réserve 3 : documentation officielle Docker Engine security/rootless/seccomp, gVisor architecture/security/performance et Firecracker KVM/getting-started/design/production-host-setup ; liens dans reserve/03-sandbox/ETUDE.md, consultation 30/12/2026.
