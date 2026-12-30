@@ -10,3 +10,5 @@
 ## Réversibilité
 - Les livrables sont autonomes dans un seul dossier. Retour arrière possible par lecture d’un commit précédent, sans réécriture de l’historique.
 
+- 30 décembre : conserver Chrome cloud pour les sites réels ; les artefacts locaux passent par Chromium headless. Pas de Xvfb ni tentative de forcer les sockets. Aucun résultat de rendu Obsidian natif ne sera revendiqué.
+- Les fichiers du 29 décembre et le binaire headless ont survécu à la reconnexion ; les processus ne sont pas persistants de façon prouvée. Le journal et l'arbre Git restent la référence.
