@@ -89,3 +89,14 @@ Titre : Commande et message exact : Cause : Réparation : Erreur-Prix absent.md
 - D publié 4cc48f0e455ee20d6e2d21154171dc9893f0d71c, branche contrôlée, 209 fichiers / 15 483 604 octets.
 - E : question port hôte vs port du programme en labo. Recherche publique officielle : Docker port publishing et Kubernetes access application cluster. Chemins visibles, Docker trois captures (y=0/618/1133), Kubernetes index, page prérequis, ancre Forward a local port, y=2987/3605/4223/4840. Captures recadrées 1300×850 uniformément pour retirer pointeur et bandeau cookies Docker sans l'accepter ni l'écarter ; aucune manipulation d'un cluster. Les sorties affichées dans la doc ne sont pas nos tests.
 - E : neuf PNG et cinq copies de contrôle ouverts. Trois rectangles resserrés/étendus après inspection de la superposition (adresse localhost, note terminal, RBAC). `python3.12 2-captures/verifier_captures.py 2-captures/e-doc` rc=0.
+- E publié 4956e10d9cb536cf50084756e1c0f3f7d86cdcf8, branche vérifiée, 226 fichiers / 22 326 473 octets.
+- F : docs/ sur main en lecture seule (index.html / chapitres.json visibles), site Pages demandé accessible, titres et sommaire rendus. Défilement y=0/618/1236/1853. Le lecteur 06 initialement noir, seconde observation à même scrollY=1236 après image de la vidéo chargée ; aucun clic Play. Fichier JSON et sommaire 1/16 concordent sur les deux premiers titres. L'audit intégral des 16 vidéos reste au chantier 3, pas déduit de l'image du lecteur.
+- Vérificateur renforcé : PNG tronqué à 24 octets, rc=1, 01-conversation.png: PNG illisible (OSError: Truncated File Read)
+- a-pull-request : rc=0, OK : 5–9 PNG décodés, dimensions, rectangles, défilements et pièces attendues.
+- b-issue : rc=0, OK : 5–9 PNG décodés, dimensions, rectangles, défilements et pièces attendues.
+- c-version : rc=0, OK : 5–9 PNG décodés, dimensions, rectangles, défilements et pièces attendues.
+- d-docker-hub : rc=0, OK : 5–9 PNG décodés, dimensions, rectangles, défilements et pièces attendues.
+- e-doc : rc=0, OK : 5–9 PNG décodés, dimensions, rectangles, défilements et pièces attendues.
+- f-pages : rc=0, OK : 5–9 PNG décodés, dimensions, rectangles, défilements et pièces attendues.
+- 30/12, 18 h 03 — reprise sur le point F. Sept PNG et quatre copies de contrôle ouverts. Test contradictoire du vérificateur sur copie A : PNG réduit à 24 octets, ancien vérificateur rc=0, décodeur Pillow « OSError Truncated File Read ». Réparation par contrôle des blocs et décodage complet, sans toucher les images publiées. Vérifier les PNG réels de A à F après réparation.
+- Tentative d'édition du tableau ETAT avec une chaîne non fermée : SyntaxError, aucune modification ; remplacement par ligne, résultat relu. 

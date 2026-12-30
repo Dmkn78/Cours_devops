@@ -1,0 +1,395 @@
+{
+  "coordinate_system": "Pixels des PNG publiés ; origine haut gauche. Rectangles relevés manuellement puis contrôlés par superposition ; recadrage haut gauche sans mise à l’échelle.",
+  "captures": [
+    {
+      "capture": "captures/01-dossier.png",
+      "url": "https://github.com/Dmkn78/Cours_devops/tree/main/docs",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 0
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": null,
+      "elements": [
+        {
+          "element": "branche",
+          "x": 16,
+          "y": 229,
+          "width": 249,
+          "height": 33,
+          "text": "main",
+          "capture": "captures/01-dossier.png"
+        },
+        {
+          "element": "dossier",
+          "x": 331,
+          "y": 182,
+          "width": 182,
+          "height": 35,
+          "text": "Cours_devops / docs /",
+          "capture": "captures/01-dossier.png"
+        },
+        {
+          "element": "index",
+          "x": 373,
+          "y": 582,
+          "width": 87,
+          "height": 27,
+          "text": "index.html",
+          "capture": "captures/01-dossier.png"
+        },
+        {
+          "element": "style",
+          "x": 373,
+          "y": 705,
+          "width": 68,
+          "height": 25,
+          "text": "style.css",
+          "capture": "captures/01-dossier.png"
+        },
+        {
+          "element": "chapitres",
+          "x": 373,
+          "y": 501,
+          "width": 104,
+          "height": 27,
+          "text": "chapitres.json",
+          "capture": "captures/01-dossier.png"
+        },
+        {
+          "element": "vidéos",
+          "x": 373,
+          "y": 380,
+          "width": 70,
+          "height": 26,
+          "text": "videos",
+          "capture": "captures/01-dossier.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/02-html.png",
+      "url": "https://github.com/Dmkn78/Cours_devops/blob/main/docs/index.html",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 0
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": null,
+      "elements": [
+        {
+          "element": "chemin",
+          "x": 331,
+          "y": 182,
+          "width": 279,
+          "height": 35,
+          "text": "Cours_devops / docs / index.html",
+          "capture": "captures/02-html.png"
+        },
+        {
+          "element": "code",
+          "x": 341,
+          "y": 298,
+          "width": 66,
+          "height": 33,
+          "text": "Code",
+          "capture": "captures/02-html.png"
+        },
+        {
+          "element": "clone",
+          "x": 423,
+          "y": 500,
+          "width": 469,
+          "height": 22,
+          "text": "git clone https://github.com/Dmkn78/Cours_devops.git",
+          "capture": "captures/02-html.png"
+        },
+        {
+          "element": "commande fixture",
+          "x": 423,
+          "y": 619,
+          "width": 310,
+          "height": 25,
+          "text": "bash scripts/local-fixture.sh",
+          "capture": "captures/02-html.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/03-chapitres.png",
+      "url": "https://github.com/Dmkn78/Cours_devops/blob/main/docs/chapitres.json",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "en",
+        "y": 0
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": null,
+      "elements": [
+        {
+          "element": "chemin",
+          "x": 331,
+          "y": 182,
+          "width": 308,
+          "height": 35,
+          "text": "Cours_devops / docs / chapitres.json",
+          "capture": "captures/03-chapitres.png"
+        },
+        {
+          "element": "chapitre 1",
+          "x": 452,
+          "y": 381,
+          "width": 319,
+          "height": 63,
+          "text": "\"title\": \"Git : premier commit et branche\",\n\"duration\": 63.533333,\n\"file\": \"videos/01-git.mp4\"",
+          "capture": "captures/03-chapitres.png"
+        },
+        {
+          "element": "chapitre 2",
+          "x": 452,
+          "y": 482,
+          "width": 359,
+          "height": 60,
+          "text": "\"title\": \"Swagger : requêtes réelles 200 et 422\",\n\"duration\": 69.666667,\n\"file\": \"videos/02-swagger.mp4\"",
+          "capture": "captures/03-chapitres.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/04-site.png",
+      "url": "https://dmkn78.github.io/Cours_devops/docs/",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "fr",
+        "y": 0
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": null,
+      "elements": [
+        {
+          "element": "titre",
+          "x": 141,
+          "y": 179,
+          "width": 446,
+          "height": 229,
+          "text": "Du vocal\nau JSON.",
+          "capture": "captures/04-site.png"
+        },
+        {
+          "element": "menu",
+          "x": 814,
+          "y": 14,
+          "width": 380,
+          "height": 35,
+          "text": "Démarrer Vidéos Cours Exercices Bilan",
+          "capture": "captures/04-site.png"
+        },
+        {
+          "element": "circulation",
+          "x": 854,
+          "y": 256,
+          "width": 309,
+          "height": 192,
+          "text": "01 · Un fichier WAV\n02 · Une transcription\n03 · Une synthèse",
+          "capture": "captures/04-site.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/05-labo.png",
+      "url": "https://dmkn78.github.io/Cours_devops/docs/",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "fr",
+        "y": 618
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": 618,
+      "elements": [
+        {
+          "element": "labo",
+          "x": 142,
+          "y": 134,
+          "width": 915,
+          "height": 72,
+          "text": "Fais passer ta première requête",
+          "capture": "captures/05-labo.png"
+        },
+        {
+          "element": "clone",
+          "x": 154,
+          "y": 313,
+          "width": 452,
+          "height": 26,
+          "text": "git clone https://github.com/Dmkn78/Cours_devops.git",
+          "capture": "captures/05-labo.png"
+        },
+        {
+          "element": "preuve fixture",
+          "x": 154,
+          "y": 443,
+          "width": 301,
+          "height": 28,
+          "text": "bash scripts/local-fixture.sh",
+          "capture": "captures/05-labo.png"
+        },
+        {
+          "element": "limite",
+          "x": 142,
+          "y": 505,
+          "width": 1045,
+          "height": 52,
+          "text": "Un environnement virtuel place les dépendances à côté du projet plutôt que dans ton Python global. Pytest vérifie ce que le contrat promet. Le dernier script ouvre trois vrais ports et vérifie aussi la panne, mais les réponses des moteurs sont simulées.",
+          "capture": "captures/05-labo.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/06-lecteur.png",
+      "url": "https://dmkn78.github.io/Cours_devops/docs/",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "fr",
+        "y": 1236
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": 618,
+      "elements": [
+        {
+          "element": "titre",
+          "x": 142,
+          "y": 148,
+          "width": 805,
+          "height": 72,
+          "text": "Les démonstrations filmées",
+          "capture": "captures/06-lecteur.png"
+        },
+        {
+          "element": "limite écran",
+          "x": 142,
+          "y": 240,
+          "width": 1058,
+          "height": 79,
+          "text": "Vraies manipulations capturées dans la fenêtre Chromium de la VM, avec narration française synthétisée. Les nouveaux chapitres 14 à 16 montrent le clone, les moteurs locaux et les résultats CI réels. Certaines attentes ont été coupées. Aucun de ces clips ne filme le bureau entier.",
+          "capture": "captures/06-lecteur.png"
+        },
+        {
+          "element": "titre vidéo",
+          "x": 163,
+          "y": 366,
+          "width": 537,
+          "height": 35,
+          "text": "01 • Poser le besoin, le contrat et le dépôt",
+          "capture": "captures/06-lecteur.png"
+        }
+      ]
+    },
+    {
+      "capture": "captures/07-chapitres-rendus.png",
+      "url": "https://dmkn78.github.io/Cours_devops/docs/",
+      "viewport": {
+        "w": 1363,
+        "h": 936,
+        "dpr": 1,
+        "ready": "complete",
+        "lang": "fr",
+        "y": 1853
+      },
+      "native_image_size_px": {
+        "width": 1348,
+        "height": 926
+      },
+      "scroll_delta_px": 617,
+      "elements": [
+        {
+          "element": "index",
+          "x": 141,
+          "y": 335,
+          "width": 327,
+          "height": 26,
+          "text": "1/16 · Git : premier commit et branche",
+          "capture": "captures/07-chapitres-rendus.png"
+        },
+        {
+          "element": "montage",
+          "x": 141,
+          "y": 379,
+          "width": 424,
+          "height": 29,
+          "text": "Ouvrir le montage MP4 des 16 chapitres disponibles",
+          "capture": "captures/07-chapitres-rendus.png"
+        },
+        {
+          "element": "libellé chapitre 1",
+          "x": 141,
+          "y": 420,
+          "width": 523,
+          "height": 46,
+          "text": "01:03 Git : premier commit et branche",
+          "capture": "captures/07-chapitres-rendus.png"
+        },
+        {
+          "element": "libellé chapitre 2",
+          "x": 671,
+          "y": 420,
+          "width": 521,
+          "height": 46,
+          "text": "01:09 Swagger : requêtes réelles 200 et 422",
+          "capture": "captures/07-chapitres-rendus.png"
+        },
+        {
+          "element": "non exécuté",
+          "x": 141,
+          "y": 630,
+          "width": 1052,
+          "height": 99,
+          "text": "Dockerfile : écrit, build non exécuté\nCompose : écrit, démarrage non exécuté\nGitHub Actions : workflow écrit, non lancé\nKubernetes : manifestes écrits, cluster non lancé",
+          "capture": "captures/07-chapitres-rendus.png"
+        }
+      ]
+    }
+  ],
+  "image_size_px": {
+    "width": 1300,
+    "height": 894
+  },
+  "capture_method": "JPEG du navigateur cloud, viewport CSS 1363×936, DPR=1 ; recadrage identique 1300×894 pour exclure pointeur, aucune retouche. Le site de cours est en français par construction ; GitHub est en anglais."
+}
