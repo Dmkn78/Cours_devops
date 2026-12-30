@@ -1,40 +1,38 @@
-# Labo 30 h — bilan intermédiaire et chemin d'apprentissage
+# Labo 30h — Synthèse des chantiers 0–7 (30/12/2026)
 
-**30 décembre 2026.** Les huit chantiers ont reçu un résultat ou un travail partiel. Les chantiers 0–3 ont des preuves publiées ; les ateliers, la finance et le banc LLM sont utilisables mais leur conformité à toutes les sous-exigences exactes reste non vérifiée. Le message original complet est temporairement inaccessible dans l'historique ; seul son début, son sommaire et les consignes de reprise sont récupérables. Ne pas transformer ce bilan en déclaration de complétude. La réserve n'est pas commencée.
+**Utilisable demain.** Les chantiers 0–2 ont été validés par Claude et par l'utilisateur. Les compléments 3–7 sont publiés. Le clone neuf de la branche a réussi les 49 contrôles (dont départs faux et resets) ; les 6 Pytest du cours, le trajet HTTP fixture/502 et le diff du manifeste ont été rejoués. Dix sources tirées au hasard ont été retrouvées ([relecture](RELECTURE-SOURCES.md)). Aucun nouveau moteur réel ni cluster n'a été exécuté.
 
-## 1. Trois ressources à regarder, dans cet ordre
+### Séance de 45 minutes
 
-1. [Verdict Obsidian](1-obsidian/VERDICT.md) : choisir un outil seulement s'il facilite la révision active, et non le rangement. Le coffre et le script de révision sont utilisables comme Markdown.
-2. [Atelier Git : conflit réel](4-ateliers/01-git/EXERCICE.md) : prédire, exécuter, observer le conflit, réparer, vérifier. Enchaîner [Python](4-ateliers/02-python/EXERCICE.md) puis [SQL](4-ateliers/03-sql/EXERCICE.md) sur des données fictives.
-3. [Audit du cours](3-verification-cours/AUDIT.md) : voir ce que démontrent les 16 clips et ce qu'ils ne démontrent pas. Puis [pricer](5-finance/01-pricer/EXERCICE.md) et [courbe](5-finance/02-courbe/EXERCICE.md) pour passer de l'outil au problème quantitatif.
+1. [Verdict Obsidian](1-obsidian/VERDICT.md) : garder Markdown et rappel actif, 40 notions/60 questions/23 erreurs ; vérifier en usage si l'entretien tient sous deux minutes.
+2. Choisir un [atelier](4-ateliers/COMPLEMENTS.md) : 5 min prédire, 15–25 min taper et réparer, 10 min expliquer sans support, reste pour une erreur utile. Treize ateliers au total. Ne lire le corrigé qu'après une tentative.
+3. Pour la finance, [grecs](5-finance/03-grecs/EXERCICE.md), [swaps](5-finance/04-swaps/EXERCICE.md) puis [risque](5-finance/05-risque/ANALYSE.md). Toutes les valeurs repères tombent à six décimales ; 41 chocs sont vérifiés.
 
-Les corrigés sont séparés. Une séance de 45 min : 8 min observer une preuve ciblée, 25 min refaire un seul atelier, 10 min expliquer sans support ce qui a cassé et pourquoi, 2 min consigner une seule erreur utile. C'est une proposition opérationnelle ; aucun temps d'apprentissage personnel n'a été mesuré.
+### Ce qui marche, ne marche pas, reste non vérifié
 
-## 2. Obsidian : réponse honnête
+Git, Python, SQLite, fichiers persistants entre certaines sessions, captures publiques et localhost : preuves disponibles. Audit technique : 10 affirmations sourcées (5 justes, 4 imprécises, 1 périmée pour la CI actuelle). Bureau natif intégral, moteur Docker et Obsidian natif non démontrés ; Quartz 10 000 notes n'a pas terminé dans les délais essayés. Transcription/LLM locaux et cluster non rejoués ; TeX source livré, compilation bloquée. Banc tuteur : 30 cas, cinq critères, moyennes et intervalle apparié testés sur réponses fabriquées uniquement. Aucun score de modèle réel, aucune maîtrise d'apprenant mesurée.
 
-Commencer par Markdown + rappel actif. 40 notions, 60 questions, 23 entrées erreur, un Canvas et trois Bases ont passé les contrôles de structure et de population. Les tests de révision simulent des choix d'état, ils ne prouvent pas qu'un apprenant les conserverait en mémoire. L'interface Obsidian native n'a pas été validée ici ; Quartz a rendu le petit coffre mais la construction de 10 000 notes n'a pas terminé dans les délais essayés. Le plafond de deux minutes d'entretien quotidien reste une condition d'usage personnel, non une mesure sur l'utilisateur. Si ce plafond n'est pas tenable, garder les exercices et abandonner l'usine de notes.
+### Cinq erreurs utiles
 
-## 3. Ce que la machine sait effectivement faire
+- PNG tronqué : vérifier le décodage complet, pas seulement la présence du fichier.
+- Premier commit bisect : le texte de sortie varie ; vérifier le SHA et le code retour.
+- Git ignore : un fichier suivi reste indexé et son ancien commit le conserve.
+- SQL : filtrer avant agrégation supprime les couvertures ; net par devise puis HAVING.
+- Finance : taux swap ≠ taux zéro, et vega pour 1,00 ≠ vega pour 1 point ; contrôle indépendant et unités.
 
-| Acquis avec preuve | Limites constatées |
-|---|---|
-| Terminal, Git local, Python, tests, installation Python locale ; fichiers conservés entre sessions | Pas de garantie pour les processus en arrière-plan ni après réinitialisation de la VM |
-| Chromium headless sur fichier local et localhost ; cloud browser public, captures de zones observées | Chromium système absent, Xvfb bloque, pas de capture native plein bureau validée |
-| Six leçons publiques, 40 PNG, rectangles contrôlés, décodage PNG positif/négatif | Captures par étapes, pas micro/vidéo complète de bureau ni logs GitHub authentifiés |
-| Clone neuf du cours, 6 Pytest, fixture HTTP, 502 attendu, manifeste de référence ; site local en deux tailles | Aucun nouveau run du cluster, moteur Docker, whisper ou LLM réel ; captures historiques ≠ exécution nouvelle |
-| Git, Python, SQL : erreurs réelles locales puis réparation ; pricer et courbe : erreurs silencieuses détectées | Modèles financiers pédagogiques, pas de prix de marché ni de système de production |
-| Scoreur de tuteur : 7 dialogues fictifs, 18 critères, cas contradictoires contrôlés | Aucun modèle réellement évalué ; aucune preuve de maîtrise ou comparaison scientifique |
+### Temps observés et prochaines missions
 
-Le détail matériel est dans [CAPACITES.md](0-machine/CAPACITES.md).
+Durées murales approximatives, relevées des horodatages de démarrage, checkpoints et fins (Paris, 30/12), pas un chronométrage CPU ou d'apprentissage. Les pauses longues entre reprises sont exclues ; les interruptions à l'intérieur d'une fenêtre peuvent rester incluses.
 
-## 4. Relecture reproductible
+| Chantier | Fenêtres observées | Durée indicative |
+|---|---|---:|
+| 0 Machine | 17:05–17:10 | 5 min |
+| 1 Obsidian | 17:10–17:30 | 20 min |
+| 2 Captures | 17:30–18:06 | 36 min |
+| 3 Audit | 18:06–18:20 ; 21:56–22:00 | 18 min |
+| 4 Ateliers | 18:20–18:25 ; 20:04–20:06 ; 22:00–22:05 | 12 min |
+| 5 Finance | 20:06–20:08 ; 22:05–22:09 | 6 min |
+| 6 Banc LLM | 20:08–20:10 ; 22:09–22:12 | 5 min |
+| 7 Relecture | 20:10–20:12 ; 22:12–22:15 | 5 min |
 
-Le commit `8dc6d9af73f747e2db39d465fd7f360b6bcb4107` a été récupéré par Git et extrait dans un répertoire neuf (lecture seule du dépôt réel). La comparaison contre main `86d90aa5eee295caba6eb4b73307a819c8d4bd34` donne 287 nouveaux/modifiés, tous dans `rendus/labo-30h/`. Taille 27 407 384 octets ; plus gros fichier 733 323 octets ; sous les plafonds 100 Mo et 10 Mo/fichier. Scanner de motifs de secrets textuels : aucun résultat selon les motifs testés (pas de garantie exhaustive). Les captures ont été inspectées lors de leurs chantiers, pas de nouvelle recherche de données privées.
-
-`python3 verifier_labo.py` : 32 commandes ou contrôles exécutés sur copie neuve, tous les codes attendus, dont cas négatifs ; le vérificateur global lui-même refuse le rapport machine amputé (rc=1). Ce script requiert Python, Git, PyYAML et Pillow ; il ne réinstalle pas d'outils, ne publie rien et ne rejoue pas les moteurs, le cluster, les sites publics ni les observations vidéo historiques. Tous les essais qui mutent des données utilisent un dossier temporaire. Voir les preuves locales de chaque chantier pour le détail ; un contrôle de document ne prouve pas une nouvelle capacité matérielle.
-
-## 5. Reste à faire
-
-- Réconcilier impérativement les chantiers 4–7 et la réserve avec le programme original complet dès qu'il redevient accessible. Les trois ateliers fondamentaux, deux exercices finance et le banc de tuteur constituent un résultat partiel utile, non une complétude certifiée.
-- Ne pas déclencher des appels payants, connecter un compte ou simuler une exécution réelle manquante pour améliorer un score.
-- Le planning de reprise reste actif jusqu'à résolution ou date limite du 10 janvier 2027 ; la réserve n'est pas ouverte tant que les chantiers précédents restent partiels.
+Prochaines missions, dans l'ordre : **Git Factory** avec vérification d'effets réels ; **guide de codage IA** (dictée, exécution, erreur, deuxième essai) ; **étude de trois bacs à sable**. Les six ateliers système viennent ensuite. Aucun achat ni compte requis.
